@@ -2568,6 +2568,94 @@ def check_a_winner_the_library_moved_names_its_route():
     assert not unnamed, f"a winner the library moved names no route: {unnamed}"
 
 
+def check_routine_want_survives_goal_end():
+    """WATSON 88: a plan priced on a retained want must keep that want until it closes.
+
+    cd82 c25 adopted a routine whose guard read a want; c29's `goal_hypothesis_end` released
+    it; c30's guard read found `never_bound` and the routine ended BLOCKED -- so it never
+    settled, never became a kind-form, and never transferred. The pin is keyed to the live
+    routine and must let the SAME release go through with the arm OFF.
+    """
+    ag = _agent()
+    slot = _can_occasion(ag)
+    b = dict(ag.env.observe())
+    name = ag.wants.get(slot)
+    assert name is not None, "fixture: the guard slot must carry a want to pin"
+    ag._goal_links["fixture"] = ((slot, name),)
+    # The plan's price exceeds this fixture's residual, so use the accumulator the architecture
+    # provides for exactly this case -- the row says it crossed, rather than pretending it paid.
+    ag.cfg.accumulate = True
+    real_enum = Rt.enumerate_routines
+    real_can = ag.can
+    real_gr = ag.goal_residual
+    Rt.enumerate_routines = lambda *_a, **_k: [Rt.Until(slot, Rt.Act(ag.actions[0]), 3)]
+    ag.can = lambda s, st: YES if s == slot else real_can(s, st)
+    ag.goal_residual = lambda s, st, *a, **k: (0.9 if s == slot
+                                              else real_gr(s, st, *a, **k))
+    try:
+        _mint(ag, b)
+    finally:
+        Rt.enumerate_routines = real_enum
+        ag.can = real_can
+        ag.goal_residual = real_gr
+    assert ag.routine is not None, "fixture: the routine was not adopted, so no pin exists"
+    assert tether._ROUTINE_WANT_PIN, "fixture: the pin arm must be on"
+    pins = [e for e in ag.led.entries if e.event == "routine_want_pin"]
+    assert any(slot in (e.detail.get("guards") or []) for e in pins), (
+        "adoption recorded no pin for the guard's want")
+    assert ag._release_link("fixture") is False, "a live plan's want was reported released"
+    assert ag.wants.get(slot) == name, "the goal ending dropped a live plan's guard want"
+    was = tether._ROUTINE_WANT_PIN
+    tether._ROUTINE_WANT_PIN = False
+    try:
+        ag._goal_links["fixture"] = ((slot, name),)
+        assert ag._release_link("fixture") is True, "OFF arm changed behaviour"
+        assert ag.wants.get(slot) is None, "OFF arm did not release the want"
+    finally:
+        tether._ROUTINE_WANT_PIN = was
+
+
+def check_mint_refuses_an_unrealisable_body():
+    """WATSON 89: the shelf had a realisability check; the freshly minted body did not.
+
+    cd82 c25 composed `BECOME(o48.col,+)` while `no_lever` already said no action moved that
+    reading here; c30 ended `unrealisable` -- a non-trial, so the check must fire at mint.
+    """
+    def attempt(served):
+        ag = _agent()
+        slot = _can_occasion(ag)
+        b = dict(ag.env.observe())
+        ag.cfg.accumulate = True
+        real_enum, real_can, real_gr, real_run = (
+            Rt.enumerate_routines, ag.can, ag.goal_residual, ag._runnable)
+        Rt.enumerate_routines = lambda *_a, **_k: [Rt.Until(slot, Rt.Act(ag.actions[0]), 3)]
+        ag.can = lambda s, st: YES if s == slot else real_can(s, st)
+        ag.goal_residual = lambda s, st, *a, **k: (0.9 if s == slot
+                                                  else real_gr(s, st, *a, **k))
+        ag._runnable = (lambda *_a, **_k: served)  # noqa: ARG005  the stub's value IS the fixture
+        try:
+            rows = _mint(ag, b)
+        finally:
+            Rt.enumerate_routines = real_enum
+            ag.can, ag.goal_residual, ag._runnable = real_can, real_gr, real_run
+        return ag, rows, slot
+
+    assert tether._MINT_MUST_BE_RUNNABLE, "fixture: the mint gate must be on"
+    ag_off, _, _ = attempt(True)
+    assert ag_off.routine is not None, "fixture: a served body must be adoptable"
+    ag, rows, slot = attempt(False)
+    assert ag.routine is None, "adopted a body that no action serves"
+    assert any(e.event == "routine_unrealisable_at_mint" and e.slot == slot for e in rows), (
+        "the refusal was silent")
+    was = tether._MINT_MUST_BE_RUNNABLE
+    tether._MINT_MUST_BE_RUNNABLE = False
+    try:
+        ag_arm_off, _, _ = attempt(False)
+        assert ag_arm_off.routine is not None, "OFF arm changed behaviour"
+    finally:
+        tether._MINT_MUST_BE_RUNNABLE = was
+
+
 CHECKS = [v for k, v in sorted(globals().items()) if k.startswith("check_")]
 
 if __name__ == "__main__":

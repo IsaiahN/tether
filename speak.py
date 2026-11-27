@@ -76,6 +76,15 @@ def sentences(rows: list[dict]) -> list[tuple[list[int], str]]:
                                f"of the {_n(d.get('base'))} the goal residual owed, so the "
                                f"bargain pays. I chose it from {d.get('considered')} shapes, "
                                f"and its route is what I have observed my own actions do."))
+        elif ev == "routine_unrealisable_at_mint":
+            out.append(([seq], f"On {slot} I refused the plan before spending a step: none of "
+                               f"the {d.get('considered')} bodies I priced has an action that "
+                               f"serves it here."))
+        elif ev == "routine_want_pin":
+            out.append(([seq], f"On {slot} I pinned the wants its guards read: "
+                               f"{', '.join(str(x) for x in (d.get('names') or []))}. "
+                               f"A goal ending cannot drop them while this plan is live -- "
+                               f"they are the objective I priced it against."))
         elif ev == "routine_end":
             why = {"done": "the guard I set held, so the plan finished",
                    "exhausted": "I spent the whole budget and the guard never held, which "

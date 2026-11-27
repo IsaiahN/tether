@@ -977,6 +977,14 @@ _STEER = armflag.arm("TETHER_STEER", default=True)
 # reviewer 04:53; AUD link 2): where the routine mint refuses because CAN is unknown, the slot's
 # object becomes System 0's next exploratory target, once (row can_probe). OFF: refusal only
 _CAN_PROBE = armflag.arm("TETHER_CAN_PROBE", default=True)
+# L1 (WATSON 88): a routine adopted on a RETAINED WANT loses its guard when the goal
+# hypothesis ends and `_release_link` drops that want (cd82 c25 -> c30: never_bound).
+# Hold the want for the life of the routine. OFF: released as before.
+_ROUTINE_WANT_PIN = armflag.arm("TETHER_ROUTINE_WANT_PIN", default=True)
+# L1 (WATSON 89): the mint checked the GUARD but not the BODY -- a composed intent with no
+# action serving it ends `unrealisable` a cycle later (cd82 c25 -> c30). Apply the shelf's
+# own `_runnable` check to the candidate at mint. OFF: the plan is adopted and dies late.
+_MINT_MUST_BE_RUNNABLE = armflag.arm("TETHER_MINT_MUST_BE_RUNNABLE", default=True)
 # THE BODY RECORD STARTS WITH ITS LEDGER (the reviewer 2026-10-26 06:02): the @body side file was
 # opened "w" at each AGENT's first fold, so (B)'s fresh agent truncated the faulted one's rows
 # (PLAY11 r9: c0-c96 lost). Now "w" once per ledger object, "a" after. OFF: per agent, as before
@@ -6040,6 +6048,7 @@ class Agent:
         # composed. Invisible until now because the only success the suite had ever seen ended
         # on advance number one, where the remainder and the original coincide.
         self._routine_adopted = None
+        self._routine_want_pins = None   # (WATSON 88) live routine -> guard wants it reads
         self._plan_no = 0                      # adoptions so far: a plan's id in the record (F504)
         # **HOW OFTEN A WANT HAS COME BACK -- ISAIAH'S OWN CRITERION, PREVIOUSLY UNRECORDED.**
         # *A want proves itself by RECURRING across attempts, not by explaining a frame.* The
@@ -12606,6 +12615,10 @@ class Agent:
         link = self._goal_links.pop(key, None) or ()
         released = False
         for sl, name in link:
+            _pin = self._routine_want_pins
+            if (_ROUTINE_WANT_PIN and self.routine is not None and _pin
+                    and _pin[0] == id(self.routine) and _pin[1].get(sl) == name):
+                continue                    # a live plan still reads this want
             if self.wants.get(sl) == name:
                 self.wants.pop(sl, None)
                 self._want_terms.pop(sl, None)
@@ -26066,9 +26079,20 @@ class Agent:
                                    "no candidate's guards are all reachable here",
                             considered=len(priced), live=len(_live))
             return
-        cost, left, cand = ok[0]
+        # (WATSON 89) The shelf has had a realisability check since 16d; the candidate the
+        # composer just built did not. `unrealisable` at execution is a NON-TRIAL -- the plan
+        # never ran -- so the check belongs HERE, where the plan is chosen, not a cycle later.
+        runnable = ok
+        if _MINT_MUST_BE_RUNNABLE:
+            runnable = [p for p in ok if self._runnable(p[2], before, shelf)]
+            if not runnable:
+                self.led.record(self.cycle, "PLAN", slot, "routine_unrealisable_at_mint",
+                                considered=len(ok), dropped=len(ok),
+                                reads="no candidate's body has a server on this board")
+                return
+        cost, left, cand = runnable[0]
         if _TWO_READINGS:
-            cost, left, cand = self._two_readings(slot, ok, base)
+            cost, left, cand = self._two_readings(slot, runnable, base)
         _ov = None
         if not pays(cost, left, base):
             # **THE BARGAIN KEEPS ITS PRICE AND LOSES ITS MONOPOLY -- ISAIAH, 2026-09-25.**
@@ -26106,6 +26130,8 @@ class Agent:
         self._commit_cycles.append(self.cycle)
         self._override_open = _ov              # an override's outcome is recorded at its end
         self._routine_adopted = self.routine   # what to shelve; `advance` will erode it
+        if _ROUTINE_WANT_PIN:
+            self._pin_routine_wants(slot, cand)
         self._plan_no += 1
         self._plan_sig = self._gap_key(gap) if gap is not None else None
         _mint_row = self.led.record(
@@ -26128,6 +26154,27 @@ class Agent:
         if _D13:
             self._process_bet("plan_clears", slot, plan_no=self._plan_no,
                               need=_confirm_actions(cand), plan_seq=_mint_row.seq)
+
+    def _pin_routine_wants(self, slot: str, cand: Any) -> None:
+        """The wants this plan's guards read are held until the plan closes (WATSON 88).
+
+        `can` can say YES on a retained want, and `goal_residual` can read it at mint, and the
+        want can still be released by `_hyp_end` before the routine's first guard read. The
+        plan was priced on that objective, so its disappearance is a debt the plan must carry,
+        not a reason to end BLOCKED. The pin is keyed to the LIVE routine's identity: a new
+        routine inherits nothing, and no clearing site is owed.
+        """
+        pins = {}
+        for g in Rt.guards(cand):
+            nm = self.wants.get(g)
+            if nm is not None:
+                pins[g] = nm
+        if pins:
+            self._routine_want_pins = (id(self.routine), pins)
+            self.led.record(self.cycle, "PLAN", slot, "routine_want_pin",
+                            guards=list(pins), names=list(pins.values()),
+                            reads="the plan's guards read these wants; a goal ending "
+                                  "cannot drop them")
 
     def _term_of(self, slot: str | None) -> dict | None:
         """5b: the objective term `_goal_target` reads for this slot, by the same lookup, with its
