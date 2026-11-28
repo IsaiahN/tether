@@ -80,6 +80,24 @@ def test_new_game_clears_the_carry_but_not_the_method():
     assert ag.keys  # the method (enumerated controls) survives; the occasion does not
 
 
+def test_refused_and_held_controls_are_read():
+    """The harness reports refusals and held keys in last_action; the loop must use them."""
+    ag = ga.PixelAgent(cell=8)
+    ag.step(obs(screen()), ())
+    key = ag.last['want']   # the action that the NEXT observation says was refused
+    o = obs(screen(shift=4))
+    o.last_action = {'ok': False, 'error': 'no-such-key',
+                     'dropped': [{'tool': 'sequence', 'code': 'input_failed'}]}
+    ag.step(o, ())
+    assert ag.aff[(ag.game, key)]['refused'] == 1, "a refused action was not recorded"
+
+    o2 = obs(screen(shift=8))
+    o2.last_action = {'ok': True, 'program': [{'keys': ['ArrowLeft'], 'duration_ms': 0}]}
+    ag.keys = ['ArrowLeft', 'ArrowRight', 'Space']
+    ag.step(o2, ())
+    assert ag.last['want'] != 'ArrowLeft', "the agent stacked a key already held"
+
+
 def test_credit_compares_two_different_intervals():
     """WATSON 97: baseline and effect from the SAME frame pair can never credit an action."""
     ag = ga.PixelAgent(cell=8)

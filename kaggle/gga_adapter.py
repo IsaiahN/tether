@@ -96,7 +96,7 @@ class PixelAgent:
     def __init__(self, cell: int = 16, explore: float = 0.35):
         self.cell = cell
         self.explore = explore
-        self.aff: dict = defaultdict(lambda: {"tried": 0, "moved": 0})  # per game, per key
+        self.aff: dict = defaultdict(lambda: {"tried": 0, "moved": 0, "refused": 0})
         self.prev: np.ndarray | None = None
         self.last: dict | None = None
         self.game: int = 0
@@ -108,7 +108,7 @@ class PixelAgent:
 
     def new_game(self, obs=None):
         """The board expands; what the agent failed to bring across is invisible until now."""
-        self.aff = defaultdict(lambda: {"tried": 0, "moved": 0})
+        self.aff = defaultdict(lambda: {"tried": 0, "moved": 0, "refused": 0})
         self.prev = self.last = None
         self.game += 1
         self.step_no = 0
@@ -189,12 +189,28 @@ class PixelAgent:
                 self.receipts.pop(0)
         self.prev = cur
 
+        # The harness already reports whether our last reply was accepted and what is held now
+        # (gga/protocol.py: ok/error/dropped/program). Ignoring it is a residual from contact
+        # that is handed to us (Fig 1): a refused key must not count as a hit, and a key already
+        # held must not be stacked again.
+        la = getattr(obs, 'last_action', None) or {}
+        held = set()
+        for step in (la.get('program') or ()):
+            held.update(step.get('keys') or ())
+        if (la.get('ok') is False or la.get('dropped')) and self.last is not None:
+            row = self.aff[(self.game, self.last['want'])]
+            row['refused'] += 1
+            row['moved'] = max(0, row['moved'] - 1)
+
         # BET: untried controls first; then the ones with the best observed hit rate.
         untried = [k for k in self.keys if self.aff[(self.game, k)]["tried"] == 0]
         scored = sorted(self.keys, key=lambda k: -(
-            self.aff[(self.game, k)]["moved"] / max(1, self.aff[(self.game, k)]["tried"])))
-        want = untried[0] if untried and (self.idle % 3 == 0 or not scored) else (
-            scored[0] if scored else "Space")
+            (self.aff[(self.game, k)]["moved"] - self.aff[(self.game, k)]["refused"])
+            / max(1, self.aff[(self.game, k)]["tried"])))
+        free = [k for k in self.keys if k not in held] or list(self.keys)
+        free_untried = [k for k in untried if k in free]
+        want = (free_untried[0] if free_untried and (self.idle % 3 == 0 or not scored)
+                else (free[0] if free else "Space"))
         # a key that never moved anything after several trials is set aside, not deleted (Fig 6)
         if self.aff[(self.game, want)]["tried"] >= 4 and self.aff[(self.game, want)]["moved"] == 0:
             self.idle += 1
