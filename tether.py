@@ -985,6 +985,10 @@ _ROUTINE_WANT_PIN = armflag.arm("TETHER_ROUTINE_WANT_PIN", default=True)
 # action serving it ends `unrealisable` a cycle later (cd82 c25 -> c30). Apply the shelf's
 # own `_runnable` check to the candidate at mint. OFF: the plan is adopted and dies late.
 _MINT_MUST_BE_RUNNABLE = armflag.arm("TETHER_MINT_MUST_BE_RUNNABLE", default=True)
+# L1 (WATSON 91): name the carried routine that WON the mint, so a transfer claim can tie
+# B's adopted plan back to A's kind-form instead of inferring it from presence in a library.
+# OFF: no source field; the adopted routine row is byte-identical.
+_ROUTINE_CARRY_SOURCE = armflag.arm("TETHER_ROUTINE_CARRY_SOURCE", default=True)
 # THE BODY RECORD STARTS WITH ITS LEDGER (the reviewer 2026-10-26 06:02): the @body side file was
 # opened "w" at each AGENT's first fold, so (B)'s fresh agent truncated the faulted one's rows
 # (PLAY11 r9: c0-c96 lost). Now "w" once per ledger object, "a" after. OFF: per agent, as before
@@ -6011,6 +6015,8 @@ class Agent:
         self._routines_in: dict = {}
         self._rk_written: dict = {}         # (6c): key -> the standing last written
         self._rk_bound: list | None = None
+        self._rk_keys: list = []                  # (WATSON 91) keys aligned with _rk_bound
+        self._carried_source: dict = {}           # id(bound routine) -> lineage key
         self._audit_at: int | None = None   # R-B: the cycle whose press was last audited
         # R-C: slot -> the correction its last overshoot owes; (slot, target) -> the oscillation
         # guard's last |gap| and its count of overshoots that did not shrink it
@@ -16628,6 +16634,7 @@ class Agent:
         if self._rk_bound is not None:
             return self._rk_bound
         self._rk_bound = []
+        self._rk_keys = []
         if not self._routines_in:
             return self._rk_bound
         bys: dict = {}
@@ -16643,6 +16650,7 @@ class Agent:
             cap.head()
             try:
                 self._rk_bound.append(self._bind_form(row["form"], slots, objs))
+                self._rk_keys.append(_key if _ROUTINE_CARRY_SOURCE else None)
             except (KeyError, TypeError, AttributeError):
                 unbound += 1
         self.led.record(self.cycle, "PLAN", "@routines", "routine_bound",
@@ -25988,7 +25996,14 @@ class Agent:
                                       shelf, loop_budget)
         if _ROUTINE_CARRY:
             # (6c): the lineage's routines, bound by kind, stand as candidates: on trial
-            cands = [*cands, *(c for c in self._carried_cands() if c not in cands)]
+            _cc = self._carried_cands()
+            if _ROUTINE_CARRY_SOURCE:
+                # keyed by RENDER, the ledger's own identity for a routine row: the candidate
+                # object is rebuilt downstream (two_readings / Expect), its text is not.
+                self._carried_source = {Rt.render(c): k for c, k in zip(_cc, self._rk_keys,
+                                                                        strict=True)
+                                        if k is not None}
+            cands = [*cands, *(c for c in _cc if c not in cands)]
         # WEIGHTED AND CLOCKED, per §18.2 via `gamma.Standing`: a refutation excludes only while
         # its decaying strength stands, so a failed shape leaves the running and returns.
         _offered, _gap0 = len(cands), self._characterise_gap(slot)
@@ -26149,7 +26164,10 @@ class Agent:
                         intent_alphabet=len(self._intent_kinds),
                         reach_status=self._reach_seen(slot, cand),
                         unsat=round(unsat, 4), considered=len(priced), shelf=len(shelf),
-                        route="learned: observed to move this slot the wanted way")
+                        route="learned: observed to move this slot the wanted way",
+                        **({"source": f"carried:{self._carried_source[Rt.render(cand)]}"}
+                           if _ROUTINE_CARRY_SOURCE
+                           and Rt.render(cand) in self._carried_source else {}))
         self._plan_seqs[self._plan_no] = _mint_row.seq     # 5b: the routine's own seq
         if _D13:
             self._process_bet("plan_clears", slot, plan_no=self._plan_no,

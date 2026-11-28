@@ -2656,6 +2656,51 @@ def check_mint_refuses_an_unrealisable_body():
         tether._MINT_MUST_BE_RUNNABLE = was
 
 
+def check_carried_routine_names_its_source():
+    """WATSON 91: the adopted routine row must name the carried form that won the mint.
+
+    Without the marker, a carried routine on B is indistinguishable from one B composed itself,
+    and the transfer claim has no id to follow from A's ledger to B's ground.
+    """
+    def attempt():
+        ag = _agent()
+        slot = _can_occasion(ag)
+        b = dict(ag.env.observe())
+        ag.cfg.accumulate = True
+        import interface as IFace
+        intent = IFace.Intent(kind="BECOME", subject=slot, object="+")
+        carried = Rt.Until(slot, Rt.Act(intent), 3)
+        ag._rk_keys = ["carrykey"]                         # keys aligned with the bound list
+        ag._carried_cands = lambda: [carried]              # this fixture has many objects per kind
+        real_enum, real_can, real_gr, real_run = (
+            Rt.enumerate_routines, ag.can, ag.goal_residual, ag._runnable)
+        Rt.enumerate_routines = lambda *_a, **_k: []       # only the carried candidate remains
+        ag.can = lambda s, st: YES if s == slot else real_can(s, st)
+        ag.goal_residual = lambda s, st, *a, **k: (0.9 if s == slot
+                                                  else real_gr(s, st, *a, **k))
+        ag._runnable = lambda *_a, **_k: True              # noqa: ARG005  the stub IS the fixture
+        try:
+            rows = _mint(ag, b)
+        finally:
+            Rt.enumerate_routines = real_enum
+            ag.can, ag.goal_residual, ag._runnable = real_can, real_gr, real_run
+        adopted = [e.detail for e in rows if e.event == "routine"]
+        return ag, adopted
+
+    assert tether._ROUTINE_CARRY_SOURCE, "fixture: the marker arm must be on"
+    ag, adopted = attempt()
+    assert ag.routine is not None and adopted, "fixture: a carried routine must be adopted"
+    assert adopted[-1].get("source") == "carried:carrykey", (
+        f"the winner does not name its carried form: {adopted[-1].get('source')}")
+    was = tether._ROUTINE_CARRY_SOURCE
+    tether._ROUTINE_CARRY_SOURCE = False
+    try:
+        _, off = attempt()
+        assert off and "source" not in off[-1], "OFF arm changed the routine row"
+    finally:
+        tether._ROUTINE_CARRY_SOURCE = was
+
+
 CHECKS = [v for k, v in sorted(globals().items()) if k.startswith("check_")]
 
 if __name__ == "__main__":
