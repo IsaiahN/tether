@@ -114,7 +114,9 @@ def _dataset(marker, name, dst):
         return h.hexdigest()
     _missing(dst, rows, name)
     bad = [rel for h, rel in rows if sha(rel) != h]
-    assert len(rows) == meta['files'] and not bad, ('copy differs', len(rows), bad[:5])
+    # the code marker counts 'files', the lineage marker counts 'names' -- one check, both maps
+    expected = meta.get('files', meta.get('names'))
+    assert len(rows) == expected and not bad, ('copy differs', len(rows), bad[:5])
     print(name, 'stored as', how, ':', len(rows), 'files, every sha256 equals the manifest')
     return dst
 
