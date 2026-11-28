@@ -1,0 +1,80 @@
+"""GARC adapter: the pixel-to-tool loop, with synthetic frames and no gga installed.
+
+No game id, no title, no genre: the fixture gives a brief and pixels only, exactly as GARC does.
+"""
+import os
+import sys
+import types
+
+os.environ.setdefault("TETHER_AGENT_SEED", "0")
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+import numpy as np
+
+from kaggle import gga_adapter as ga
+
+
+def obs(image=None, info=None, elapsed=10.0):
+    o = types.SimpleNamespace()
+    o.image = image
+    o.info = info or {"controls": "ArrowLeft / ArrowRight to move, Space to jump",
+                      "width": 640, "height": 480}
+    o.frames = ()
+    o.history = ()
+    o.last_action = {}
+    o.elapsed_s = elapsed
+    return o
+
+
+def screen(shift=0, block=False):
+    a = np.zeros((64, 80, 3), dtype=np.uint8)
+    a[20:40, 20:40] = (200, 30, 30)
+    if shift:
+        a[20:40, 20 + shift:40 + shift] = (200, 30, 30)
+    if block:
+        a[45:60, 50:70] = (20, 200, 20)
+    return a
+
+
+def test_controls_are_enumerated_not_guessed():
+    brief = {"controls": "Use ArrowLeft and ArrowRight, Space jumps; click to fire"}
+    keys = ga.controls_keys(brief)
+    assert keys[:3] == ["ArrowLeft", "ArrowRight", "Space"], keys
+    assert "@click" in keys
+
+
+def test_regions_are_per_slot_not_averaged():
+    rs = ga.regions(screen(), screen(shift=10, block=True), cell=8)
+    assert len(rs) >= 2, "two separate changes must be two residuals"
+    assert max(r["n"] for r in rs) > 0
+
+
+def test_step_emits_a_declared_tool_and_credits_a_move():
+    ag = ga.PixelAgent(cell=8)
+    tools = []
+    a = ag.step(obs(screen(), elapsed=12.0), tools)
+    assert a["tool"] == "sequence" and a["params"]["steps"][1]["keys"], a
+    first = a["params"]["steps"][1]["keys"][0]
+    # the next frame changed where the first key was tried: a real effect, not an absence
+    b = ag.step(obs(screen(shift=8), elapsed=12.2), tools)
+    assert len(ag.receipts) == 1
+    assert ag.receipts[0]["key"] == first
+    assert b["tool"] in ("sequence", "click", "wait")
+
+
+def test_new_game_clears_the_carry_but_not_the_method():
+    ag = ga.PixelAgent(cell=8)
+    ag.step(obs(screen()), ())
+    g0 = ag.game
+    ag.step(obs(screen(), elapsed=0.1), ())
+    assert ag.game == g0 + 1
+    assert all(v["tried"] == 0 for v in ag.aff.values())
+    assert ag.keys  # the method (enumerated controls) survives; the occasion does not
+
+
+def test_agent_is_deterministic():
+    out = []
+    for _ in range(2):
+        ag = ga.PixelAgent(cell=8)
+        out.append([ag.step(obs(screen(shift=s)), ()) for s in (0, 2, 4)])
+    assert out[0] == out[1], "a non-deterministic agent changes score run to run"

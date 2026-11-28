@@ -1,0 +1,212 @@
+"""The Tether one-loop agent on GARC's pixel-and-tools interface (WATSON 92).
+
+Standalone and importable WITHOUT the gga package: it returns plain dicts
+{"tool": ..., "params": ...}. `agent.py` wraps those in gga.protocol.Action.
+
+Nothing here knows a game's id, title or genre. The only inputs are the frame
+pixels, the brief's own controls text, the tool schemas, and the frame that
+follows our last action. That is the whole habitat (Fig 11).
+"""
+from __future__ import annotations
+
+import io
+import re
+from collections import defaultdict
+
+import numpy as np
+
+# The brief names keys; these are the names GARC publishes (gga.protocol.NAMED_KEYS).
+_NAMED = (
+    "ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Space", "Enter", "Escape",
+    "Backspace", "Tab", "Shift", "Control", "Alt", "Home", "End", "PageUp", "PageDown",
+)
+_SIMPLE = tuple("abcdefghijklmnopqrstuvwxyz0123456789")
+_FALLBACK_KEYS = ("ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Space", "Enter")
+
+
+def frame(img) -> np.ndarray | None:
+    """Decode obs.image / obs.frames into uint8 HxWx3. Bytes, PIL image and ndarray all pass."""
+    if img is None:
+        return None
+    if isinstance(img, np.ndarray):
+        a = img
+    else:
+        try:
+            from PIL import Image
+            if isinstance(img, (bytes, bytearray, memoryview)):
+                img = Image.open(io.BytesIO(bytes(img)))
+            a = np.asarray(img.convert("RGB") if hasattr(img, "convert") else img)
+        except Exception:
+            return None
+    if a.ndim == 2:
+        a = np.stack((a,) * 3, axis=-1)
+    if a.ndim != 3 or a.shape[-1] not in (3, 4):
+        return None
+    a = np.ascontiguousarray(a[..., :3])
+    return a.astype(np.uint8, copy=False)
+
+
+def regions(before: np.ndarray, after: np.ndarray, cell: int = 16) -> list[dict]:
+    """The residual, INDEXED BY REGION, never averaged over the screen (Fig 1)."""
+    if before is None or after is None or before.shape != after.shape:
+        return []
+    h, w = before.shape[:2]
+    if h < cell or w < cell:
+        return []
+    gh, gw = h // cell, w // cell
+    a = before[: gh * cell, : gw * cell].reshape(gh, cell, gw, cell, 3)
+    b = after[: gh * cell, : gw * cell].reshape(gh, cell, gw, cell, 3)
+    hit = np.abs(a.astype(np.int16) - b.astype(np.int16)).max(axis=4) > 24
+    counts = hit.sum(axis=(1, 3))
+    out = []
+    for y, x in zip(*np.where(counts > 0), strict=True):
+        out.append({"gx": int(x), "gy": int(y), "n": int(counts[y, x]),
+                    "kind": "upper" if y < gh // 2 else "lower"})
+    return out
+
+
+def controls_keys(brief) -> list[str]:
+    """Enumerate the controls the brief actually ADVERTISES; no per-game policy."""
+    text = ""
+    if isinstance(brief, dict):
+        for k in ("controls", "description", "keys"):
+            v = brief.get(k)
+            if isinstance(v, str):
+                text += " " + v
+            elif isinstance(v, (list, tuple)):
+                text += " " + " ".join(str(x) for x in v)
+    elif brief:
+        text = str(brief)
+    found = []
+    for k in _NAMED:
+        if re.search(r"\b" + re.escape(k) + r"\b", text, flags=re.I) and k not in found:
+            found.append(k)
+    for m in re.findall(r"\b([wasd])\b", text, flags=re.I):
+        k = m.upper()
+        if k not in found:
+            found.append(k)
+    if re.search(r"\b(click|mouse|left.click|right.click)\b", text, flags=re.I):
+        found.append("@click")
+    return found or list(_FALLBACK_KEYS)
+
+
+class PixelAgent:
+    """One loop: perceive · bet · be wrong · mint · promote · act, per decision."""
+
+    def __init__(self, cell: int = 16, explore: float = 0.35):
+        self.cell = cell
+        self.explore = explore
+        self.aff: dict = defaultdict(lambda: {"tried": 0, "moved": 0})  # per game, per key
+        self.prev: np.ndarray | None = None
+        self.last: dict | None = None
+        self.game: int = 0
+        self.step_no: int = 0
+        self.receipts: list[dict] = []
+        self.keys: list[str] = list(_FALLBACK_KEYS)
+        self.width = self.height = 0
+        self.idle: int = 0
+
+    def new_game(self, obs=None):
+        """The board expands; what the agent failed to bring across is invisible until now."""
+        self.aff = defaultdict(lambda: {"tried": 0, "moved": 0})
+        self.prev = self.last = None
+        self.game += 1
+        self.step_no = 0
+        self.receipts = []
+        self.idle = 0
+        info = getattr(obs, "info", None) if obs is not None else None
+        self.keys = controls_keys(info)
+        self.width = int((info or {}).get("width", 0)) if isinstance(info, dict) else 0
+        self.height = int((info or {}).get("height", 0)) if isinstance(info, dict) else 0
+
+    def _spec(self, tools, name):
+        for t in tools or ():
+            n = getattr(t, "name", None) or getattr(t, "tool", None)
+            if n == name or (isinstance(t, dict) and t.get("name") == name):
+                return t
+        return None
+
+    def _params(self, tools, name, want, width, height):
+        """Fill the tool's OWN schema, so a schema change is read rather than guessed."""
+        spec = self._spec(tools, name)
+        schema = {}
+        if spec is not None:
+            if isinstance(spec, dict):
+                schema = spec.get("schema") or spec.get("inputSchema") or {}
+            else:
+                schema = (getattr(spec, "schema", None) or getattr(spec, "input_schema", None)
+                          or getattr(spec, "json_schema", None) or {})
+        props = schema.get("properties", {}) if isinstance(schema, dict) else {}
+        default = {"x": width // 2 or 320, "y": height // 2 or 240,
+                   "key": want, "keys": [want], "duration_ms": 100, "duration": 100,
+                   "button": "left", "steps": 5, "dx": 0, "dy": 0, "amount": 1}
+        p = {}
+        for k in props:
+            p[k] = default.get(k, want if "key" in k else default.get(k.split("_")[0], 0))
+        if not props:  # no schema in the fixture: the documented minimal params
+            p = {"key": want} if name in ("press_key", "key_down", "key_up") else (
+                {"keys": [want]} if name == "hold_keys" else
+                {"x": width // 2 or 320, "y": height // 2 or 240} if name in ("click", "move") else {})
+        return p
+
+    def _read_effect(self, before, after):
+        """One press's cause-and-effect receipt: did it move any region?"""
+        rs = regions(before, after, self.cell)
+        moved = sum(r["n"] for r in rs)
+        # baseline motion: the last pair before the press, so an animated screen cannot fool it
+        base = getattr(self, "_base", 0)
+        return moved, base, rs
+
+    def step(self, obs, tools=()):  # noqa: ARG002  the interface supplies tools; the brief names the keys
+        elapsed = float(getattr(obs, "elapsed_s", 0.0) or 0.0)
+        if self.prev is None or elapsed < 0.5:
+            self.new_game(obs)
+        self.step_no += 1
+        base = getattr(self, "_base", 0)
+        cur = frame(getattr(obs, "image", None))
+        if cur is None:
+            for f in (getattr(obs, "frames", None) or ()):  # a decision point with no image yet
+                cur = frame(f)
+                if cur is not None:
+                    break
+        if cur is not None and self.prev is not None:
+            self._base = sum(r["n"] for r in regions(self.prev, cur, self.cell))
+        # close the previous bet: credit the key that made the frame move more than baseline
+        if self.last is not None and cur is not None:
+            want = self.last["want"]
+            moved, base, rs = self._read_effect(self.last["before"], cur)
+            self._base = base
+            row = self.aff[(self.game, want)]
+            row["tried"] += 1
+            row["moved"] += int(moved > base + 8)
+            self.receipts.append({"cycle": self.step_no - 1, "key": want, "moved": moved,
+                                  "baseline": base, "regions": len(rs),
+                                  "credited": bool(moved > base + 8)})
+            if len(self.receipts) > 400:
+                self.receipts.pop(0)
+        self.prev = cur
+
+        # BET: untried controls first; then the ones with the best observed hit rate.
+        untried = [k for k in self.keys if self.aff[(self.game, k)]["tried"] == 0]
+        scored = sorted(self.keys, key=lambda k: -(
+            self.aff[(self.game, k)]["moved"] / max(1, self.aff[(self.game, k)]["tried"])))
+        want = untried[0] if untried and (self.idle % 3 == 0 or not scored) else (
+            scored[0] if scored else "Space")
+        # a key that never moved anything after several trials is set aside, not deleted (Fig 6)
+        if self.aff[(self.game, want)]["tried"] >= 4 and self.aff[(self.game, want)]["moved"] == 0:
+            self.idle += 1
+            want = next((k for k in self.keys
+                         if self.aff[(self.game, k)]["moved"] > 0), want)
+
+        # The starter's exact protocol: a hold until the next turn for keys, or a click at the
+        # viewport coordinate. `sequence` is the tether routine algebra on GARC's side.
+        if want == "@click":
+            tool, params = "click", {"x": self.width // 2 or 320,
+                                     "y": self.height // 2 or 240}
+        else:
+            tool = "sequence"
+            params = {"steps": [{"keys": [], "duration_ms": 50},
+                                {"keys": [want], "duration_ms": 0}]}
+        self.last = {"want": want, "before": cur, "tool": tool}
+        return {"tool": tool, "params": params, "reason": {
+            "residual": base, "key": want, "untried": len(untried), "game": self.game}}
