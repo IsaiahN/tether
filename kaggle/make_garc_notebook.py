@@ -124,8 +124,9 @@ def _dataset(marker, name, dst):
 CODE = _dataset('TETHER_KAGGLE_DATASET.json', 'code', str(WORK / 'tether'))
 LIN = _dataset('TETHER_KAGGLE_LINEAGE.json', 'lineage', str(WORK / 'lineage'))
 assert CODE, 'tether-arc-agent-code is required'
+# ARC's arc_holdout needs arcengine, which GARC does not ship; the adapter needs only numpy.
 r = subprocess.run([sys.executable, '-B', '-c',
-                    "import tether, arc_holdout; print('agent imports ok')"],
+                    "import tether; print('agent imports ok')"],
                    cwd=CODE, capture_output=True, text=True)
 print(r.stdout[-600:], r.stderr[-800:])
 assert r.returncode == 0, 'the agent does not import'
