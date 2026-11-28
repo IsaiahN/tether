@@ -9,9 +9,17 @@ import types
 os.environ.setdefault("TETHER_AGENT_SEED", "0")
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+import importlib.util
+
 import numpy as np
 
-from kaggle import gga_adapter as ga
+# Load by path: 'kaggle' is also Kaggle's SDK package name on this machine.
+_spec = importlib.util.spec_from_file_location(
+    'gga_adapter_local',
+    os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                 'kaggle', 'gga_adapter.py'))
+ga = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(ga)
 
 
 def obs(image=None, info=None, elapsed=10.0):
@@ -70,6 +78,19 @@ def test_new_game_clears_the_carry_but_not_the_method():
     assert ag.game == g0 + 1
     assert all(v["tried"] == 0 for v in ag.aff.values())
     assert ag.keys  # the method (enumerated controls) survives; the occasion does not
+
+
+def test_credit_compares_two_different_intervals():
+    """WATSON 97: baseline and effect from the SAME frame pair can never credit an action."""
+    ag = ga.PixelAgent(cell=8)
+    ag.step(obs(screen(), elapsed=10.0), ())          # first frame: no bet to close
+    ag.step(obs(screen(), elapsed=10.2), ())          # small motion, before the big one
+    ag.step(obs(screen(shift=10), elapsed=10.4), ())  # big motion in the action's interval
+    assert ag.receipts, "no receipt was written"
+    last = ag.receipts[-1]
+    assert last['baseline'] < last['moved'], (
+        f"baseline and effect came from the same pair: {last}")
+    assert last['credited'] is True, "a real effect was not credited"
 
 
 def test_agent_is_deterministic():

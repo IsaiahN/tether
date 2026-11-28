@@ -169,13 +169,16 @@ class PixelAgent:
                 cur = frame(f)
                 if cur is not None:
                     break
+        # BASELINE IS THE PREVIOUS INTERVAL, not this one. Computing it from (prev, cur) and then
+        # crediting the effect of (last.before, cur) compares the SAME frame pair twice, so the
+        # credit can never fire (WATSON 97: 73/73 receipts had moved == baseline).
+        base = getattr(self, "_base", 0)
         if cur is not None and self.prev is not None:
             self._base = sum(r["n"] for r in regions(self.prev, cur, self.cell))
-        # close the previous bet: credit the key that made the frame move more than baseline
+        # close the previous bet: credit the key that moved more than the interval BEFORE it
         if self.last is not None and cur is not None:
             want = self.last["want"]
-            moved, base, rs = self._read_effect(self.last["before"], cur)
-            self._base = base
+            moved, _same, rs = self._read_effect(self.last["before"], cur)
             row = self.aff[(self.game, want)]
             row["tried"] += 1
             row["moved"] += int(moved > base + 8)
