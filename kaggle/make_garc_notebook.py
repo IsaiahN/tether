@@ -150,6 +150,12 @@ _spec.loader.exec_module(_mod)
 PixelAgent = _mod.PixelAgent
 
 RECEIPTS = WORK / 'garc_receipts.jsonl'
+# WATSON 100: the 25-turn flush recorded only the notebook's training pass, not the scorer's
+# games. This ledger is written by EACH Agent instance on EVERY step to a literal working path,
+# so the scorer's own process leaves per-game evidence in the kernel output. One row per decision,
+# no game id or title -- only the game counter, which is a record field, never an input.
+LEDGER = os.environ.get('TETHER_GARC_LEDGER', '/kaggle/working/garc_game_ledger.jsonl')
+GAME_LEDGER = os.environ.get('TETHER_GARC_GAME_LEDGER', '1') == '1'
 
 
 class Agent:
@@ -163,10 +169,23 @@ class Agent:
 
     def step(self, obs, tools):
         start = time.time()
+        elapsed = getattr(obs, 'elapsed_s', 0.0)
         d = self.core.step(obs, tools)
         self.thought_s = time.time() - start
         self.turns += 1
         self.last_action = d['tool'] + ':' + str(d['reason']['key'])
+        if GAME_LEDGER:
+            last = self.core.receipts[-1] if self.core.receipts else {}
+            row = {'game': self.core.game, 'turn': self.turns, 'elapsed_s': elapsed,
+                   'act': d['tool'], 'key': d['reason']['key'],
+                   'residual': d['reason']['residual'],
+                   'credited': last.get('credited'), 'moved': last.get('moved'),
+                   'baseline': last.get('baseline'), 'regions': last.get('regions')}
+            try:
+                with open(LEDGER, 'a', encoding='utf-8') as fh:
+                    fh.write(json.dumps(row) + '\\n')
+            except OSError:
+                pass   # a record failure must never change a decision or end a game
         if self.turns % 25 == 0:
             with open(RECEIPTS, 'a', encoding='utf-8') as fh:
                 for r in self.core.receipts[-25:]:
