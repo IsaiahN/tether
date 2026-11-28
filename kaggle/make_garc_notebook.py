@@ -140,8 +140,13 @@ choose among the controls the brief advertises → record the effect the next fr
 """))
 
 CELLS.append(("code", """from gga.protocol import Action
-sys.path.insert(0, CODE)
-from kaggle.gga_adapter import PixelAgent
+# Load by file path: 'kaggle' is also the name of Kaggle's own SDK package on some images.
+import importlib.util
+_spec = importlib.util.spec_from_file_location('gga_adapter_local',
+                                              os.path.join(CODE, 'kaggle', 'gga_adapter.py'))
+_mod = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_mod)
+PixelAgent = _mod.PixelAgent
 
 RECEIPTS = WORK / 'garc_receipts.jsonl'
 
