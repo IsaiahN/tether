@@ -27,7 +27,11 @@ picked from the game's own brief, and the effect the next frame showed. No game 
 reaches the agent.
 """))
 
-CELLS.append(("code", """import contextlib, io, os, subprocess, sys, threading, time, json
+CELLS.append(("code", """import json
+import os
+import subprocess
+import sys
+import time
 from pathlib import Path
 
 T0 = time.time()
@@ -55,7 +59,10 @@ print('harness', harness, 'kit', kit, 'up in %.1f s' % (time.time() - T0))
 """))
 
 CELLS.append(("code", """# The two Tether datasets, placed and checked exactly as the ARC release did.
-import glob, hashlib, shutil, zipfile
+import glob
+import hashlib
+import shutil
+import zipfile
 
 EMPTY = hashlib.sha256(b'').hexdigest()
 
@@ -86,7 +93,8 @@ def _missing(root, rows, what):
         p = os.path.join(root, rel)
         if h == EMPTY and not os.path.exists(p):
             os.makedirs(os.path.dirname(p), exist_ok=True)
-            open(p, 'wb').close()
+            with open(p, 'wb'):
+                pass
             made.append(rel)
     if made:
         print(what, 'empty files made again:', made)
@@ -101,11 +109,12 @@ def _dataset(marker, name, dst):
     if not found:
         return None
     ds = os.path.dirname(found[0])
-    meta = json.load(open(found[0]))
+    with open(found[0], encoding='utf-8') as fh:
+        meta = json.load(fh)
     print(marker, ds, json.dumps(meta))
     how = _place(ds, name, dst)
-    rows = [ln.rstrip('\\n').split('  ', 1) for ln in
-            open(os.path.join(ds, 'MANIFEST.sha256')) if ln.strip()]
+    with open(os.path.join(ds, 'MANIFEST.sha256'), encoding='utf-8') as fh:
+        rows = [ln.rstrip('\\n').split('  ', 1) for ln in fh if ln.strip()]
     def sha(rel):
         h = hashlib.sha256()
         with open(os.path.join(dst, rel), 'rb') as fh:
@@ -140,9 +149,12 @@ choose among the controls the brief advertises → record the effect the next fr
 `sequence` carries a held key until the next decision, exactly as the starter does.
 """))
 
-CELLS.append(("code", """from gga.protocol import Action
-# Load by file path: 'kaggle' is also the name of Kaggle's own SDK package on some images.
+CELLS.append(("code", """# Load by file path: 'kaggle' is also the name of Kaggle's own SDK package on some images.
 import importlib.util
+
+from gga.protocol import Action
+
+# the adapter is loaded from the attached code dataset, not from sys.path
 _spec = importlib.util.spec_from_file_location('gga_adapter_local',
                                               os.path.join(CODE, 'kaggle', 'gga_adapter.py'))
 _mod = importlib.util.module_from_spec(_spec)
