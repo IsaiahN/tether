@@ -105,6 +105,31 @@ def test_method_carries_across_games_but_not_the_object():
         ga._METHOD_CARRY = was
 
 
+def test_dead_line_is_a_verdict_then_skip():
+    """WATSON 124: a line that does not trend down is set aside; all dead => skip."""
+    ag = ga.PixelAgent(cell=8)
+    o = obs(screen(), {"controls": "Use the arrow keys to steer.", "width": 80, "height": 64})
+    ga._DEAD_WINDOW = 2
+    for _ in range(8):                      # static frames: no control moves the board
+        d = ag.step(o, ())
+    dead = [r for r in ag.receipts if r.get("line_dead")]
+    assert dead, "a flat residual was never declared dead"
+    assert dead[0]["line_dead"] == "arrow" and dead[0]["closure"], dead[0]
+    assert d["tool"] == "skip", "all kinds dead but the agent kept spending turns"
+    assert any(r.get("skip") for r in ag.receipts)
+    ga._DEAD_WINDOW = 4
+    was = ga._DEAD_LINE
+    ga._DEAD_LINE = False
+    try:
+        off = ga.PixelAgent(cell=8)
+        for _ in range(8):
+            off.step(o, ())
+        assert not any(r.get("line_dead") for r in off.receipts), "OFF arm changed behaviour"
+        assert off.step(o, ())["tool"] == "sequence", "OFF arm skipped when it should not"
+    finally:
+        ga._DEAD_LINE = was
+
+
 def test_real_briefs_yield_controls_not_prose():
     """WATSON 111: 'Fly home through' must not produce a Home key; 'arrow keys' must."""
     cases = {
