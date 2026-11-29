@@ -15,10 +15,12 @@ from collections import defaultdict
 
 import numpy as np
 
-# The brief names keys; these are the names GARC publishes (gga.protocol.NAMED_KEYS).
+# Only keys a game brief plausibly names as a CONTROL. Ambiguous words like "Home", "End" or
+# "Tab" were matched out of ordinary prose ("Fly home through") and crowded out real controls
+# (WATSON 111), so they are no longer parsed from text.
 _NAMED = (
     "ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Space", "Enter", "Escape",
-    "Backspace", "Tab", "Shift", "Control", "Alt", "Home", "End", "PageUp", "PageDown",
+    "Shift", "Control", "Alt",
 )
 _SIMPLE = tuple("abcdefghijklmnopqrstuvwxyz0123456789")
 _FALLBACK_KEYS = ("ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Space", "Enter")
@@ -81,10 +83,16 @@ def controls_keys(brief) -> list[str]:
     for k in _NAMED:
         if re.search(r"\b" + re.escape(k) + r"\b", text, flags=re.I) and k not in found:
             found.append(k)
-    for m in re.findall(r"\b([wasd])\b", text, flags=re.I):
-        k = m.upper()
-        if k not in found:
-            found.append(k)
+    # Explicit control tokens only: "WASD" and "arrow keys" name sets of movement keys; single
+    # letters in prose (the article "a", "'s") do not (WATSON 111).
+    if re.search(r"\bWASD\b", text, flags=re.I):
+        for k in ("W", "A", "S", "D"):
+            if k not in found:
+                found.append(k)
+    if re.search(r"arrow\s+keys?", text, flags=re.I):
+        for k in ("ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"):
+            if k not in found:
+                found.append(k)
     if re.search(r"\b(click|mouse|left.click|right.click)\b", text, flags=re.I):
         found.append("@click")
     return found or list(_FALLBACK_KEYS)

@@ -80,10 +80,26 @@ def test_new_game_clears_the_carry_but_not_the_method():
     assert ag.keys  # the method (enumerated controls) survives; the occasion does not
 
 
+def test_real_briefs_yield_controls_not_prose():
+    """WATSON 111: 'Fly home through' must not produce a Home key; 'arrow keys' must."""
+    cases = {
+        "Click Play to start. Use WASD or arrow keys to fly, move the mouse to aim.":
+            {"ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "W", "A", "S", "D", "@click"},
+        "Press any key to begin; use the arrow keys for one grid step per press.":
+            {"ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"},
+        "Use the arrow keys to steer. Press Space to start.":
+            {"ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Space"},
+    }
+    for brief, expected in cases.items():
+        keys = set(ga.controls_keys({"controls": brief}))
+        assert expected <= keys, (brief, expected - keys, keys)
+        assert "Home" not in keys and "A" not in keys - {"A"}, (brief, keys)
+
+
 def test_click_brief_enumerates_positions_not_one_center():
     """WATSON 108: 'Click Play' is a position, not screen centre."""
     ag = ga.PixelAgent(cell=8)
-    o = obs(screen(), {"controls": "Click Play to start. Use WASD or arrow keys to fly.",
+    o = obs(screen(), {"controls": "Click Play to start.",
                        "width": 1600, "height": 1000})
     ag.step(o, ())
     clicks = [k for k in ag.keys if k.startswith('@click:')]
