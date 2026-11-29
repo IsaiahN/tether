@@ -80,6 +80,23 @@ def test_new_game_clears_the_carry_but_not_the_method():
     assert ag.keys  # the method (enumerated controls) survives; the occasion does not
 
 
+def test_click_brief_enumerates_positions_not_one_center():
+    """WATSON 108: 'Click Play' is a position, not screen centre."""
+    ag = ga.PixelAgent(cell=8)
+    o = obs(screen(), {"controls": "Click Play to start. Use WASD or arrow keys to fly.",
+                       "width": 1600, "height": 1000})
+    ag.step(o, ())
+    clicks = [k for k in ag.keys if k.startswith('@click:')]
+    assert len(clicks) == 20, "the click affordance was not expanded into a grid"
+    seen = []
+    for _ in range(6):
+        d = ag.step(obs(screen(), o.info), ())
+        if d['tool'] == 'click':
+            seen.append((d['params']['x'], d['params']['y']))
+    assert len(set(seen)) > 1, "the agent clicked the same centre every time"
+    assert all(0 <= x < 1600 and 0 <= y < 1000 for x, y in seen)
+
+
 def test_refused_and_held_controls_are_read():
     """The harness reports refusals and held keys in last_action; the loop must use them."""
     ag = ga.PixelAgent(cell=8)

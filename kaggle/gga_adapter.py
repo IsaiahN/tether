@@ -118,6 +118,12 @@ class PixelAgent:
         self.keys = controls_keys(info)
         self.width = int((info or {}).get("width", 0)) if isinstance(info, dict) else 0
         self.height = int((info or {}).get("height", 0)) if isinstance(info, dict) else 0
+        # A brief that says "Click Play" names an affordance at a POSITION, not at screen centre
+        # (WATSON 108). Expand it into a coarse grid: each position is its own untried candidate,
+        # and the next frame decides which click paid. No game id, no answer encoded.
+        if "@click" in self.keys:
+            self.keys.remove("@click")
+            self.keys.extend(f"@click:{gx},{gy}" for gx in range(5) for gy in range(4))
 
     def _spec(self, tools, name):
         for t in tools or ():
@@ -219,9 +225,12 @@ class PixelAgent:
 
         # The starter's exact protocol: a hold until the next turn for keys, or a click at the
         # viewport coordinate. `sequence` is the tether routine algebra on GARC's side.
-        if want == "@click":
-            tool, params = "click", {"x": self.width // 2 or 320,
-                                     "y": self.height // 2 or 240}
+        if want.startswith("@click:"):
+            gx, gy = (int(v) for v in want.split(":", 1)[1].split(","))
+            w, h = self.width or 1600, self.height or 1000
+            tool = "click"
+            params = {"x": round((gx + 0.5) * (w - 1) / 5),
+                      "y": round((gy + 0.5) * (h - 1) / 4)}
         else:
             tool = "sequence"
             params = {"steps": [{"keys": [], "duration_ms": 50},
