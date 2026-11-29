@@ -10,6 +10,7 @@ follows our last action. That is the whole habitat (Fig 11).
 from __future__ import annotations
 
 import io
+import os
 import re
 from collections import defaultdict
 
@@ -24,6 +25,10 @@ _NAMED = (
 )
 _SIMPLE = tuple("abcdefghijklmnopqrstuvwxyz0123456789")
 _FALLBACK_KEYS = ("ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Space", "Enter")
+# WATSON 119: only methods cross games, never recordings. A method is a CONTROL-KIND that paid on
+# a previous board, with the object/position dropped; the new board must re-verify it by its own
+# frame change. OFF is byte-identical to the old per-game reset.
+_METHOD_CARRY = os.environ.get('TETHER_GARC_METHOD_CARRY', '1') == '1'
 
 
 def frame(img) -> np.ndarray | None:
@@ -113,9 +118,22 @@ class PixelAgent:
         self.keys: list[str] = list(_FALLBACK_KEYS)
         self.width = self.height = 0
         self.idle: int = 0
+        # the membrane: per-kind method rates, compressed (no object ids, no positions)
+        self.methods: dict = defaultdict(lambda: {"tried": 0, "moved": 0})
+
+    @staticmethod
+    def _kind(key: str) -> str:
+        """The coarser description that can cross: direction, tap, or a click's position kind."""
+        if key.startswith("@click:"):
+            return "@click"
+        if key.startswith("Arrow"):
+            return "arrow"
+        if key in ("Space", "Enter"):
+            return "activate"
+        return "letter"
 
     def new_game(self, obs=None):
-        """The board expands; what the agent failed to bring across is invisible until now."""
+        """The board expands; a carried METHOD is a head start, not a recording (Fig 4)."""
         self.aff = defaultdict(lambda: {"tried": 0, "moved": 0, "refused": 0})
         self.prev = self.last = None
         self.game += 1
@@ -195,7 +213,14 @@ class PixelAgent:
             moved, _same, rs = self._read_effect(self.last["before"], cur)
             row = self.aff[(self.game, want)]
             row["tried"] += 1
-            row["moved"] += int(moved > base + 8)
+            hit = int(moved > base + 8)
+            row["moved"] += hit
+            if _METHOD_CARRY:
+                # compress the success to its kind: the position/object is thrown away, which is
+                # what makes the result reapplicable on a board whose objects are different.
+                m = self.methods[self._kind(want)]
+                m["tried"] += 1
+                m["moved"] += hit
             self.receipts.append({"cycle": self.step_no - 1, "key": want, "moved": moved,
                                   "baseline": base, "regions": len(rs),
                                   "credited": bool(moved > base + 8)})
@@ -218,9 +243,16 @@ class PixelAgent:
 
         # BET: untried controls first; then the ones with the best observed hit rate.
         untried = [k for k in self.keys if self.aff[(self.game, k)]["tried"] == 0]
-        scored = sorted(self.keys, key=lambda k: -(
-            (self.aff[(self.game, k)]["moved"] - self.aff[(self.game, k)]["refused"])
-            / max(1, self.aff[(self.game, k)]["tried"])))
+        def rank(k):
+            r = self.aff[(self.game, k)]
+            local = (r["moved"] - r["refused"]) / max(1, r["tried"])
+            # a carried method is a HEAD START on a board where this control is still untried:
+            # it is re-verified here by the same ground check as everything else (Fig 4 :775).
+            if _METHOD_CARRY and r["tried"] == 0:
+                m = self.methods[self._kind(k)]
+                local += 0.5 * m["moved"] / max(1, m["tried"])
+            return -local
+        scored = sorted(self.keys, key=rank)
         free = [k for k in self.keys if k not in held] or list(self.keys)
         free_untried = [k for k in untried if k in free]
         want = (free_untried[0] if free_untried and (self.idle % 3 == 0 or not scored)

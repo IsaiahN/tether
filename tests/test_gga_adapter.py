@@ -80,6 +80,31 @@ def test_new_game_clears_the_carry_but_not_the_method():
     assert ag.keys  # the method (enumerated controls) survives; the occasion does not
 
 
+def test_method_carries_across_games_but_not_the_object():
+    """WATSON 119: a carried METHOD is a head start on a new board; the recording is dropped."""
+    ag = ga.PixelAgent(cell=8)
+    ag.step(obs(screen()), ())
+    ag.step(obs(screen(shift=10)), ())          # first board: arrow kind credited
+    assert any(m["moved"] for m in ag.methods.values()), "no method was compressed"
+    o = obs(screen(), {"controls": "Use the arrow keys to steer.", "width": 80, "height": 64},
+            elapsed=0.1)
+    ag.step(o, ())                              # new game: elapsed reset marks the boundary
+    assert ag.game == 2
+    assert ga._METHOD_CARRY, "fixture: the carry arm must be on"
+    # no object id or position may be in the carried method
+    assert all(k in ("arrow", "activate", "letter", "@click") for k in ag.methods), (
+        dict(ag.methods))
+    was = ga._METHOD_CARRY
+    ga._METHOD_CARRY = False
+    try:
+        off = ga.PixelAgent(cell=8)
+        off.step(obs(screen()), ())
+        off.step(obs(screen(shift=10)), ())
+        assert not any(v["moved"] for v in off.methods.values()), "OFF arm changed behaviour"
+    finally:
+        ga._METHOD_CARRY = was
+
+
 def test_real_briefs_yield_controls_not_prose():
     """WATSON 111: 'Fly home through' must not produce a Home key; 'arrow keys' must."""
     cases = {
