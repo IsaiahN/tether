@@ -254,15 +254,18 @@ class PixelAgent:
                 m = self.methods[self._kind(k)]
                 local += 0.5 * m["moved"] / max(1, m["tried"])
             return -local
+        # F1 (WATSON 131): the ranking must be CONSUMED. It used to be computed and then ignored
+        # (free came from self.keys in brief order, scored was read only as `not scored`), so no
+        # credit and no carried method could ever change a pick. Iterate the ranked order instead.
         scored = sorted(self.keys, key=rank)
-        free = [k for k in self.keys if k not in held] or list(self.keys)
+        free = [k for k in scored if k not in held] or list(scored)
         free_untried = [k for k in untried if k in free]
         want = (free_untried[0] if free_untried and (self.idle % 3 == 0 or not scored)
                 else (free[0] if free else "Space"))
         # a key that never moved anything after several trials is set aside, not deleted (Fig 6)
         if self.aff[(self.game, want)]["tried"] >= 4 and self.aff[(self.game, want)]["moved"] == 0:
             self.idle += 1
-            want = next((k for k in self.keys
+            want = next((k for k in scored
                          if self.aff[(self.game, k)]["moved"] > 0), want)
 
         # The starter's exact protocol: a hold until the next turn for keys, or a click at the

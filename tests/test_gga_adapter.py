@@ -156,6 +156,19 @@ def test_refused_and_held_controls_are_read():
     assert ag.last['want'] != 'ArrowLeft', "the agent stacked a key already held"
 
 
+def test_credit_reaches_the_pick():
+    """F1: a computed rank must be CONSUMED, not merely printed as `not scored`."""
+    ag = ga.PixelAgent(cell=8)
+    ag.step(obs(screen(), elapsed=12.0), ())          # first bet: ArrowLeft, in brief order
+    # set up a clear preference: ArrowRight has paid twice as often as ArrowLeft
+    ag.aff[(ag.game, "ArrowLeft")].update(tried=3, moved=1)
+    ag.aff[(ag.game, "ArrowRight")].update(tried=3, moved=2)
+    ag.idle = 1                                       # force the exploitation branch
+    d = ag.step(obs(screen(), elapsed=12.2), ())
+    assert d["params"]["steps"][1]["keys"][0] == "ArrowRight", (
+        "the ranking was computed and discarded; the agent picked brief order")
+
+
 def test_credit_compares_two_different_intervals():
     """WATSON 97: baseline and effect from the SAME frame pair can never credit an action."""
     ag = ga.PixelAgent(cell=8)
