@@ -207,7 +207,13 @@ class PixelAgent:
 
     def step(self, obs, tools=()):  # noqa: ARG002  the interface supplies tools; the brief names the keys
         elapsed = float(getattr(obs, "elapsed_s", 0.0) or 0.0)
-        if self.prev is None or elapsed < 0.5:
+        # F3: elapsed_s is game seconds since THIS game's start and starts again near 0 when the
+        # same Agent is handed the next game (gga/protocol.py). A threshold conflates a new game
+        # with an early step in the current one and wipes the book every step under 0.5 s. Read the
+        # context-key change instead: the clock going backwards, or no previous frame at all.
+        boundary = self.prev is None or elapsed < getattr(self, "_last_elapsed", elapsed)
+        self._last_elapsed = elapsed
+        if boundary:
             self.new_game(obs)
         self.step_no += 1
         base = getattr(self, "_base", 0)

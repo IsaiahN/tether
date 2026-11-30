@@ -172,6 +172,19 @@ def test_held_letters_are_normalised_and_all_held_releases():
         "all controls held: the agent stacked or gave up instead of releasing")
 
 
+def test_new_game_uses_clock_reset_not_a_threshold():
+    """F3: a half-second threshold wiped aff/receipts on every early step of the same game."""
+    ag = ga.PixelAgent(cell=8)
+    ag.step(obs(screen(), elapsed=0.1), ())
+    g = ag.game
+    ag.aff[(g, "ArrowLeft")]["tried"] = 7      # a book that must survive early steps
+    ag.step(obs(screen(), elapsed=0.2), ())    # still the same game, still under 0.5 s
+    assert ag.game == g, "an early step was mistaken for a new game"
+    assert ag.aff[(g, "ArrowLeft")]["tried"] >= 7, "the book was wiped"
+    ag.step(obs(screen(), elapsed=0.05), ())   # clock went backwards: a real context boundary
+    assert ag.game == g + 1, "the new game was not detected"
+
+
 def test_credit_reaches_the_pick():
     """F1: a computed rank must be CONSUMED, not merely printed as `not scored`."""
     ag = ga.PixelAgent(cell=8)
