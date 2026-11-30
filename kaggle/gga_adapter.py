@@ -122,9 +122,8 @@ def controls_keys(brief) -> list[str]:
 class PixelAgent:
     """One loop: perceive · bet · be wrong · mint · promote · act, per decision."""
 
-    def __init__(self, cell: int = 16, explore: float = 0.35):
+    def __init__(self, cell: int = 16):
         self.cell = cell
-        self.explore = explore
         self.aff: dict = defaultdict(lambda: {"tried": 0, "moved": 0, "refused": 0})
         self.prev: np.ndarray | None = None
         self.last: dict | None = None
