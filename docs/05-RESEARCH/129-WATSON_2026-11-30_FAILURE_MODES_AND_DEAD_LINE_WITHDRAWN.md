@@ -4,6 +4,14 @@ User (relaying Isaiah's standing doctrine), 2026-11-30: "oh that is foolishness 
 
 Files read this session: the figure text (`C:\TETHER_RUNS\CLEANUP_2026-11-21\figtext.txt`), `CLAUDE.md`, `docs/05-RESEARCH/47/56/01/104/123/124/125/126/128`, `INDEX.md`, `git log` for tether and both Ouroboros repos, and the Ouroboros files quoted below. This is a compilation of the record, not new doctrine. WATSON 124 is kept as evidence and annotated here, not deleted.
 
+> **ANNOTATION 2026-11-30 (WATSON 130):** this catalogue was built from working trees and one
+> branch's history. The user corrected the scope — the literal repos, every branch, commit bodies
+> and notes. WATSON 130 (`130-WATSON_2026-11-30_ALL_BRANCH_FAILURE_MODES.md`) is the all-branch
+> record: it adds Isaiah's annotated seven with remedies, WATSON 22's seats' failure table,
+> `DERIVATIONS_LOG.md` M1/M3/M6/M7/M8, and Ouroboros's declared dominant failure mode
+> "INSTRUMENTS THAT LIE". Both repos were fetched from GitHub; neither has git notes. Keep this
+> file as the record of what the narrower search saw.
+
 ===============================================================================
 PART 0 — THE RULING: WATSON 124 IS WITHDRAWN
 ===============================================================================
