@@ -29,10 +29,8 @@ _FALLBACK_KEYS = ("ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Space", "E
 # a previous board, with the object/position dropped; the new board must re-verify it by its own
 # frame change. OFF is byte-identical to the old per-game reset.
 _METHOD_CARRY = os.environ.get('TETHER_GARC_METHOD_CARRY', '1') == '1'
-# WATSON 124: a residual that persists and does not trend down is a VERDICT with kind and scope.
-# Set the dead KIND aside, try another, and skip when all are dead rather than burn the budget.
-_DEAD_LINE = os.environ.get('TETHER_GARC_DEAD_LINE', '1') == '1'
-_DEAD_WINDOW = 4
+# WATSON 124 was WITHDRAWN (WATSON 129): a flat residual is a filter, never a verdict. Refuse the
+# ROUTE in its context, never the actuator kind globally, and re-engage rather than skip.
 
 
 def frame(img) -> np.ndarray | None:
@@ -124,9 +122,6 @@ class PixelAgent:
         self.idle: int = 0
         # the membrane: per-kind method rates, compressed (no object ids, no positions)
         self.methods: dict = defaultdict(lambda: {"tried": 0, "moved": 0})
-        # WATSON 124: a residual that persists and does not trend down is a verdict, not more trials
-        self.line_series: dict = defaultdict(list)
-        self.dead: set = set()
 
     @staticmethod
     def _kind(key: str) -> str:
@@ -147,8 +142,6 @@ class PixelAgent:
         self.step_no = 0
         self.receipts = []
         self.idle = 0
-        self.line_series = defaultdict(list)
-        self.dead = set()
         info = getattr(obs, "info", None) if obs is not None else None
         self.keys = controls_keys(info)
         self.width = int((info or {}).get("width", 0)) if isinstance(info, dict) else 0
@@ -233,19 +226,6 @@ class PixelAgent:
             self.receipts.append({"cycle": self.step_no - 1, "key": want, "moved": moved,
                                   "baseline": base, "regions": len(rs),
                                   "credited": bool(moved > base + 8)})
-            if _DEAD_LINE:
-                # the shrinking test on the residual: a KIND whose effect persists at zero across
-                # a window is refused, once, with kind and closure recorded (Fig 5 :847, Fig 13).
-                kind = self._kind(want)
-                series = self.line_series[kind]
-                series.append(moved - base)
-                if (kind not in self.dead and len(series) >= _DEAD_WINDOW
-                        and not any(e > 8 for e in series[-_DEAD_WINDOW:])):
-                    self.dead.add(kind)
-                    self.receipts.append({"cycle": self.step_no - 1, "line_dead": kind,
-                                          "tried": len(series),
-                                          "closure": sorted({k for k in self.keys
-                                                             if self._kind(k) == kind})})
             if len(self.receipts) > 400:
                 self.receipts.pop(0)
         self.prev = cur
@@ -276,17 +256,6 @@ class PixelAgent:
             return -local
         scored = sorted(self.keys, key=rank)
         free = [k for k in self.keys if k not in held] or list(self.keys)
-        if _DEAD_LINE:
-            free = [k for k in free if self._kind(k) not in self.dead]
-            if not free:
-                self.receipts.append({"cycle": self.step_no - 1, "skip": True,
-                                      "dead": sorted(self.dead),
-                                      "reason": "all control kinds exhausted; do not spend the "
-                                                "budget on a line already declared dead"})
-                self.last = None
-                return {"tool": "skip", "params": {}, "reason": {
-                    "residual": base, "key": "-", "untried": 0, "game": self.game,
-                    "dead": sorted(self.dead)}}
         free_untried = [k for k in untried if k in free]
         want = (free_untried[0] if free_untried and (self.idle % 3 == 0 or not scored)
                 else (free[0] if free else "Space"))
