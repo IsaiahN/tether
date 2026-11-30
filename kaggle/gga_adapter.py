@@ -74,6 +74,20 @@ def regions(before: np.ndarray, after: np.ndarray, cell: int = 16) -> list[dict]
     return out
 
 
+_KEY_ALIASES = {"space": "Space", "enter": "Enter", "esc": "Escape",
+                "ctrl": "Control", "shift": "Shift", "alt": "Alt"}
+
+
+def _norm_key(key: str) -> str:
+    """The harness's own key spelling (gga/protocol.py:normalize_key): 'A' -> 'a'."""
+    s = str(key).strip()
+    if s in _KEY_ALIASES:
+        return _KEY_ALIASES[s]
+    if s.lower().startswith("arrow") and len(s) > 5:
+        return "Arrow" + s[5:].capitalize()
+    return s.lower() if len(s) == 1 else s
+
+
 def controls_keys(brief) -> list[str]:
     """Enumerate the controls the brief actually ADVERTISES; no per-game policy."""
     text = ""
@@ -230,14 +244,13 @@ class PixelAgent:
                 self.receipts.pop(0)
         self.prev = cur
 
-        # The harness already reports whether our last reply was accepted and what is held now
-        # (gga/protocol.py: ok/error/dropped/program). Ignoring it is a residual from contact
-        # that is handed to us (Fig 1): a refused key must not count as a hit, and a key already
-        # held must not be stacked again.
+        # The harness reports BOTH: `held` is a TOP-LEVEL observation field (gga/gateway.py:93-95),
+        # while last_action carries only ok/error/dropped/etc (protocol.py:130-149) -- it has NO
+        # `program`. WATSON 104 read last_action['program'] and its fixture supplied that synthetic
+        # field, so the check matched nothing in the real harness (Ouroboros: "instruments that lie").
+        # A refused key must not earn a credit; a held key must not be stacked again (Fig 1/Fig 11).
         la = getattr(obs, 'last_action', None) or {}
-        held = set()
-        for step in (la.get('program') or ()):
-            held.update(step.get('keys') or ())
+        held = {_norm_key(k) for k in ((getattr(obs, 'held', None) or {}).get('keys') or ())}
         if (la.get('ok') is False or la.get('dropped')) and self.last is not None:
             row = self.aff[(self.game, self.last['want'])]
             row['refused'] += 1
@@ -258,15 +271,22 @@ class PixelAgent:
         # (free came from self.keys in brief order, scored was read only as `not scored`), so no
         # credit and no carried method could ever change a pick. Iterate the ranked order instead.
         scored = sorted(self.keys, key=rank)
-        free = [k for k in scored if k not in held] or list(scored)
+        free = [k for k in scored if _norm_key(k) not in held]
+        if not free:
+            # Every candidate is held. Restore contact rather than stack a held key or give up:
+            # `wait(release_inputs=True)` releases the program's held state (protocol.py:432-435).
+            self.last = None
+            return {"tool": "wait", "params": {"duration_ms": 50, "release_inputs": True},
+                    "reason": {"residual": base, "key": "-", "untried": 0, "game": self.game,
+                               "reason": "all controls held; release, do not stack"}}
         free_untried = [k for k in untried if k in free]
         want = (free_untried[0] if free_untried and (self.idle % 3 == 0 or not scored)
                 else (free[0] if free else "Space"))
         # a key that never moved anything after several trials is set aside, not deleted (Fig 6)
         if self.aff[(self.game, want)]["tried"] >= 4 and self.aff[(self.game, want)]["moved"] == 0:
             self.idle += 1
-            want = next((k for k in scored
-                         if self.aff[(self.game, k)]["moved"] > 0), want)
+            want = next((k for k in scored if _norm_key(k) not in held
+                         and self.aff[(self.game, k)]["moved"] > 0), want)
 
         # The starter's exact protocol: a hold until the next turn for keys, or a click at the
         # viewport coordinate. `sequence` is the tether routine algebra on GARC's side.

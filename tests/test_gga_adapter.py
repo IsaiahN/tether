@@ -22,7 +22,7 @@ ga = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(ga)
 
 
-def obs(image=None, info=None, elapsed=10.0):
+def obs(image=None, info=None, elapsed=10.0, held=None):
     o = types.SimpleNamespace()
     o.image = image
     o.info = info or {"controls": "ArrowLeft / ArrowRight to move, Space to jump",
@@ -30,6 +30,7 @@ def obs(image=None, info=None, elapsed=10.0):
     o.frames = ()
     o.history = ()
     o.last_action = {}
+    o.held = held or {}             # gga/gateway.py:93 -- a TOP-LEVEL field, not in last_action
     o.elapsed_s = elapsed
     return o
 
@@ -139,7 +140,7 @@ def test_click_brief_enumerates_positions_not_one_center():
 
 
 def test_refused_and_held_controls_are_read():
-    """The harness reports refusals and held keys in last_action; the loop must use them."""
+    """F2: refusals come in last_action; held keys come in the top-level `held` field."""
     ag = ga.PixelAgent(cell=8)
     ag.step(obs(screen()), ())
     key = ag.last['want']   # the action that the NEXT observation says was refused
@@ -150,10 +151,25 @@ def test_refused_and_held_controls_are_read():
     assert ag.aff[(ag.game, key)]['refused'] == 1, "a refused action was not recorded"
 
     o2 = obs(screen(shift=8))
-    o2.last_action = {'ok': True, 'program': [{'keys': ['ArrowLeft'], 'duration_ms': 0}]}
+    o2.held = {'keys': ['ArrowRight']}         # protocol.py:125 / gateway.py:93
     ag.keys = ['ArrowLeft', 'ArrowRight', 'Space']
     ag.step(o2, ())
-    assert ag.last['want'] != 'ArrowLeft', "the agent stacked a key already held"
+    assert ag.last['want'] != 'ArrowRight', "the agent stacked a key already held"
+
+
+def test_held_letters_are_normalised_and_all_held_releases():
+    """The harness lists 'a' where our brief enumerated 'A'; and all-held must restore contact."""
+    ag = ga.PixelAgent(cell=8)
+    ag.step(obs(screen()), ())
+    ag.keys = ['A', 'W']
+    o = obs(screen(), held={'keys': ['a']})
+    d = ag.step(o, ())
+    assert d['params']['steps'][1]['keys'][0] == 'W', "harness 'a' did not exclude our 'A'"
+
+    o2 = obs(screen(), held={'keys': ['a', 'w']})
+    d2 = ag.step(o2, ())
+    assert d2['tool'] == 'wait' and d2['params']['release_inputs'] is True, (
+        "all controls held: the agent stacked or gave up instead of releasing")
 
 
 def test_credit_reaches_the_pick():
