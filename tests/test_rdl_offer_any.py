@@ -41,6 +41,30 @@ def test_offer_fires_at_most_once_per_preload():
     assert len(o.rows) == 1, o.rows
 
 
+def test_released_preloads_contribute_attached_entries_as_low_weight_candidates():
+    o = stub()
+    o._rdl["released"] = {"p1", "p2"}
+    o._rdl["by_entry"] = {"e1": ["p1"], "e2": ["p2"], "e3": ["never-released"]}
+    o._rdl_candidates = types.MethodType(tether.Agent._rdl_candidates, o)
+    got = o._rdl_candidates([("lit0", 1.0), ("e1", 0.5)])
+    assert got == [("e2", 0.0)], got
+    assert all(w == 0.0 for _e, w in got), "candidates must enter at the lowest weight"
+    assert "e1" not in [e for e, _w in got], "an already-lit entry must not be duplicated"
+
+
+def test_candidate_off_arm_is_empty():
+    o = stub()
+    o._rdl["released"] = {"p1"}
+    o._rdl["by_entry"] = {"e1": ["p1"]}
+    o._rdl_candidates = types.MethodType(tether.Agent._rdl_candidates, o)
+    was = tether._RDL_CANDIDATES
+    try:
+        tether._RDL_CANDIDATES = False
+        assert o._rdl_candidates([]) == [], "OFF arm changed behaviour"
+    finally:
+        tether._RDL_CANDIDATES = was
+
+
 def test_off_arm_restores_the_old_exact_equal_condition():
     o = stub()
     was = tether._RDL_OFFER_ANY

@@ -2028,6 +2028,11 @@ _RDL = armflag.arm("TETHER_RDL", default=True)  # RDL piece 3: released preloads
 # asked TOPK window. The old condition also required an unattached entry with the exact same base
 # order, which never occurred on ls20 (rdl_offer 0 in 8,426 rows). OFF: old narrow condition.
 _RDL_OFFER_ANY = armflag.arm("TETHER_RDL_OFFER_ANY", default=True)
+# WATSON 139 stage 2 (candidates-only): a RELEASED preload contributes the library entries it
+# already attaches to (ATTRIBUTE_INDEX names) to this lookup's candidate list at the LOWEST weight.
+# No new Term compiler, no gate override, no standing: the usual reach/bargain/ground judge them.
+_RDL_CANDIDATES = armflag.arm("TETHER_RDL_CANDIDATES", default=True)
+_RDL_CAND_CAP = 8
 # THE PARSER REBUILT BETWEEN GENERATIONS (NEXT_STEPS 2026-11-16 item 4; write-up 42 item 7):
 # at lineage save, rdl_parse.parse(stats=...) re-renders the preload from the carried rdl_n
 # counts. The shipped library/ is a READ-ONLY DATASET ON KAGGLE, so the stamped copy is written
@@ -8492,6 +8497,10 @@ class Agent:
                 changed[a] = 1
             changed.update({r: 1 for r, base in compile_term.CHANGE_OF.items() if base == a})
         lit = lib.light(changed) if changed and lib is not None else []
+        if _RDL_CANDIDATES and self._rdl is not None and lit:
+            # WATSON 139 stage 2: released preloads contribute attached library entries as
+            # candidates at the LOWEST weight -- a filter on what search sees, never a verdict.
+            lit = lit + self._rdl_candidates(lit)
         _extra: set = set()
         if _LIBRARY_ABDUCE and changed and lib is not None:
             _fwd = {k for k, _w in lit}
@@ -8889,6 +8898,27 @@ class Agent:
         n = rd["stats_n"].setdefault((st["corpus"], st["tier"]), {})
         f = {"rdl_offer": "offered", "rdl_settle": "settled", "rdl_refuse": "refused"}[event]
         n[f] = n.get(f, 0) + 1
+
+    def _rdl_candidates(self, lit: list) -> list:
+        """WATSON 139: released preloads contribute their ATTACHED LIBRARY ENTRIES as candidates.
+
+        These are entries already in the library (ATTRIBUTE_INDEX names), not new Terms: this adds
+        nothing to the grammar and gives nothing standing. They enter at the lowest weight, so the
+        normal tier/overlap order, reach verdict, bargain and ground still decide. Cap keeps a
+        1,494-preload file from swamping one lookup. OFF arm: no candidates.
+        """
+        rd = self._rdl
+        if rd is None or not _RDL_CANDIDATES:
+            return []
+        have = {e[0] for e in lit}
+        out = []
+        for entry in sorted(rd["by_entry"]):
+            if entry in have or len(out) >= _RDL_CAND_CAP:
+                continue
+            if any(pid in rd["released"] for pid in rd["by_entry"][entry]):
+                out.append((entry, 0.0))
+                have.add(entry)
+        return out
 
     def _rdl_offers(self, keyed: list, window: list, slot: str) -> None:
         """rdl_offer, once per released preload whose attached entry ENTERED the asked TOPK window.

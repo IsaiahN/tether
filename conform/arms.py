@@ -3503,6 +3503,12 @@ ARMS: dict[str, str] = {
                             "order; on ls20 12 cycles it fired 0 times in 8,426 rows and the C5 "
                             "loop had no input. Still a witness: no standing, no reach, no library "
                             "change. OFF: original exact-equal comparator. default ON",
+    "TETHER_RDL_CANDIDATES": "WATSON 139 stage 2 (candidates-only): a RELEASED preload contributes "
+                             "the library entries it already attaches to (ATTRIBUTE_INDEX names) "
+                             "to this lookup's candidate list at the LOWEST weight, capped. No new "
+                             "Term compiler, no gate override, no standing, nothing added to the "
+                             "grammar; the usual reach verdict, bargain and ground decide. "
+                             "OFF: no candidates. default ON",
     "TETHER_RDL_REBUILD": "Isaiah's C5 loop closed between generations (NEXT_STEPS 2026-11-16 "
                           "item 4; write-up 42 item 7): at lineage save, ONE rdl_parse.render "
                           "(parse(stats=...)) call re-renders the preload from the carried rdl_n "
