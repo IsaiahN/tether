@@ -2024,6 +2024,10 @@ _BANK_SHARE = armflag.arm("TETHER_BANK_SHARE", default=True)
 # increments (rdl_n, the obg_n pattern). rdl_store / rdl_release missing, or no preload file: inert,
 # one row saying why. OFF: nothing loaded, no order change, no rows.
 _RDL = armflag.arm("TETHER_RDL", default=True)  # RDL piece 3: released preloads order ties
+# WATSON 137 stage 1: an offer is the WITNESS that a released preload's attached entry entered the
+# asked TOPK window. The old condition also required an unattached entry with the exact same base
+# order, which never occurred on ls20 (rdl_offer 0 in 8,426 rows). OFF: old narrow condition.
+_RDL_OFFER_ANY = armflag.arm("TETHER_RDL_OFFER_ANY", default=True)
 # THE PARSER REBUILT BETWEEN GENERATIONS (NEXT_STEPS 2026-11-16 item 4; write-up 42 item 7):
 # at lineage save, rdl_parse.parse(stats=...) re-renders the preload from the carried rdl_n
 # counts. The shipped library/ is a READ-ONLY DATASET ON KAGGLE, so the stamped copy is written
@@ -8887,14 +8891,22 @@ class Agent:
         n[f] = n.get(f, 0) + 1
 
     def _rdl_offers(self, keyed: list, window: list, slot: str) -> None:
-        """rdl_offer, once per preload: an entry in the asked window that priority put AHEAD of an
-        otherwise-equal unattached entry (the first time the release moved an order)."""
+        """rdl_offer, once per released preload whose attached entry ENTERED the asked TOPK window.
+
+        WATSON 137: the C5 witness names the event that happened. The old condition added a second,
+        accidental requirement -- an unattached entry with the exact same base order -- so the
+        witness fired 0 times in 8,426 rows on ls20 and the feedback loop had no input. Fig 9 :60:
+        a filter for the budget, a witness for the verdict; an offer stays a witness and writes no
+        standing and no reach. OFF arm: the original exact-equal comparator.
+        """
         rd = self._rdl
+        if rd is None:
+            return
         info = {e[0]: (b, r) for b, r, e in keyed}
-        plain = {b for b, r, _e in keyed if r == (1,)}
+        plain = {b for b, r, _e in keyed if r == (1,)} if not _RDL_OFFER_ANY else None
         for e in window:
             b, r = info[e[0]]
-            if r[:1] != (0,) or b not in plain:
+            if r[:1] != (0,) or (plain is not None and b not in plain):
                 continue
             pid = rd["rank"][e[0]][1]
             if pid in rd["offered"]:
