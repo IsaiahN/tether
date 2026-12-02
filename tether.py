@@ -2033,6 +2033,18 @@ _RDL_OFFER_ANY = armflag.arm("TETHER_RDL_OFFER_ANY", default=True)
 # No new Term compiler, no gate override, no standing: the usual reach/bargain/ground judge them.
 _RDL_CANDIDATES = armflag.arm("TETHER_RDL_CANDIDATES", default=True)
 _RDL_CAND_CAP = 8
+# WATSON 142: the declared, provenanced filter/translator. Card tokens map to EXISTING vocabulary
+# only; no new atoms, no standing, no price. Unmapped tokens are recorded, never offered.
+_RDL_TRANSLATE = armflag.arm("TETHER_RDL_TRANSLATE", default=True)
+
+
+def _rdl_translator():
+    """The translator module, or None when absent. Never kept in agent state (deepcopy)."""
+    try:
+        import rdl_translate
+        return rdl_translate
+    except ImportError:
+        return None
 # THE PARSER REBUILT BETWEEN GENERATIONS (NEXT_STEPS 2026-11-16 item 4; write-up 42 item 7):
 # at lineage save, rdl_parse.parse(stats=...) re-renders the preload from the carried rdl_n
 # counts. The shipped library/ is a READ-ONLY DATASET ON KAGGLE, so the stamped copy is written
@@ -8798,6 +8810,16 @@ class Agent:
               "by_entry": by_entry, "stats_n": {}, "released": set(), "offered": set(),
               "carried": {}, "rows": [], "policy": [], "released_at": {}, "levels": 0,
               "rank": {}, "term_entry": {}}
+        tr = _rdl_translator() if _RDL_TRANSLATE else None
+        if tr is not None:
+            try:
+                rd["token_map"] = tr.load_map()
+                rd["known"] = {v["target"] for v in rd["token_map"].values()}
+                rd["translated"] = {}
+            except (OSError, ValueError, KeyError, TypeError) as e:
+                self.led.record(0, "IMPORT", "@rdl", "rdl_translate_inert", why=str(e)[:300],
+                                reads="the declared token map did not load; no translation")
+                tr = None
         self._rdl_release("birth", rd)
         return rd
 
@@ -8918,6 +8940,25 @@ class Agent:
             if any(pid in rd["released"] for pid in rd["by_entry"][entry]):
                 out.append((entry, 0.0))
                 have.add(entry)
+        if _RDL_TRANSLATE and "token_map" in rd:
+            tr = _rdl_translator()
+            if tr is not None:
+                for pid in sorted(rd["released"]):
+                    p = rd["preloads"].get(pid)
+                    if p is None or getattr(p, "tier", None) != 4:
+                        continue
+                    targets, unmapped = tr.translate(str(getattr(p, "text", "")),
+                                                     rd["token_map"], rd["known"])
+                    rd["translated"].setdefault(pid, (targets, unmapped))
+                    if unmapped:
+                        self.led.record(self.cycle, "IMPORT", "@rdl", "rdl_untranslatable",
+                                        **_rdl_stamp(p), count=len(unmapped),
+                                        tokens=sorted(unmapped)[:20],
+                                        reads="C2: recorded, never offered; no atom, no standing")
+                    for target in targets:
+                        if target not in have and len(out) < _RDL_CAND_CAP:
+                            out.append((target, 0.0))
+                            have.add(target)
         return out
 
     def _rdl_offers(self, keyed: list, window: list, slot: str) -> None:

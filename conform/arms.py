@@ -3509,6 +3509,12 @@ ARMS: dict[str, str] = {
                              "Term compiler, no gate override, no standing, nothing added to the "
                              "grammar; the usual reach verdict, bargain and ground decide. "
                              "OFF: no candidates. default ON",
+    "TETHER_RDL_TRANSLATE": "WATSON 142: the declared, provenanced card-token translator ("
+                            "library/rdl_token_map.json, 14 exact matches cited from grammar.py / "
+                            "grammar.json substrate) maps tier-4 card text to EXISTING vocabulary "
+                            "as low-weight candidates. No new atoms, no standing, no price; "
+                            "unmapped tokens are recorded rdl_untranslatable, never offered. "
+                            "OFF: no map loaded, no rows. default ON",
     "TETHER_RDL_REBUILD": "Isaiah's C5 loop closed between generations (NEXT_STEPS 2026-11-16 "
                           "item 4; write-up 42 item 7): at lineage save, ONE rdl_parse.render "
                           "(parse(stats=...)) call re-renders the preload from the carried rdl_n "

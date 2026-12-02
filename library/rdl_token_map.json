@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "rule": "no suffix/homonym matches, no new atoms, no standing",
+  "what": "exact-match card token -> existing vocabulary; WATSON 142"
+ },
+ "tokens": {
+  "because": {
+   "source": "grammar.py PRIMES/HEADS/TERMINALS",
+   "target": "BECAUSE"
+  },
+  "changed": {
+   "source": "grammar.py PRIMES/HEADS/TERMINALS",
+   "target": "CHANGED"
+  },
+  "energy": {
+   "source": "library/grammar.json substrate",
+   "target": "energy"
+  },
+  "gradient": {
+   "source": "library/grammar.json substrate",
+   "target": "gradient"
+  },
+  "network": {
+   "source": "library/grammar.json substrate",
+   "target": "network"
+  },
+  "none": {
+   "source": "grammar.py PRIMES/HEADS/TERMINALS",
+   "target": "NONE"
+  },
+  "not": {
+   "source": "grammar.py PRIMES/HEADS/TERMINALS",
+   "target": "NOT"
+  },
+  "rule": {
+   "source": "library/grammar.json substrate",
+   "target": "rule"
+  },
+  "see": {
+   "source": "grammar.py PRIMES/HEADS/TERMINALS",
+   "target": "SEE"
+  },
+  "some": {
+   "source": "grammar.py PRIMES/HEADS/TERMINALS",
+   "target": "SOME"
+  },
+  "space": {
+   "source": "library/grammar.json substrate",
+   "target": "space"
+  },
+  "spectrum": {
+   "source": "library/grammar.json substrate",
+   "target": "spectrum"
+  },
+  "time": {
+   "source": "library/grammar.json substrate",
+   "target": "time"
+  },
+  "touch": {
+   "source": "grammar.py PRIMES/HEADS/TERMINALS",
+   "target": "TOUCH"
+  }
+ }
+}

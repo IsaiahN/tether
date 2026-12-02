@@ -65,6 +65,54 @@ def test_candidate_off_arm_is_empty():
         tether._RDL_CANDIDATES = was
 
 
+def test_translate_is_an_exact_provenanced_lookup():
+    import rdl_translate
+    mapping = {"space": {"target": "space", "source": "grammar.json substrate"},
+               "see": {"target": "SEE", "source": "grammar.py HEADS"}}
+    targets, unmapped = rdl_translate.translate("state asks for space and SEE", mapping,
+                                                {"space", "SEE"})
+    assert targets == ["SEE", "space"], (targets, unmapped)
+    assert set(unmapped) == {"and", "asks", "for", "state"}, unmapped
+    assert rdl_translate.self_check(), "the shipped map must be fully provenanced"
+
+
+def test_translated_targets_are_candidates_and_unmapped_are_recorded():
+    o = stub()
+    logged = []
+    o.led = types.SimpleNamespace(record=lambda *a, **k: logged.append((a, k)))
+    o._rdl["released"] = {"p4"}
+    o._rdl["by_entry"] = {}
+    o._rdl["preloads"] = {"p4": types.SimpleNamespace(
+        pid="p4", tier=4, stage="core_rule", text="state asks for space and SEE",
+        source={"corpus": "cards", "parser": "rdl_parse"})}
+    o._rdl["token_map"] = {"space": {"target": "space", "source": "grammar.json substrate"},
+                           "see": {"target": "SEE", "source": "grammar.py HEADS"}}
+    o._rdl["known"] = {"space", "SEE"}
+    o._rdl["translated"] = {}
+    o._rdl_candidates = types.MethodType(tether.Agent._rdl_candidates, o)
+    got = o._rdl_candidates([])
+    assert ("space", 0.0) in got and ("SEE", 0.0) in got, got
+    assert any(a[-1] == "rdl_untranslatable" for a, _k in logged), logged
+    assert o._rdl["translated"]["p4"][1], "unmapped tokens must be recorded"
+
+
+def test_translate_off_arm_is_empty():
+    o = stub()
+    o._rdl["released"] = {"p4"}
+    o._rdl["by_entry"] = {}
+    o._rdl["preloads"] = {"p4": types.SimpleNamespace(pid="p4", tier=4, text="space")}
+    o._rdl["token_map"] = {"space": {"target": "space", "source": "x"}}
+    o._rdl["known"] = {"space"}
+    o._rdl["translated"] = {}
+    o._rdl_candidates = types.MethodType(tether.Agent._rdl_candidates, o)
+    was = tether._RDL_TRANSLATE
+    try:
+        tether._RDL_TRANSLATE = False
+        assert o._rdl_candidates([]) == [], "OFF arm changed behaviour"
+    finally:
+        tether._RDL_TRANSLATE = was
+
+
 def test_off_arm_restores_the_old_exact_equal_condition():
     o = stub()
     was = tether._RDL_OFFER_ANY
