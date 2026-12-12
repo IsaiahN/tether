@@ -1,0 +1,321 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 5200" font-family="Cambria, Georgia, Times New Roman, serif">
+<rect width="1400" height="5200" fill="#ffffff"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1a7f5a"/></marker>
+</defs>
+
+<!-- HEADER -->
+<text x="70" y="48" font-size="15" fill="#8a8a80" font-weight="600" letter-spacing="3">FIGURE 14 - PROVISION</text>
+<text x="70" y="88" font-size="30" fill="#111111" font-weight="700">The Six Readings: Every Term Is an Instrument, Every Reading Is a Projection</text>
+<text x="70" y="116" font-size="16" fill="#5f5f5f">Each reading is complete for one question and blind to what the others hold; the discarded readings re-enter the projection as noise.</text>
+<text x="700" y="146" text-anchor="middle" font-size="16" fill="#8f2f24" font-weight="600">A reading is a use, not a term: the six are the only members, and no reading is a seventh.</text>
+<line x1="70" y1="166" x2="1330" y2="166" stroke="#111111" stroke-width="3"/>
+
+<!-- SECTION 1: THE INSTRUMENT LAW -->
+<text x="70" y="212" font-size="15" fill="#8a8a80" font-weight="600" letter-spacing="2">THE INSTRUMENT LAW</text>
+<text x="70" y="242" font-size="21" fill="#1a1a1a" font-weight="600">Every term reads the web as itself.</text>
+<text x="70" y="270" font-size="16" fill="#454545">Each reading is complete for one question and blind to what the other readings hold: adjacency is not duration, an ordering is not a</text>
+<text x="70" y="294" font-size="16" fill="#454545">pathway, a pathway is not a direction. (Fig 13 :35-36.) The six instruments, what each reads the web as, and what each discards:</text>
+
+<rect x="70" y="316" width="610" height="588" rx="8" fill="#eef4f2" stroke="#1a7f5a" stroke-width="2"/>
+<text x="100" y="350" font-size="18" fill="#1a1a1a" font-weight="600">the states, as instruments</text>
+<line x1="100" y1="366" x2="650" y2="366" stroke="#dcdcdc" stroke-width="1.5"/>
+<text x="100" y="396" font-size="17" fill="#1a1a1a" font-weight="600">time</text>
+<text x="250" y="396" font-size="15.5" fill="#5f5f5f">reads the sequence: the web as its cost-ordering</text>
+<text x="250" y="420" font-size="13.5" fill="#7a7a72">read by the ordered succession of differences (Fig 13 :21)</text>
+<text x="250" y="438" font-size="13.5" fill="#7a7a72">- a measurement clause:</text>
+<text x="250" y="456" font-size="13.5" fill="#7a7a72">how the instrument distinguishes the unit, not a construction claim</text>
+<text x="250" y="478" font-size="14.5" fill="#b03a2e">discards the branching &#8594; it re-enters as the fan-out</text>
+<text x="100" y="508" font-size="17" fill="#1a1a1a" font-weight="600">space</text>
+<text x="250" y="508" font-size="15.5" fill="#5f5f5f">reads the adjacency: the web as a graph's shape</text>
+<text x="250" y="532" font-size="13.5" fill="#7a7a72">read by the relations of coexistence (near, far, between, contained) -</text>
+<text x="250" y="550" font-size="13.5" fill="#7a7a72">a measurement clause, not a construction claim</text>
+<text x="250" y="572" font-size="14.5" fill="#b03a2e">discards the ordering &#8594; it re-enters as the flat gradient</text>
+<text x="100" y="602" font-size="17" fill="#1a1a1a" font-weight="600">energy</text>
+<text x="250" y="602" font-size="15.5" fill="#5f5f5f">reads the budget: what can be afforded</text>
+<text x="250" y="626" font-size="13.5" fill="#7a7a72">read by the conserved count over the succession (Noether) -</text>
+<text x="250" y="644" font-size="13.5" fill="#7a7a72">a measurement clause, not a construction claim</text>
+<text x="250" y="666" font-size="14.5" fill="#b03a2e">discards the direction &#8594; afford says nothing about which way</text>
+<line x1="100" y1="690" x2="650" y2="690" stroke="#dcdcdc" stroke-width="1.5"/>
+<text x="100" y="716" font-size="13.5" fill="#8a8a80" font-weight="600" letter-spacing="1.5">GOVERNING LINE</text>
+<text x="100" y="738" font-size="15" fill="#2b2b2b">adjacency is not duration; an ordering is not a pathway (Fig 13 :36)</text>
+<text x="100" y="766" font-size="13.5" fill="#8a8a80" font-weight="600" letter-spacing="1.5">THE USE SPLIT (a use fact, never a kind fact)</text>
+<text x="100" y="788" font-size="14.5" fill="#454545">the states are the SPENDABLES (spent step by step, by allocation, by the work);</text>
+<text x="100" y="808" font-size="14.5" fill="#454545">the structures are the ARRANGERS (they direct, order, connect - never consumed,</text>
+<text x="100" y="828" font-size="14.5" fill="#454545">decayed by drift: the ground does not decay, the channel does). Time is one</text>
+<text x="100" y="848" font-size="14.5" fill="#454545">indivisible term whose uses span both columns: it can both be spent and can</text>
+<text x="100" y="868" font-size="14.5" fill="#454545">order - the term is not the obstacle; the pass is (R14-1).</text>
+<text x="100" y="890" font-size="13" fill="#7a7a72">Membership was never a property: the minimum set is INDIVISIBILITY - no arrangement</text>
+
+<rect x="720" y="316" width="610" height="588" rx="8" fill="#f2eef5" stroke="#6b4fa8" stroke-width="2"/>
+<text x="750" y="350" font-size="18" fill="#1a1a1a" font-weight="600">the structures, as instruments</text>
+<line x1="750" y1="366" x2="1300" y2="366" stroke="#dcdcdc" stroke-width="1.5"/>
+<text x="750" y="396" font-size="17" fill="#1a1a1a" font-weight="600">spectrum</text>
+<text x="900" y="396" font-size="15.5" fill="#5f5f5f">reads the ranking: more and less can be said</text>
+<text x="900" y="420" font-size="14.5" fill="#b03a2e">discards the adjacency &#8594; it re-enters as the relation</text>
+<text x="750" y="456" font-size="17" fill="#1a1a1a" font-weight="600">gradient</text>
+<text x="900" y="456" font-size="15.5" fill="#5f5f5f">reads the spendable: which way is better and payable</text>
+<text x="900" y="480" font-size="14.5" fill="#b03a2e">discards the count &#8594; it re-enters as the discrete fan</text>
+<text x="750" y="516" font-size="17" fill="#1a1a1a" font-weight="600">network</text>
+<text x="900" y="516" font-size="15.5" fill="#5f5f5f">reads the relation: influence travels</text>
+<text x="900" y="540" font-size="14.5" fill="#b03a2e">discards the order &#8594; it re-enters as the unranking</text>
+<line x1="750" y1="570" x2="1300" y2="570" stroke="#dcdcdc" stroke-width="1.5"/>
+<text x="750" y="596" font-size="13.5" fill="#8a8a80" font-weight="600" letter-spacing="1.5">GOVERNING LINE</text>
+<text x="750" y="618" font-size="15" fill="#2b2b2b">a pathway is not a direction; ordering is not adjacency (Fig 13 :36)</text>
+<text x="750" y="646" font-size="13.5" fill="#8a8a80" font-weight="600" letter-spacing="1.5">THE MEASUREMENT / CONSTRUCTION LINE</text>
+<text x="750" y="668" font-size="14.5" fill="#454545">read by = how the instrument DISTINGUISHES the perceived unit</text>
+<text x="750" y="688" font-size="14.5" fill="#454545">(operational: time is what a clock reads; the clock does not produce</text>
+<text x="750" y="708" font-size="14.5" fill="#454545">time) - never a construction claim: time CANNOT be created from ordered</text>
+<text x="750" y="728" font-size="14.5" fill="#454545">differences (the yield test: an ordered list of differences and never</text>
+<text x="750" y="748" font-size="14.5" fill="#454545">the state whose succession it is - Fig 13 :41-42, :48).</text>
+<text x="750" y="776" font-size="13" fill="#7a7a72">The definitions' cross-references are the reading's vocabulary,</text>
+<text x="750" y="796" font-size="13" fill="#7a7a72">not the construction's parts: description is not composition.</text>
+<text x="750" y="824" font-size="13" fill="#7a7a72">If cross-reference made composition, the gradient would be a hybrid</text>
+<text x="750" y="844" font-size="13" fill="#7a7a72">too (Fig 13 :76) - and every member would dissolve into compositions.</text>
+
+<text x="70" y="940" font-size="21" fill="#1a1a1a" font-weight="600">Every reading composes the web with the reading term, and every composition is lossy.</text>
+<text x="70" y="968" font-size="16" fill="#454545">The projection is never the web: indiscernibility is not identity, and the lineage is kept even when the copy is perfect (Fig 13 :127-130).</text>
+<text x="70" y="992" font-size="16" fill="#454545">And the discarded readings do not vanish: the detail a crossing discards reappears above it as noise (Fig 13 :32). The hard region's</text>
+<text x="70" y="1016" font-size="16" fill="#454545">amplifying residual is the web's adjacency that the linear reading had no slots for, re-entering as un-rankable residue.</text>
+<rect x="74" y="1040" width="3" height="36" rx="1.5" fill="#c8c8c8"/>
+<text x="100" y="1062" font-size="16.5" fill="#2b2b2b" font-style="italic">The path and the tree are the same web under two instruments. The difference lives in the reading, not in the nodes.</text>
+<line x1="70" y1="1090" x2="1330" y2="1090" stroke="#dcdcdc" stroke-width="1.5"/>
+
+<!-- SECTION 2: ONE WEB, TWO INSTRUMENTS, TWO PROJECTIONS -->
+<text x="70" y="1132" font-size="15" fill="#8a8a80" font-weight="600" letter-spacing="2">ONE WEB, TWO INSTRUMENTS, TWO PROJECTIONS</text>
+<rect x="70" y="1156" width="400" height="430" rx="8" fill="#fafaf8" stroke="#c8c8c8" stroke-width="1.5"/>
+<text x="100" y="1190" font-size="13" fill="#8a8a80" font-weight="600" letter-spacing="1">THE WEB</text>
+<text x="100" y="1216" font-size="14.5" fill="#454545">one discrete node space; one budget;</text>
+<text x="100" y="1236" font-size="14.5" fill="#454545">one canonical check. No order, no</text>
+<text x="100" y="1256" font-size="14.5" fill="#454545">single path through it: a web.</text>
+<circle cx="240" cy="1330" r="10" fill="#eef4f2" stroke="#1a7f5a" stroke-width="2"/>
+<circle cx="320" cy="1300" r="10" fill="#eef4f2" stroke="#1a7f5a" stroke-width="2"/>
+<circle cx="360" cy="1380" r="10" fill="#eef4f2" stroke="#1a7f5a" stroke-width="2"/>
+<circle cx="270" cy="1410" r="10" fill="#eef4f2" stroke="#1a7f5a" stroke-width="2"/>
+<circle cx="190" cy="1390" r="10" fill="#eef4f2" stroke="#1a7f5a" stroke-width="2"/>
+<circle cx="350" cy="1330" r="10" fill="#eef4f2" stroke="#1a7f5a" stroke-width="2"/>
+<line x1="248" y1="1324" x2="312" y2="1304" stroke="#8a8a80" stroke-width="1.5"/>
+<line x1="328" y1="1306" x2="352" y2="1372" stroke="#8a8a80" stroke-width="1.5"/>
+<line x1="352" y1="1386" x2="278" y2="1406" stroke="#8a8a80" stroke-width="1.5"/>
+<line x1="262" y1="1402" x2="198" y2="1394" stroke="#8a8a80" stroke-width="1.5"/>
+<line x1="197" y1="1382" x2="233" y2="1337" stroke="#8a8a80" stroke-width="1.5"/>
+<line x1="249" y1="1326" x2="351" y2="1376" stroke="#8a8a80" stroke-width="1.5"/>
+<line x1="328" y1="1300" x2="342" y2="1322" stroke="#8a8a80" stroke-width="1.5"/>
+<line x1="278" y1="1404" x2="342" y2="1380" stroke="#8a8a80" stroke-width="1.5"/>
+<text x="100" y="1480" font-size="14" fill="#454545">No canonical order. No single path.</text>
+<text x="100" y="1502" font-size="14" fill="#454545">The readings project it; none of them</text>
+<text x="100" y="1524" font-size="14" fill="#454545">is it. (the mapping is a web, not a tree)</text>
+<rect x="490" y="1156" width="450" height="430" rx="8" fill="#eef4f2" stroke="#1a7f5a" stroke-width="2"/>
+<text x="520" y="1190" font-size="13" fill="#8a8a80" font-weight="600" letter-spacing="1">THE PATH - the function-arrangement's projection</text>
+<text x="520" y="1216" font-size="14.5" fill="#454545">a function on the nodes, one successor,</text>
+<text x="520" y="1236" font-size="14.5" fill="#454545">carrying a well-founded ranking. The</text>
+<text x="520" y="1256" font-size="14.5" fill="#454545">budget spends along the ranking.</text>
+<circle cx="560" cy="1320" r="9" fill="#ffffff" stroke="#1a7f5a" stroke-width="2"/>
+<circle cx="660" cy="1345" r="9" fill="#ffffff" stroke="#1a7f5a" stroke-width="2"/>
+<circle cx="755" cy="1330" r="9" fill="#ffffff" stroke="#1a7f5a" stroke-width="2"/>
+<circle cx="850" cy="1370" r="9" fill="#ffffff" stroke="#1a7f5a" stroke-width="2"/>
+<line x1="572" y1="1324" x2="648" y2="1341" stroke="#1a7f5a" stroke-width="2" marker-end="url(#a)"/>
+<line x1="672" y1="1343" x2="743" y2="1333" stroke="#1a7f5a" stroke-width="2" marker-end="url(#a)"/>
+<line x1="767" y1="1337" x2="838" y2="1365" stroke="#1a7f5a" stroke-width="2" marker-end="url(#a)"/>
+<text x="520" y="1470" font-size="14" fill="#454545">forced gradient; no branching; the</text>
+<text x="520" y="1492" font-size="14" fill="#454545">potential contracts toward the sink.</text>
+<text x="520" y="1518" font-size="14" fill="#b03a2e">the discarded branching re-enters</text>
+<text x="520" y="1538" font-size="14" fill="#b03a2e">as the un-ranked remainder.</text>
+<text x="520" y="1564" font-size="15" fill="#1a1a1a" font-weight="600">the forced reading</text>
+<rect x="960" y="1156" width="370" height="430" rx="8" fill="#f2eef5" stroke="#6b4fa8" stroke-width="2"/>
+<text x="990" y="1190" font-size="12.5" fill="#8a8a80" font-weight="600" letter-spacing="0.8">THE TREE - the relation-arrangement's projection</text>
+<text x="990" y="1216" font-size="14.5" fill="#454545">a relation on the nodes, many</text>
+<text x="990" y="1236" font-size="14.5" fill="#454545">successors, acceptance existential</text>
+<text x="990" y="1256" font-size="14.5" fill="#454545">over the branches. The verifier is</text>
+<text x="990" y="1276" font-size="14.5" fill="#454545">canonical; the search is not.</text>
+<circle cx="1140" cy="1330" r="9" fill="#ffffff" stroke="#6b4fa8" stroke-width="2"/>
+<circle cx="1080" cy="1400" r="9" fill="#ffffff" stroke="#6b4fa8" stroke-width="2"/>
+<circle cx="1200" cy="1400" r="9" fill="#ffffff" stroke="#6b4fa8" stroke-width="2"/>
+<circle cx="1040" cy="1460" r="9" fill="#ffffff" stroke="#6b4fa8" stroke-width="2"/>
+<circle cx="1110" cy="1460" r="9" fill="#ffffff" stroke="#6b4fa8" stroke-width="2"/>
+<circle cx="1170" cy="1460" r="9" fill="#ffffff" stroke="#6b4fa8" stroke-width="2"/>
+<circle cx="1240" cy="1460" r="9" fill="#ffffff" stroke="#6b4fa8" stroke-width="2"/>
+<line x1="1132" y1="1338" x2="1088" y2="1392" stroke="#6b4fa8" stroke-width="1.5"/>
+<line x1="1148" y1="1338" x2="1192" y2="1392" stroke="#6b4fa8" stroke-width="1.5"/>
+<line x1="1073" y1="1407" x2="1047" y2="1453" stroke="#6b4fa8" stroke-width="1.5"/>
+<line x1="1086" y1="1407" x2="1104" y2="1453" stroke="#6b4fa8" stroke-width="1.5"/>
+<line x1="1193" y1="1407" x2="1177" y2="1453" stroke="#6b4fa8" stroke-width="1.5"/>
+<line x1="1206" y1="1407" x2="1233" y2="1453" stroke="#6b4fa8" stroke-width="1.5"/>
+<text x="990" y="1504" font-size="14" fill="#454545">relational branching; existential over</text>
+<text x="990" y="1526" font-size="14" fill="#454545">the branches; the verifier smooth, poly.</text>
+<text x="990" y="1554" font-size="15" fill="#1a1a1a" font-weight="600">the branching reading</text>
+<text x="70" y="1634" font-size="21" fill="#1a1a1a" font-weight="600">The difference lives in the reading, not in the nodes: the two projections are the same web,</text>
+<text x="70" y="1664" font-size="21" fill="#1a1a1a" font-weight="600">and the complementarity is the instruments' independence.</text>
+<line x1="70" y1="1684" x2="1330" y2="1684" stroke="#dcdcdc" stroke-width="1.5"/>
+
+<!-- SECTION 3: THE TWO COLLAPSES -->
+<text x="70" y="1724" font-size="15" fill="#8a8a80" font-weight="600" letter-spacing="2">THE TWO COLLAPSES</text>
+<text x="70" y="1754" font-size="21" fill="#1a1a1a" font-weight="600">A frame cannot score itself with a quantity it also produces.</text>
+<text x="70" y="1782" font-size="16" fill="#454545">(Fig 1 :27.) The time-instrument reads the web through the sequence it itself produces, and scores the web by the sequence's cost:</text>
+<text x="70" y="1806" font-size="16" fill="#454545">the projection reads its own artifact back as the web's property. And the paradox: two projections of one web, forced onto one line</text>
+<text x="70" y="1830" font-size="16" fill="#454545">of contact, with one owner of the name. A paradox is what a question looks like when the contact axis is removed; contact re-inserts it.</text>
+<rect x="74" y="1850" width="3" height="36" rx="1.5" fill="#c8c8c8"/>
+<text x="100" y="1872" font-size="16" fill="#2b2b2b" font-style="italic">Un-forced, there is no contradiction: each projection is true of its own reading. The record keeps both, with the instrument named.</text>
+<line x1="70" y1="1900" x2="1330" y2="1900" stroke="#dcdcdc" stroke-width="1.5"/>
+
+<!-- SECTION 4: THE MECHANISM -->
+<text x="70" y="1940" font-size="15" fill="#8a8a80" font-weight="600" letter-spacing="2">THE MECHANISM: SUPERPOSITION, PARADOX, CONTACT, DISSOLUTION</text>
+<rect x="70" y="1962" width="1260" height="750" rx="8" fill="#fafaf8" stroke="#c8c8c8" stroke-width="1.5"/>
+<text x="100" y="1996" font-size="16" fill="#1a1a1a" font-weight="600">superposition</text>
+<text x="290" y="1996" font-size="15.5" fill="#454545">two (or more) readings of the same web, held together without a selection rule</text>
+<text x="100" y="2026" font-size="16" fill="#1a1a1a" font-weight="600">paradox</text>
+<text x="290" y="2026" font-size="15.5" fill="#454545">the superposition read as a contradiction, because the selection rule is absent</text>
+<text x="100" y="2056" font-size="16" fill="#1a1a1a" font-weight="600">contact</text>
+<text x="290" y="2056" font-size="15.5" fill="#454545">the ground's selection: the setup that says which reading appears, here, now</text>
+<text x="100" y="2086" font-size="16" fill="#1a1a1a" font-weight="600">dissolution</text>
+<text x="290" y="2086" font-size="15.5" fill="#454545">the collapse of the superposition into the selected reading. The paradox was</text>
+<text x="290" y="2108" font-size="15.5" fill="#454545">the superposition, not the object.</text>
+<line x1="100" y1="2134" x2="1300" y2="2134" stroke="#dcdcdc" stroke-width="1.5"/>
+<text x="100" y="2160" font-size="14.5" fill="#454545">The figure lines: a frame cannot score itself with a quantity it also produces, so it holds its own readings in superposition (Fig 1 :27);</text>
+<text x="100" y="2182" font-size="14.5" fill="#454545">only an import moves the wall, so contact with a frame whose closure differs supplies the selection (Fig 6 :23); the selection is contact-</text>
+<text x="100" y="2204" font-size="14.5" fill="#454545">driven, not frame-internal (Fig 11 :40); the ground, the witness, is the selection, and the filter is not (Fig 9 :60).</text>
+<rect x="104" y="2224" width="3" height="40" rx="1.5" fill="#c8c8c8"/>
+<text x="130" y="2244" font-size="15.5" fill="#2b2b2b" font-style="italic">That is the Tether's version of wave-particle collapse: not the object changed, but the setup selected a reading,</text>
+<text x="130" y="2266" font-size="15.5" fill="#2b2b2b" font-style="italic">and the paradox was the superposition.</text>
+<text x="100" y="2296" font-size="13.5" fill="#8a8a80" font-weight="600" letter-spacing="1.5">THE THREE COORDINATES THE CROSSING DROPS</text>
+<text x="100" y="2318" font-size="14.5" fill="#454545">pretext = the lived history (the time axis) - the bill already paid by the source, which cannot travel; context = the situation now</text>
+<text x="100" y="2340" font-size="14.5" fill="#454545">(the space axis) - the one part that travels; subtext = what the reading is for (the direction axis) - the tape shows the move, never</text>
+<text x="100" y="2362" font-size="14.5" fill="#454545">the reason. Contact re-supplies them NOT by transmission but by a two-way rebuild: the learner acts, the correction arrives as subtext</text>
+<text x="100" y="2384" font-size="14.5" fill="#454545">on the return trip, the pretext updates. The gap shrinking is the dissolution's progress measure (Fig 4 :31-32).</text>
+<text x="100" y="2412" font-size="13.5" fill="#8a8a80" font-weight="600" letter-spacing="1.5">THE TYPE SPECIFICATION</text>
+<text x="100" y="2434" font-size="14.5" fill="#454545">contact resolves the paradoxes whose two readings the ground can settle: a measurement, an outcome, a board that pays or refuses.</text>
+<text x="100" y="2458" font-size="14.5" fill="#454545">Contact does NOT resolve: (i) the below-union-horizon questions - a bigger instrument finding nothing is indistinguishable from a trace</text>
+<text x="100" y="2480" font-size="14.5" fill="#454545">it still cannot reach; one case closes, the other only stays open (the hard problem is about source); (ii) the tacit-pretext paradoxes</text>
+<text x="100" y="2502" font-size="14.5" fill="#454545">without two-way lived contact - the loop only closes if the learner acts, one-way subtext cannot correct anything (decoding tacit</text>
+<text x="100" y="2524" font-size="14.5" fill="#454545">knowledge); (iii) the malformed questions - a bundle masquerading as one must be SPLIT before it is searched (the library of babel).</text>
+<text x="100" y="2546" font-size="14.5" fill="#454545">Where contact is not possible, the best that can be sent is an effect description anyone can check.</text>
+<text x="100" y="2574" font-size="13.5" fill="#8a8a80" font-weight="600" letter-spacing="1.5">THE SINGULARITY: THE FOUR CASES</text>
+<text x="100" y="2596" font-size="14.5" fill="#454545">(a) below the union horizon: time present but unmeasurable - a bigger instrument finding nothing is indistinguishable from a trace it</text>
+<text x="100" y="2618" font-size="14.5" fill="#454545">cannot reach; (b) absent: time emergent, composed - the minimum-set claim breaks from inside; (c) superposition: the readings held</text>
+<text x="100" y="2640" font-size="14.5" fill="#454545">WITHOUT a selection rule - the state where the distinction has not been made yet, and no ground exists there to select; (d) one fixed</text>
+<text x="100" y="2662" font-size="14.5" fill="#454545">point: time does not vanish - it DEGENERATES to its fixed point: the succession with zero differences collapses to a single</text>
+<text x="100" y="2684" font-size="14.5" fill="#454545">undifferentiated element; the succession does not end, it trivializes (the corridor's fixed point: value 0, period 1).</text>
+<text x="100" y="2704" font-size="13" fill="#7a7a72">(c) and (d) are themselves two readings of the singularity, held until a ground selects: the report, not the verdict - the minimum-set claim's own named falsifier region.</text>
+
+<!-- SECTION 5: THE COMPLEMENTARITY -->
+<text x="70" y="2740" font-size="15" fill="#8a8a80" font-weight="600" letter-spacing="2">THE COMPLEMENTARITY, AND THE NO-TRANSLATION THEOREMS AS ITS PARTIAL INSTANCES</text>
+<text x="70" y="2770" font-size="21" fill="#1a1a1a" font-weight="600">The readings are jointly covering and individually manifesting; the arrangement selects which manifests.</text>
+<rect x="70" y="2794" width="1260" height="250" rx="8" fill="#fafaf8" stroke="#c8c8c8" stroke-width="1.5"/>
+<text x="100" y="2826" font-size="13.5" fill="#8a8a80" font-weight="600" letter-spacing="1.5">THE SETUP</text>
+<text x="500" y="2826" font-size="13.5" fill="#8a8a80" font-weight="600" letter-spacing="1.5">WHAT IT PROVES UNREADABLE</text>
+<text x="960" y="2826" font-size="13.5" fill="#8a8a80" font-weight="600" letter-spacing="1.5">THE SHAPE OF THE EXCLUSION</text>
+<line x1="100" y1="2840" x2="1300" y2="2840" stroke="#dcdcdc" stroke-width="1.5"/>
+<text x="100" y="2868" font-size="15" fill="#1a1a1a" font-weight="600">a setup that carries both readings' substrate</text>
+<text x="500" y="2868" font-size="15" fill="#454545">techniques whose machinery reaches across the boundary</text>
+<text x="960" y="2868" font-size="15" fill="#454545">excluded: no argument of this class separates the pair</text>
+<text x="100" y="2912" font-size="15" fill="#1a1a1a" font-weight="600">a reader cheap to run and universal over the space</text>
+<text x="500" y="2912" font-size="15" fill="#454545">a property usable everywhere at bounded cost: the two</text>
+<text x="500" y="2932" font-size="15" fill="#454545">reading-virtues cannot co-occur in one property</text>
+<text x="960" y="2912" font-size="15" fill="#454545">constructivity and largeness are complementary; the</text>
+<text x="960" y="2932" font-size="15" fill="#454545">universal reader cannot read the protected target</text>
+<text x="100" y="2976" font-size="15" fill="#1a1a1a" font-weight="600">a setup whose arithmetic crosses the membrane</text>
+<text x="500" y="2976" font-size="15" fill="#454545">techniques that re-derive one reading inside the other's</text>
+<text x="960" y="2976" font-size="15" fill="#454545">the third reading class excluded; the pair still unread</text>
+<text x="70" y="3072" font-size="16" fill="#454545">Partial complementarity theorems, in any domain's own language: named setups proven unable to hold the two readings at once. The complete</text>
+<text x="70" y="3096" font-size="16" fill="#454545">statement is what is open; a collapse would be a composition holding both readings in one pass, and a completion its proven non-existence.</text>
+<line x1="70" y1="3122" x2="1330" y2="3122" stroke="#dcdcdc" stroke-width="1.5"/>
+
+<!-- SECTION 6: THE READING-COMPOSITION (gold) -->
+<rect x="70" y="3150" width="1260" height="560" rx="8" fill="#fdf6e3" stroke="#b8860b" stroke-width="2"/>
+<text x="110" y="3188" font-size="20" fill="#1a1a1a" font-weight="700">The reading-composition is legal and unbounded, and its cost is the open question.</text>
+<text x="110" y="3218" font-size="15.5" fill="#454545">A settled reading becomes an atom for whatever composes over it (Fig 12), and the cross-kind lockstep does not bind the readings the way</text>
+<text x="110" y="3240" font-size="15.5" fill="#454545">it binds the six: a reading is both kinds at once. So the readings compose, the compositions compose, and the array does not close. Governs:</text>
+<line x1="110" y1="3262" x2="1290" y2="3262" stroke="#e4d9b8" stroke-width="1.5"/>
+<text x="110" y="3292" font-size="16" fill="#1a1a1a" font-weight="600">R14-1</text>
+<text x="210" y="3292" font-size="15" fill="#454545">a composition holding two readings in one pass at preserved cost would end the duality; its proven non-existence would complete it.</text>
+<text x="210" y="3314" font-size="15" fill="#454545">Neither is readable from inside one instrument: the limit cannot be self-certified; the witness is always imported. (Fig 8 :37, :19)</text>
+<text x="110" y="3346" font-size="16" fill="#1a1a1a" font-weight="600">R14-2</text>
+<text x="210" y="3346" font-size="15" fill="#454545">the class inherits the cost-open status of the only banked structure-acting operator: negation joins nothing, and what a unary</text>
+<text x="210" y="3368" font-size="15" fill="#454545">operator costs is open. (Fig 12 :136-137.) A reading-transform is that class's central case: it changes the bond, not the operands.</text>
+<text x="110" y="3400" font-size="16" fill="#1a1a1a" font-weight="600">R14-3</text>
+<text x="210" y="3400" font-size="15" fill="#454545">projections are never verdicts: filters for the budget, witnesses for the verdict. (Fig 9 :60.) A reading-composition is admitted</text>
+<text x="210" y="3422" font-size="15" fill="#454545">under the same three guards and the same bargain as any mint; a refusal pays the same. (Fig 5)</text>
+<text x="110" y="3454" font-size="16" fill="#1a1a1a" font-weight="600">R14-4</text>
+<text x="210" y="3454" font-size="15" fill="#454545">the readings never settle each other: agreement between two projections is one evidence pool, not a witness. (Fig 2 :40-41.) The</text>
+<text x="210" y="3476" font-size="15" fill="#454545">ground is the only closer, and it is corrected against separately. The record keeps both readings, with the instrument named.</text>
+<text x="110" y="3508" font-size="16" fill="#1a1a1a" font-weight="600">R14-5</text>
+<text x="210" y="3508" font-size="15" fill="#454545">the anti-argument clause: you cannot argue with the image on the surface - corrections are re-coordinations, never counter-</text>
+<text x="210" y="3530" font-size="15" fill="#454545">projections. And the barrier is a coordinate mismatch: the universal reader's design excludes the target's coordinates (its</text>
+<text x="210" y="3552" font-size="15" fill="#454545">pretext, its subtext), not merely its information.</text>
+<line x1="110" y1="3576" x2="1290" y2="3576" stroke="#e4d9b8" stroke-width="1.5"/>
+<text x="110" y="3600" font-size="15" fill="#2b2b2b" font-style="italic">The multi-route clause: when provenance traces are absent, exhibit two or more independent composition paths to the same projection;</text>
+<text x="110" y="3622" font-size="15" fill="#2b2b2b" font-style="italic">the convergence proves the projection state exists, while the routes' identity stays undetermined.</text>
+<text x="110" y="3652" font-size="15" fill="#2b2b2b" font-style="italic">The record of where each reading came from separates what agreement never can.</text>
+
+<!-- SECTION 7: WHY EVERY INSTRUMENT BOTH DISSOLVES AND CAUSES -->
+<text x="70" y="3760" font-size="15" fill="#8a8a80" font-weight="600" letter-spacing="2">WHY EVERY INSTRUMENT BOTH DISSOLVES AND CAUSES</text>
+<text x="70" y="3790" font-size="21" fill="#1a1a1a" font-weight="600">The paradox-generating property of each instrument is the independence that makes the set minimal.</text>
+<text x="70" y="3818" font-size="16" fill="#454545">Time dissolves the dynamical paradoxes and causes the sequential ones. Space dissolves the ordering-blindness and causes the adjacency-</text>
+<text x="70" y="3842" font-size="16" fill="#454545">blindness. The gradient dissolves the search-paralysis and causes the flow-blindness. There is no paradox-free instrument: if any</text>
+<text x="70" y="3866" font-size="16" fill="#454545">instrument's projection dissolved all the others', the members would overlap, and six members that overlapped would be fewer members</text>
+<text x="70" y="3890" font-size="16" fill="#454545">wearing six names. (Fig 13 :36-39.) The dissolving and the causing are the same fact. Which is why no reading settles the question,</text>
+<text x="70" y="3914" font-size="16" fill="#454545">and why the contacts - the ground events, one scope at a time - are the only collapses the frame ever gets.</text>
+<rect x="74" y="3936" width="3" height="40" rx="1.5" fill="#c8c8c8"/>
+<text x="100" y="3956" font-size="15.5" fill="#2b2b2b" font-style="italic">Every projection is banked with its instrument named, and the loop applies the readings recursively, each settled reading an</text>
+<text x="100" y="3978" font-size="15.5" fill="#2b2b2b" font-style="italic">operand at the next level, until the residual stops registering against the ground. The ground does not decay; the channel does.</text>
+<line x1="70" y1="4006" x2="1330" y2="4006" stroke="#dcdcdc" stroke-width="1.5"/>
+
+<!-- SECTION 8: THE READINGS, BUILT SEPARATELY -->
+<text x="70" y="4046" font-size="15" fill="#8a8a80" font-weight="600" letter-spacing="2">THE READINGS, BUILT SEPARATELY IN EVERY DOMAIN</text>
+<rect x="70" y="4070" width="1260" height="290" rx="8" fill="#fafaf8" stroke="#c8c8c8" stroke-width="1.5"/>
+<text x="100" y="4102" font-size="13.5" fill="#8a8a80" font-weight="600" letter-spacing="1.5">THE READING</text>
+<text x="450" y="4102" font-size="13.5" fill="#8a8a80" font-weight="600" letter-spacing="1.5">THE RECORD'S INSTRUMENT</text>
+<text x="880" y="4102" font-size="13.5" fill="#8a8a80" font-weight="600" letter-spacing="1.5">ITS MEASURED STATE</text>
+<line x1="100" y1="4116" x2="1300" y2="4116" stroke="#dcdcdc" stroke-width="1.5"/>
+<text x="100" y="4144" font-size="15" fill="#1a1a1a" font-weight="600">network (adjacency)</text>
+<text x="450" y="4144" font-size="15" fill="#454545">the traversal instrument</text>
+<text x="880" y="4144" font-size="15" fill="#454545">built where the domain's walk exists; blind to cost</text>
+<text x="100" y="4184" font-size="15" fill="#1a1a1a" font-weight="600">spectrum (ranking)</text>
+<text x="450" y="4184" font-size="15" fill="#454545">the ordered instruments</text>
+<text x="880" y="4184" font-size="15" fill="#454545">built where orderings exist; blind to the branching</text>
+<text x="100" y="4224" font-size="15" fill="#1a1a1a" font-weight="600">gradient (direction)</text>
+<text x="450" y="4224" font-size="15" fill="#454545">the guidance instrument</text>
+<text x="880" y="4224" font-size="15" fill="#454545">working where the potential is spendable; flat elsewhere</text>
+<text x="100" y="4264" font-size="15" fill="#1a1a1a" font-weight="600">energy (mass)</text>
+<text x="450" y="4264" font-size="15" fill="#454545">the budget instrument</text>
+<text x="880" y="4264" font-size="15" fill="#454545">quantized where the price lattice is known; directionless alone</text>
+<text x="100" y="4304" font-size="15" fill="#1a1a1a" font-weight="600">time and space (states)</text>
+<text x="450" y="4304" font-size="15" fill="#454545">the two projections</text>
+<text x="880" y="4304" font-size="15" fill="#454545">held in every domain; settled by none of them</text>
+<text x="70" y="4390" font-size="16" fill="#454545">The coupling is the frame's own: energy is directionless alone (Fig 13 :14); the gradient is its direction. The toll says what each step</text>
+<text x="70" y="4414" font-size="16" fill="#454545">spends; the bound says where. The readings are built separately; their composition into one pass is the instrument the record lacks, and</text>
+<text x="70" y="4438" font-size="16" fill="#454545">it is the same unbought mass the demand theorem has always been, now with its instrument-theoretic name.</text>
+<line x1="70" y1="4464" x2="1330" y2="4464" stroke="#dcdcdc" stroke-width="1.5"/>
+
+<!-- SECTION 9: THE POSITION IN THE SET -->
+<text x="70" y="4504" font-size="15" fill="#8a8a80" font-weight="600" letter-spacing="2">THE POSITION IN THE SET</text>
+<text x="70" y="4534" font-size="21" fill="#1a1a1a" font-weight="600">Fig 13 says what the six are. Fig 14 says how they read. The set has one operation-law per operation kind.</text>
+<text x="70" y="4562" font-size="16" fill="#454545">Fig 12 is the composition law: how composing terms carries meaning, and where it stops. Fig 14 is the reading law: how reading the web</text>
+<text x="70" y="4586" font-size="16" fill="#454545">projects, why each reading is blind to the others, and what a composition of readings would have to be. The two operation-laws pair</text>
+<text x="70" y="4610" font-size="16" fill="#454545">across the frame's two acts on its own substrate: composing and reading. Neither adds a generator; the six are the generators,</text>
+<text x="70" y="4634" font-size="16" fill="#454545">the readings are uses.</text>
+<rect x="74" y="4656" width="3" height="86" rx="1.5" fill="#c8c8c8"/>
+<text x="100" y="4676" font-size="15.5" fill="#2b2b2b" font-style="italic">The value claim is falsifiable, and it was tested: the assembly generated four readings that no scattered piece yielded - the two-trees</text>
+<text x="100" y="4698" font-size="15.5" fill="#2b2b2b" font-style="italic">reading, the complementarity reading, the instrument-theoretic naming of the mint-target, and the multi-route clause at its boundary.</text>
+<text x="100" y="4720" font-size="15.5" fill="#2b2b2b" font-style="italic">If a question emerges that the assembled law answers worse than the scattered pieces did, the provision retires. Until then: the law is banked.</text>
+<line x1="70" y1="4756" x2="1330" y2="4756" stroke="#dcdcdc" stroke-width="1.5"/>
+
+<!-- SECTION 10: THE RECURSION (green) -->
+<rect x="70" y="4784" width="1260" height="210" rx="8" fill="#eef4f2" stroke="#1a7f5a" stroke-width="2"/>
+<text x="110" y="4820" font-size="13.5" fill="#8a8a80" font-weight="600" letter-spacing="2">THE RECURSION</text>
+<text x="110" y="4850" font-size="17" fill="#1a1a1a" font-weight="600">The readings apply at every stratum: a settled reading becomes an operand for whatever composes over it.</text>
+<text x="110" y="4878" font-size="15.5" fill="#454545">The perception of a projection is itself a projection, by something that is not its source. A reading of a reading is a reading; there is</text>
+<text x="110" y="4900" font-size="15.5" fill="#454545">no bottom and no top, and the composition of readings is itself read, at the next level, by the same six. This figure's own rules are</text>
+<text x="110" y="4922" font-size="15.5" fill="#454545">readings of the thirteen, and they compose the same way. Nothing here ends the loop: the residual is checked against the ground</text>
+<text x="110" y="4944" font-size="15.5" fill="#454545">at every level, and every projection is banked with its instrument named.</text>
+
+<!-- FOOTER -->
+<text x="70" y="5030" font-size="13.5" fill="#8a8a80">The qualities it meets, against the figures' own standard. RECURSIVE: the readings apply at every stratum and compose without end; no bottom, no top.</text>
+<text x="70" y="5050" font-size="13.5" fill="#8a8a80">DOMAIN-AGNOSTIC: the cast changes, the rules do not; no domain term appears in this figure. SELF-CONSISTENT: every rule is governed by a figure line</text>
+<text x="70" y="5070" font-size="13.5" fill="#8a8a80">(the ledger above), and a strain sends the provision to re-census. BARRIER THEOREM: the no-translation theorems are its partial instances, and the</text>
+<text x="70" y="5090" font-size="13.5" fill="#8a8a80">reading-composition is named cost-open rather than assumed. ALL SYSTEMS, ALL LEVELS: the instrument law is substrate-neutral; any system that</text>
+<text x="70" y="5110" font-size="13.5" fill="#8a8a80">composes anything reads by these six. THE GROUND DECIDES: projections are never verdicts; every reading is banked with its instrument named,</text>
+<text x="70" y="5130" font-size="13.5" fill="#8a8a80">and the loop runs until the residual stops registering. The falsifiers: a reading that holds two readings in one pass at preserved cost (the</text>
+<text x="70" y="5150" font-size="13.5" fill="#8a8a80">duality ends), or a proof that no arrangement yields it (the duality completes). Both land through the ground.</text>
+<text x="700" y="5190" text-anchor="middle" font-size="20" fill="#8f2f24" font-style="italic">There is no paradox-free instrument. There is only the next contact.</text>
+</svg>

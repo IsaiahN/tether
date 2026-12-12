@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="2032" viewBox="0 0 2100 2032" font-family="DejaVu Sans"><rect width="2100" height="2032" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="2032" viewBox="0 0 2100 2032" font-family="Cambria, Georgia, Times New Roman, serif"><rect width="2100" height="2032" fill="#ffffff"/>
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3a3a3a"/></marker><marker id="arR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9c2b1f"/></marker></defs>
 <text x="180" y="62" font-size="21" fill="#8a8a80" font-weight="600" letter-spacing="3.5">FIGURE 4</text>
 <text x="180" y="120" font-size="46" fill="#111111" font-weight="700">The Membrane Between Scales</text>
@@ -7,7 +7,7 @@
 <rect x="300" y="300" width="1500" height="150" rx="18" fill="#eceafa" stroke="#5b5bd6" stroke-width="3"/>
 <text x="1050" y="360" text-anchor="middle" font-size="31" fill="#3a3a9e" font-weight="600">the population</text>
 <text x="1050" y="402" text-anchor="middle" font-size="23" fill="#5b5bd6">many agents, a shared library, and something that ranks what they produce</text>
-<line x1="300" y1="668" x2="1800" y2="668" stroke="#b8b8b0" stroke-width="2.5" stroke-dasharray="12,9"/>
+<line x1="300" y1="650" x2="1800" y2="650" stroke="#b8b8b0" stroke-width="2.5" stroke-dasharray="12,9"/>
 <text x="272" y="676" text-anchor="end" font-size="24" fill="#7a7a72">the membrane</text>
 <rect x="380" y="588" width="470" height="160" rx="14" fill="#f2f0e8" stroke="#8a8a80" stroke-width="3"/>
 <text x="615" y="636" text-anchor="middle" font-size="28" fill="#1a1a1a" font-weight="600">carry up</text>
