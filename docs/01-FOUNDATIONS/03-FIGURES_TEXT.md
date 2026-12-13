@@ -8,8 +8,8 @@ with the C2PA provenance block removed (the reviewer's upload).
 
 ## Fig 1 -- Figure_1_The_Agent_REV3.svg
 
-original 553380d5c7461a63566e1cc5f3112012c93a9874b7405eb1a651d762ef008e5d  
-stripped 553380d5c7461a63566e1cc5f3112012c93a9874b7405eb1a651d762ef008e5d
+original f9d27f535bff23724d7892b0caac15727e4f727130da947f937ecc696c2a1444  
+stripped f9d27f535bff23724d7892b0caac15727e4f727130da947f937ecc696c2a1444
 
 ```
   1  FIGURE 1
@@ -44,8 +44,8 @@ stripped 553380d5c7461a63566e1cc5f3112012c93a9874b7405eb1a651d762ef008e5d
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original 52499c697b5514d19fdd7e5430796dba2f45be3301e42b9aacfb8ce50133ff9d  
-stripped 52499c697b5514d19fdd7e5430796dba2f45be3301e42b9aacfb8ce50133ff9d
+original c7a8a0725fd0e3080e79a432094c93a489e415cf29d3f23c7398479dd191231c  
+stripped c7a8a0725fd0e3080e79a432094c93a489e415cf29d3f23c7398479dd191231c
 
 ```
   1  FIGURE 2
@@ -99,8 +99,8 @@ stripped 52499c697b5514d19fdd7e5430796dba2f45be3301e42b9aacfb8ce50133ff9d
 
 ## Fig 3 -- Figure_3_Dependency_Chain_REV.svg
 
-original d363886c7eb26708d95eb9dc689739ef08ce9399b673c3d40f25568b4aeb86bc  
-stripped e0bbb9dd880c6bb571ad3b797d781be58fb39d89633c99a2229ed2fee8cccfbf
+original 5c09f0d6ae86eb718b3e5c1b427f6b3be4727d612675ddb93013b77279605b44  
+stripped dd55d247ecd356a2f6fb3727c33b672d7d52099b94be2ccf10d08affc4a2b98a
 
 ```
   1  FIGURE 3
@@ -137,8 +137,8 @@ stripped e0bbb9dd880c6bb571ad3b797d781be58fb39d89633c99a2229ed2fee8cccfbf
 
 ## Fig 4 -- Figure_4_The_Membrane.svg
 
-original 4b565aa23408ccceb20e725c661da10f60af82523db039a0e01f216ee49374dc  
-stripped 4b565aa23408ccceb20e725c661da10f60af82523db039a0e01f216ee49374dc
+original 92d860808af93b291783a19abbdb0699dc0ba8e199bedce8385f2fc11f2794f8  
+stripped 92d860808af93b291783a19abbdb0699dc0ba8e199bedce8385f2fc11f2794f8
 
 ```
   1  FIGURE 4
@@ -182,8 +182,8 @@ stripped 4b565aa23408ccceb20e725c661da10f60af82523db039a0e01f216ee49374dc
 
 ## Fig 5 -- Figure_5_The_Mint_Pipeline_REV.svg
 
-original 183260fb31fe07ef2837a9d32292670bc4969491705d0b6141486e306c48a378  
-stripped 46a906345e619bf645c625eff813d8ad185afc1c61cbebe814ba0a160a878c9b
+original 068e5573cf415efdaed681391d165f6b461d9a01e8764fd2538b8d8b4fd4bfb4  
+stripped 25a7cfb501448862a34d41cbf5fe8d2c98500f30db44319c0f10904df4f1413d
 
 ```
   1  FIGURE 5
@@ -263,8 +263,8 @@ stripped 46a906345e619bf645c625eff813d8ad185afc1c61cbebe814ba0a160a878c9b
 
 ## Fig 6 -- Figure_6_Closure_Reachability_REV.svg
 
-original a48860a33dd6bdf168d3a7a434ad209da99cbea50e4d801993e9ecd022ee0ae9  
-stripped 14ceb587e0a993d5d0c2a09adf960ba540a410a0de1f4c7d6bb2a18397823143
+original f2a4c06c44b515c66a397cfb0a1704eda4adde55e554537dcac6702c50bc5405  
+stripped f8a3834d9e88afe7966379e56288632bd5f6f0ac00646870d2fe82f0b1332bbb
 
 ```
   1  FIGURE 6
@@ -326,8 +326,8 @@ stripped 14ceb587e0a993d5d0c2a09adf960ba540a410a0de1f4c7d6bb2a18397823143
 
 ## Fig 7 -- Figure_7_The_Room_Chain_REV.svg
 
-original fe64b58b1d92eaf9ca47d81c2e8142fbd4c7329e66b65b791de3bd420c64957b  
-stripped fe64b58b1d92eaf9ca47d81c2e8142fbd4c7329e66b65b791de3bd420c64957b
+original 6ace78d1667acadcf9ca0c2ed55efc83c621845108c89ab766a78ccb787dfd86  
+stripped 6ace78d1667acadcf9ca0c2ed55efc83c621845108c89ab766a78ccb787dfd86
 
 ```
   1  FIGURE 7
@@ -376,8 +376,8 @@ stripped fe64b58b1d92eaf9ca47d81c2e8142fbd4c7329e66b65b791de3bd420c64957b
 
 ## Fig 8 -- Figure_8_The_Union_Surplus.svg
 
-original 1788814fc807d975c3c5ec21bb72fc35b72f797df8ee89544b9b288e68305a0d  
-stripped 9b54ed5bf00888cf0c837ed89b199778496c4226288110901c32b60f2399b908
+original 0b69e831ab421ad527f30e597f6ae3bab46835aec2641027e7bbcb0545b43e1b  
+stripped 97744ea332b9d45556abba7f3fe4211d1b39f450d639e3e96d6bc5621a4bb8fa
 
 ```
   1  FIGURE 8
@@ -441,8 +441,8 @@ stripped 9b54ed5bf00888cf0c837ed89b199778496c4226288110901c32b60f2399b908
 
 ## Fig 9 -- Figure_9_Leave_Arrive_Search.svg
 
-original 200c025bb848dc217401db487aacd7977a6eeabff2c29a1ffdb95af0216520b0  
-stripped 200c025bb848dc217401db487aacd7977a6eeabff2c29a1ffdb95af0216520b0
+original 791b29a96d94dd72e278be5da59e8798cebd9964c7d31edf6697cba6aa95070b  
+stripped 791b29a96d94dd72e278be5da59e8798cebd9964c7d31edf6697cba6aa95070b
 
 ```
   1  FIGURE 9
@@ -510,8 +510,8 @@ stripped 200c025bb848dc217401db487aacd7977a6eeabff2c29a1ffdb95af0216520b0
 
 ## Fig 10 -- Figure_10_The_Ground_Maintainer.svg
 
-original 09c14d1115ddcfd921b8d27d91ae704aa1ddfae46a19220c5a90ec7b83466d88  
-stripped 09c14d1115ddcfd921b8d27d91ae704aa1ddfae46a19220c5a90ec7b83466d88
+original 8e5e6e60aaee4e94a29449b0a745cba2b92e12ce635b2195069b1fd3aa8ffc3d  
+stripped 8e5e6e60aaee4e94a29449b0a745cba2b92e12ce635b2195069b1fd3aa8ffc3d
 
 ```
   1  FIGURE 10
@@ -611,8 +611,8 @@ stripped 09c14d1115ddcfd921b8d27d91ae704aa1ddfae46a19220c5a90ec7b83466d88
 
 ## Fig 11 -- Figure_11_The_Habitat.svg
 
-original cc9434409bbfdb2858a3c88768fd9463854ea24a9c92f47b8023bfca732b496a  
-stripped cc9434409bbfdb2858a3c88768fd9463854ea24a9c92f47b8023bfca732b496a
+original 918effd34e87c34d30bf0433344fef72d62e32bb743d156fcee03894e35e4f4c  
+stripped 918effd34e87c34d30bf0433344fef72d62e32bb743d156fcee03894e35e4f4c
 
 ```
   1  FIGURE 11
@@ -692,8 +692,8 @@ stripped cc9434409bbfdb2858a3c88768fd9463854ea24a9c92f47b8023bfca732b496a
 
 ## Fig 12 -- Figure_12_The_Bond.svg
 
-original e92341000eadd9c1acf422f15951fad09f4660c50129ef704ad37d8a3d970b55  
-stripped 6eae62394c36655e995d66849e94c7d9dc6f43627409c5866ab2886444acb4cb
+original 252afa0239788c00939923af28b63f9f040ff7c3a7b1284d1fbad9a7e83dfba5  
+stripped 68ea2f7fdee1b172f284fb1325e30310ad4a911570e77286d8c8c3ff1102af0f
 
 ```
   1  FIGURE 12
@@ -841,8 +841,8 @@ stripped 6eae62394c36655e995d66849e94c7d9dc6f43627409c5866ab2886444acb4cb
 
 ## Fig 13 -- Figure_13_The_Minimum_Viable_Set.svg
 
-original 29d81eb18ff67ffa260e2a4462a2aa827088351729838975561b36508f834798  
-stripped 87338ecfa45d7334239c1ac0aee247a2bc036cb1b0aeb4423c07f375550924c9
+original 9deaf216e6d2815cd47a4d38ce001608761aaa103992c5037d226f9adc715022  
+stripped 45d33d831b1a4cfcb99f4be3d6b6d09d8d35a73dc2e5ee2351a585acc6cd5e54
 
 ```
   1  FIGURE 13
@@ -991,17 +991,247 @@ stripped 87338ecfa45d7334239c1ac0aee247a2bc036cb1b0aeb4423c07f375550924c9
 144  table says it needs. The gradient is the standing candidate for the first. A seventh member would break it from the other side, and genuine indeterminacy is the open case, unresolved.
 ```
 
+## Fig 14 -- Figure_14_The_Readings_Projections.svg
+
+original 4b272183b69911f4a16e94d5ae1f520df6555b6dc334776841f939716590f059  
+stripped 4b272183b69911f4a16e94d5ae1f520df6555b6dc334776841f939716590f059
+
+```
+  1  FIGURE 14 - PROVISION
+  2  The Six Readings: Every Term Is an Instrument, Every Reading Is a Projection
+  3  Each reading is complete for one question and blind to what the others hold; the discarded readings re-enter the projection as noise.
+  4  A reading is a use, not a term: the six are the only members, and no reading is a seventh.
+  5  THE INSTRUMENT LAW
+  6  Every term reads the web as itself.
+  7  Each reading is complete for one question and blind to what the other readings hold: adjacency is not duration, an ordering is not a
+  8  pathway, a pathway is not a direction. (Fig 13 :35-36.) The six instruments, what each reads the web as, and what each discards:
+  9  the states, as instruments
+ 10  time
+ 11  reads the sequence: the web as its cost-ordering
+ 12  read by the ordered succession of differences (Fig 13 :21)
+ 13  - a measurement clause:
+ 14  how the instrument distinguishes the unit, not a construction claim
+ 15  discards the branching → it re-enters as the fan-out
+ 16  space
+ 17  reads the adjacency: the web as a graph's shape
+ 18  read by the relations of coexistence (near, far, between, contained) -
+ 19  a measurement clause, not a construction claim
+ 20  discards the ordering → it re-enters as the flat gradient
+ 21  energy
+ 22  reads the budget: what can be afforded
+ 23  read by the conserved count over the succession (Noether) -
+ 24  a measurement clause, not a construction claim
+ 25  discards the direction → afford says nothing about which way
+ 26  GOVERNING LINE
+ 27  adjacency is not duration; an ordering is not a pathway (Fig 13 :36)
+ 28  THE USE SPLIT (a use fact, never a kind fact)
+ 29  the states are the SPENDABLES (spent step by step, by allocation, by the work);
+ 30  the structures are the ARRANGERS (they direct, order, connect - never consumed,
+ 31  decayed by drift: the ground does not decay, the channel does). Time is one
+ 32  indivisible term whose uses span both columns: it can both be spent and can
+ 33  order - the term is not the obstacle; the pass is (R14-1).
+ 34  Membership was never a property: the minimum set is INDIVISIBILITY - no arrangement
+ 35  the structures, as instruments
+ 36  spectrum
+ 37  reads the ranking: more and less can be said
+ 38  discards the adjacency → it re-enters as the relation
+ 39  gradient
+ 40  reads the spendable: which way is better and payable
+ 41  discards the count → it re-enters as the discrete fan
+ 42  network
+ 43  reads the relation: influence travels
+ 44  discards the order → it re-enters as the unranking
+ 45  GOVERNING LINE
+ 46  a pathway is not a direction; ordering is not adjacency (Fig 13 :36)
+ 47  THE MEASUREMENT / CONSTRUCTION LINE
+ 48  read by = how the instrument DISTINGUISHES the perceived unit
+ 49  (operational: time is what a clock reads; the clock does not produce
+ 50  time) - never a construction claim: time CANNOT be created from ordered
+ 51  differences (the yield test: an ordered list of differences and never
+ 52  the state whose succession it is - Fig 13 :41-42, :48).
+ 53  The definitions' cross-references are the reading's vocabulary,
+ 54  not the construction's parts: description is not composition.
+ 55  If cross-reference made composition, the gradient would be a hybrid
+ 56  too (Fig 13 :76) - and every member would dissolve into compositions.
+ 57  Every reading composes the web with the reading term, and every composition is lossy.
+ 58  The projection is never the web: indiscernibility is not identity, and the lineage is kept even when the copy is perfect (Fig 13 :127-130).
+ 59  And the discarded readings do not vanish: the detail a crossing discards reappears above it as noise (Fig 13 :32). The hard region's
+ 60  amplifying residual is the web's adjacency that the linear reading had no slots for, re-entering as un-rankable residue.
+ 61  The path and the tree are the same web under two instruments. The difference lives in the reading, not in the nodes.
+ 62  ONE WEB, TWO INSTRUMENTS, TWO PROJECTIONS
+ 63  THE WEB
+ 64  one discrete node space; one budget;
+ 65  one canonical check. No order, no
+ 66  single path through it: a web.
+ 67  No canonical order. No single path.
+ 68  The readings project it; none of them
+ 69  is it. (the mapping is a web, not a tree)
+ 70  THE PATH - the function-arrangement's projection
+ 71  a function on the nodes, one successor,
+ 72  carrying a well-founded ranking. The
+ 73  budget spends along the ranking.
+ 74  forced gradient; no branching; the
+ 75  potential contracts toward the sink.
+ 76  the discarded branching re-enters
+ 77  as the un-ranked remainder.
+ 78  the forced reading
+ 79  THE TREE - the relation-arrangement's projection
+ 80  a relation on the nodes, many
+ 81  successors, acceptance existential
+ 82  over the branches. The verifier is
+ 83  canonical; the search is not.
+ 84  relational branching; existential over
+ 85  the branches; the verifier smooth, poly.
+ 86  the branching reading
+ 87  The difference lives in the reading, not in the nodes: the two projections are the same web,
+ 88  and the complementarity is the instruments' independence.
+ 89  THE TWO COLLAPSES
+ 90  A frame cannot score itself with a quantity it also produces.
+ 91  (Fig 1 :27.) The time-instrument reads the web through the sequence it itself produces, and scores the web by the sequence's cost:
+ 92  the projection reads its own artifact back as the web's property. And the paradox: two projections of one web, forced onto one line
+ 93  of contact, with one owner of the name. A paradox is what a question looks like when the contact axis is removed; contact re-inserts it.
+ 94  Un-forced, there is no contradiction: each projection is true of its own reading. The record keeps both, with the instrument named.
+ 95  THE MECHANISM: SUPERPOSITION, PARADOX, CONTACT, DISSOLUTION
+ 96  superposition
+ 97  two (or more) readings of the same web, held together without a selection rule
+ 98  paradox
+ 99  the superposition read as a contradiction, because the selection rule is absent
+100  contact
+101  the ground's selection: the setup that says which reading appears, here, now
+102  dissolution
+103  the collapse of the superposition into the selected reading. The paradox was
+104  the superposition, not the object.
+105  The figure lines: a frame cannot score itself with a quantity it also produces, so it holds its own readings in superposition (Fig 1 :27);
+106  only an import moves the wall, so contact with a frame whose closure differs supplies the selection (Fig 6 :23); the selection is contact-
+107  driven, not frame-internal (Fig 11 :40); the ground, the witness, is the selection, and the filter is not (Fig 9 :60).
+108  That is the Tether's version of wave-particle collapse: not the object changed, but the setup selected a reading,
+109  and the paradox was the superposition.
+110  THE THREE COORDINATES THE CROSSING DROPS
+111  pretext = the lived history (the time axis) - the bill already paid by the source, which cannot travel; context = the situation now
+112  (the space axis) - the one part that travels; subtext = what the reading is for (the direction axis) - the tape shows the move, never
+113  the reason. Contact re-supplies them NOT by transmission but by a two-way rebuild: the learner acts, the correction arrives as subtext
+114  on the return trip, the pretext updates. The gap shrinking is the dissolution's progress measure (Fig 4 :31-32).
+115  THE TYPE SPECIFICATION
+116  contact resolves the paradoxes whose two readings the ground can settle: a measurement, an outcome, a board that pays or refuses.
+117  Contact does NOT resolve: (i) the below-union-horizon questions - a bigger instrument finding nothing is indistinguishable from a trace
+118  it still cannot reach; one case closes, the other only stays open (the hard problem is about source); (ii) the tacit-pretext paradoxes
+119  without two-way lived contact - the loop only closes if the learner acts, one-way subtext cannot correct anything (decoding tacit
+120  knowledge); (iii) the malformed questions - a bundle masquerading as one must be SPLIT before it is searched (the library of babel).
+121  Where contact is not possible, the best that can be sent is an effect description anyone can check.
+122  THE SINGULARITY: THE FOUR CASES
+123  (a) below the union horizon: time present but unmeasurable - a bigger instrument finding nothing is indistinguishable from a trace it
+124  cannot reach; (b) absent: time emergent, composed - the minimum-set claim breaks from inside; (c) superposition: the readings held
+125  WITHOUT a selection rule - the state where the distinction has not been made yet, and no ground exists there to select; (d) one fixed
+126  point: time does not vanish - it DEGENERATES to its fixed point: the succession with zero differences collapses to a single
+127  undifferentiated element; the succession does not end, it trivializes (the corridor's fixed point: value 0, period 1).
+128  (c) and (d) are themselves two readings of the singularity, held until a ground selects: the report, not the verdict - the minimum-set claim's own named falsifier region.
+129  THE COMPLEMENTARITY, AND THE NO-TRANSLATION THEOREMS AS ITS PARTIAL INSTANCES
+130  The readings are jointly covering and individually manifesting; the arrangement selects which manifests.
+131  THE SETUP
+132  WHAT IT PROVES UNREADABLE
+133  THE SHAPE OF THE EXCLUSION
+134  a setup that carries both readings' substrate
+135  techniques whose machinery reaches across the boundary
+136  excluded: no argument of this class separates the pair
+137  a reader cheap to run and universal over the space
+138  a property usable everywhere at bounded cost: the two
+139  reading-virtues cannot co-occur in one property
+140  constructivity and largeness are complementary; the
+141  universal reader cannot read the protected target
+142  a setup whose arithmetic crosses the membrane
+143  techniques that re-derive one reading inside the other's
+144  the third reading class excluded; the pair still unread
+145  Partial complementarity theorems, in any domain's own language: named setups proven unable to hold the two readings at once. The complete
+146  statement is what is open; a collapse would be a composition holding both readings in one pass, and a completion its proven non-existence.
+147  The reading-composition is legal and unbounded, and its cost is the open question.
+148  A settled reading becomes an atom for whatever composes over it (Fig 12), and the cross-kind lockstep does not bind the readings the way
+149  it binds the six: a reading is both kinds at once. So the readings compose, the compositions compose, and the array does not close. Governs:
+150  R14-1
+151  a composition holding two readings in one pass at preserved cost would end the duality; its proven non-existence would complete it.
+152  Neither is readable from inside one instrument: the limit cannot be self-certified; the witness is always imported. (Fig 8 :37, :19)
+153  R14-2
+154  the class inherits the cost-open status of the only banked structure-acting operator: negation joins nothing, and what a unary
+155  operator costs is open. (Fig 12 :136-137.) A reading-transform is that class's central case: it changes the bond, not the operands.
+156  R14-3
+157  projections are never verdicts: filters for the budget, witnesses for the verdict. (Fig 9 :60.) A reading-composition is admitted
+158  under the same three guards and the same bargain as any mint; a refusal pays the same. (Fig 5)
+159  R14-4
+160  the readings never settle each other: agreement between two projections is one evidence pool, not a witness. (Fig 2 :40-41.) The
+161  ground is the only closer, and it is corrected against separately. The record keeps both readings, with the instrument named.
+162  R14-5
+163  the anti-argument clause: you cannot argue with the image on the surface - corrections are re-coordinations, never counter-
+164  projections. And the barrier is a coordinate mismatch: the universal reader's design excludes the target's coordinates (its
+165  pretext, its subtext), not merely its information.
+166  The multi-route clause: when provenance traces are absent, exhibit two or more independent composition paths to the same projection;
+167  the convergence proves the projection state exists, while the routes' identity stays undetermined.
+168  The record of where each reading came from separates what agreement never can.
+169  WHY EVERY INSTRUMENT BOTH DISSOLVES AND CAUSES
+170  The paradox-generating property of each instrument is the independence that makes the set minimal.
+171  Time dissolves the dynamical paradoxes and causes the sequential ones. Space dissolves the ordering-blindness and causes the adjacency-
+172  blindness. The gradient dissolves the search-paralysis and causes the flow-blindness. There is no paradox-free instrument: if any
+173  instrument's projection dissolved all the others', the members would overlap, and six members that overlapped would be fewer members
+174  wearing six names. (Fig 13 :36-39.) The dissolving and the causing are the same fact. Which is why no reading settles the question,
+175  and why the contacts - the ground events, one scope at a time - are the only collapses the frame ever gets.
+176  Every projection is banked with its instrument named, and the loop applies the readings recursively, each settled reading an
+177  operand at the next level, until the residual stops registering against the ground. The ground does not decay; the channel does.
+178  THE READINGS, BUILT SEPARATELY IN EVERY DOMAIN
+179  THE READING
+180  THE RECORD'S INSTRUMENT
+181  ITS MEASURED STATE
+182  network (adjacency)
+183  the traversal instrument
+184  built where the domain's walk exists; blind to cost
+185  spectrum (ranking)
+186  the ordered instruments
+187  built where orderings exist; blind to the branching
+188  gradient (direction)
+189  the guidance instrument
+190  working where the potential is spendable; flat elsewhere
+191  energy (mass)
+192  the budget instrument
+193  quantized where the price lattice is known; directionless alone
+194  time and space (states)
+195  the two projections
+196  held in every domain; settled by none of them
+197  The coupling is the frame's own: energy is directionless alone (Fig 13 :14); the gradient is its direction. The toll says what each step
+198  spends; the bound says where. The readings are built separately; their composition into one pass is the instrument the record lacks, and
+199  it is the same unbought mass the demand theorem has always been, now with its instrument-theoretic name.
+200  THE POSITION IN THE SET
+201  Fig 13 says what the six are. Fig 14 says how they read. The set has one operation-law per operation kind.
+202  Fig 12 is the composition law: how composing terms carries meaning, and where it stops. Fig 14 is the reading law: how reading the web
+203  projects, why each reading is blind to the others, and what a composition of readings would have to be. The two operation-laws pair
+204  across the frame's two acts on its own substrate: composing and reading. Neither adds a generator; the six are the generators,
+205  the readings are uses.
+206  The value claim is falsifiable, and it was tested: the assembly generated four readings that no scattered piece yielded - the two-trees
+207  reading, the complementarity reading, the instrument-theoretic naming of the mint-target, and the multi-route clause at its boundary.
+208  If a question emerges that the assembled law answers worse than the scattered pieces did, the provision retires. Until then: the law is banked.
+209  THE RECURSION
+210  The readings apply at every stratum: a settled reading becomes an operand for whatever composes over it.
+211  The perception of a projection is itself a projection, by something that is not its source. A reading of a reading is a reading; there is
+212  no bottom and no top, and the composition of readings is itself read, at the next level, by the same six. This figure's own rules are
+213  readings of the thirteen, and they compose the same way. Nothing here ends the loop: the residual is checked against the ground
+214  at every level, and every projection is banked with its instrument named.
+215  The qualities it meets, against the figures' own standard. RECURSIVE: the readings apply at every stratum and compose without end; no bottom, no top.
+216  DOMAIN-AGNOSTIC: the cast changes, the rules do not; no domain term appears in this figure. SELF-CONSISTENT: every rule is governed by a figure line
+217  (the ledger above), and a strain sends the provision to re-census. BARRIER THEOREM: the no-translation theorems are its partial instances, and the
+218  reading-composition is named cost-open rather than assumed. ALL SYSTEMS, ALL LEVELS: the instrument law is substrate-neutral; any system that
+219  composes anything reads by these six. THE GROUND DECIDES: projections are never verdicts; every reading is banked with its instrument named,
+220  and the loop runs until the residual stops registering. The falsifiers: a reading that holds two readings in one pass at preserved cost (the
+221  duality ends), or a proof that no arrangement yields it (the duality completes). Both land through the ground.
+222  There is no paradox-free instrument. There is only the next contact.
+```
+
 ## Operators table -- Figure - Operators Table.svg
 
-original 5a67cb13ded8301696e621756d31cc8d5cdd2b26b19829d767b09d9c8e833c75  
-stripped 1d1d585321f382aa300a2d48d2cb374390de24442838404772ef8743d2b1fc8c
+original 216ebaffa67b687886f3ca90dc861ea8a758983af3d6ba55f9dfb0a8ffa9278a  
+stripped 6f85de980941e7e6667d85177e8edb9a4a354edba8a2a6c592307c2d439cef44
 
 ```
   1  THE FORMULA
-  2  Operators: The Eight
+  2  Operators: The Nine
   3  What joins two operands or acts on one, how to tell which holds, and what each is needed for. Set out in full in Figure 12.
   4  The bond carries information the operands do not, so a term that names only its ingredients has recorded half of itself. Which one holds is
-  5  not recoverable from the operands, and seven yes-or-no tests separate the eight named here.
+  5  not recoverable from the operands, and eight yes-or-no tests separate the nine named here.
   6  OP.
   7  NAME
   8  MEANS
@@ -1014,76 +1244,88 @@ stripped 1d1d585321f382aa300a2d48d2cb374390de24442838404772ef8743d2b1fc8c
  15  swap the operands. Does the meaning change? No.
  16  the only bond in a flat formula, which is why a formula records ingredients and not arrangement
  17  ∥
- 18  disjunction
+ 18  disjunction ₁
  19  either suffices; not both required
  20  yes
  21  remove one. Does it still work? Yes.
- 22  not concurrency. Two things running in parallel both matter; remove one and it breaks, which is +
- 23  ≡
- 24  identity
- 25  two names, one referent
+ 22  not concurrency and not parallel composition [now ∥₂]: two alternatives, one suffices
+ 23  ∥₂
+ 24  parallel composition
+ 25  two run side-by-side, each doing its own work
  26  yes
- 27  substitute one for the other. Is anything lost? No.
- 28  a definitional identity is not a recipe at all, which is where this glyph does two jobs
- 29  →
- 30  sequence
- 31  A then B; B needs A to have happened
- 32  no
- 33  swap them. Does it become a different thing? Yes.
- 34  the only bond a flat chain can express, so every term today is a sequence whether or not it should be
- 35  ⇒
- 36  production
- 37  A produces B; B did not exist before
- 38  no
- 39  is there a B before A fires? No.
- 40  different from sequence: the second operand is not waiting, it is absent until the first fires
- 41  −
- 42  subtraction
- 43  A with B removed or absent
+ 27  are they co-executing, neither waiting on the other? Yes.
+ 28  the corpus-refused reading [Operators row: not concurrency, which is +]: named by D5-D, refused by the corpus’s own use; the author may amend the row to admit it as a bond
+ 29  ≡
+ 30  identity [definitional]
+ 31  two names, one referent
+ 32  yes
+ 33  substitute one for the other. Is anything lost? No.
+ 34  a definitional identity is not a recipe at all - the glyph’s second job is now ≡₂’s
+ 35  ≡₂
+ 36  propositional equivalence
+ 37  proven to be the same, by derivation
+ 38  yes
+ 39  derive each from the other. Do both derivations exist? Yes.
+ 40  split from identity by D5-D: definitional collapse and derivational equivalence are different epistemic states - the first is given, the second is earned
+ 41  →
+ 42  sequence
+ 43  A then B; B needs A to have happened
  44  no
- 45  is the second operand’s absence the point? Yes.
- 46  progress is a subtraction, which is why a vocabulary without it cannot say how far along it is
- 47  ⋛
- 48  comparison
- 49  a threshold relation between two quantities
+ 45  swap them. Does it become a different thing? Yes.
+ 46  the only bond a flat chain can express, so every term today is a sequence whether or not it should be
+ 47  ⇒
+ 48  production
+ 49  A produces B; B did not exist before
  50  no
- 51  is it about which is larger, rather than both being present? Yes.
- 52  a goal is a comparison, which is why a vocabulary without it cannot state one
- 53  ¬
- 54  negation
- 55  this does not hold
- 56  —
- 57  is the point that it is false, rather than absent? Yes.
- 58  a refutation is a negation, which is why a vocabulary without it can only accumulate
- 59  Symmetry decides whether an arrangement is a new thing.
- 60  Under a symmetric bond, k operands have k! spellings and one term, so a code that charges for the sequence overcharges by log₂(k!) while
- 61  the bond term undercharges. Both wrong, in opposite directions, and only one is usually noticed. Under an ordered bond, different orders
- 62  are different terms, and charging for the sequence is correct.
- 63  A bond costs what it could have been.
- 64  The price of an arrangement is the choice it records, so it is logarithmic in the number of bonds available:
- 65  |φ|  =  (k+1) · log₂(|atoms|+1)  +  (k−1) · log₂(|bonds|)
- 66  With one bond type the second term is zero, and it rises as the vocabulary of bonds grows, and only then. A bond that costs nothing is a
- 67  bond that carries nothing, which is the flat case.
- 68  Seven tests separate the eight named here. Whether there are more is a question no test derived from these can answer. A relation that fails all seven is not an operator you are
- 69  missing; it is a claim that has not been made yet.
- 70  AMENDMENT · negation is the one operator here that acts on a single operand.
- 71  Seven of the eight are bonds: they join two operands, and both the symmetry column and the tests are questions about how two things join. Negation joins nothing,
- 72  so its symmetry entry is empty rather than no, and its test asks about the operand it has rather than about an arrangement.
- 73  Subtraction is the nearest bond and is not it. − is A with B removed or absent, which is the absence of an operand. Negation is the refusal of a claim. A vocabulary with
- 74  − and without ¬ can say what is missing from an arrangement and cannot say that an arrangement is wrong, so it can only ever accumulate.
- 75  And ≡ has no complement. The symmetric bonds are + ∥ ≡, and identity has no partner meaning two names, two referents. An equivalence whose negation could not be written
- 76  was the same gap seen from inside the table, and ¬ closes it.
- 77  The price is unchanged. |bonds| in the formula above is the choice among ways to join k operands, and negation is not one of them, so it does not enter that count. What a unary
- 78  operator costs is open: an atom slot, nothing, or the choice of what to negate.
- 79  OPEN ITEM · two of the bonds carry a second sense the corpus and the code do not agree on, recorded against ∥ and ≡.
- 80  An unresolved disagreement about what two of these operators mean is a visible open item and not a closing note. It sits with the amendment above, since both are questions
- 81  about what this set contains rather than about how its members behave.
+ 51  is there a B before A fires? No.
+ 52  different from sequence: the second operand is not waiting, it is absent until the first fires
+ 53  −
+ 54  subtraction
+ 55  A with B removed or absent
+ 56  no
+ 57  is the second operand’s absence the point? Yes.
+ 58  progress is a subtraction, which is why a vocabulary without it cannot say how far along it is
+ 59  ⋛
+ 60  comparison
+ 61  a threshold relation between two quantities
+ 62  no
+ 63  is it about which is larger, rather than both being present? Yes.
+ 64  a goal is a comparison, which is why a vocabulary without it cannot state one
+ 65  ¬
+ 66  negation
+ 67  this does not hold
+ 68  —
+ 69  is the point that it is false, rather than absent? Yes.
+ 70  a refutation is a negation, which is why a vocabulary without it can only accumulate
+ 71  Symmetry decides whether an arrangement is a new thing.
+ 72  Under a symmetric bond, k operands have k! spellings and one term, so a code that charges for the sequence overcharges by log₂(k!) while
+ 73  the bond term undercharges. Both wrong, in opposite directions, and only one is usually noticed. Under an ordered bond, different orders
+ 74  are different terms, and charging for the sequence is correct.
+ 75  A bond costs what it could have been.
+ 76  The price of an arrangement is the choice it records, so it is logarithmic in the number of bonds available:
+ 77  |φ|  =  (k+1) · log₂(|atoms|+1)  +  (k−1) · log₂(|bonds|)
+ 78  With one bond type the second term is zero, and it rises as the vocabulary of bonds grows, and only then. A bond that costs nothing is a
+ 79  bond that carries nothing, which is the flat case.
+ 80  Eight tests separate the nine named here. Whether there are more is a question no test derived from these can answer. A relation that fails all seven is not an operator you are
+ 81  missing; it is a claim that has not been made yet.
+ 82  AMENDMENT · negation is the one operator here that acts on a single operand.
+ 83  Eight of the nine are bonds: they join two operands, and both the symmetry column and the tests are questions about how two things join. Negation joins nothing,
+ 84  so its symmetry entry is empty rather than no, and its test asks about the operand it has rather than about an arrangement.
+ 85  Subtraction is the nearest bond and is not it. − is A with B removed or absent, which is the absence of an operand. Negation is the refusal of a claim. A vocabulary with
+ 86  − and without ¬ can say what is missing from an arrangement and cannot say that an arrangement is wrong, so it can only ever accumulate.
+ 87  And ≡ has no complement. The symmetric bonds are + ∥₁ ∥₂ ≡₁ ≡₂, and the split bonds inherit their parents’ symmetry. An equivalence whose negation could not be written
+ 88  was the same gap seen from inside the table, and ¬ closes it.
+ 89  AMENDMENT · D5-D · the two second senses are now bonds of their own. The open item above is resolved by the user’s call.
+ 90  The merged glyphs were compressions: one carried definitional collapse and propositional equivalence; another carried OR and side-by-side composition. The grammar maximizes expression and
+ 91  composition is more important than minimality/compression when it comes to core theorems. The Mint’s MDL bargain governs what enters the record - the two faces never sum.
+ 92  |bonds| = 8 [the EQUIV split joins the set; the PARALLEL split does not - the corpus’s own Operators row names the side-by-side reading to refuse it; the author may amend that row in a later pass to admit it];
+ 93  the price formula above re-prices accordingly. The layer-1 core is rebuilt on this table [TetherCore.lean, the D5-D re-derivation].
 ```
 
 ## Symbols table -- Figure - Symbols Table.svg
 
-original 342505392fc300a75ccc5e36725b6bf1e26f6086890d527b054e00307d69fc9b  
-stripped abffc74da6218a97cd3888f8acb044dc02fc58621bc49355a199bb2b965e4e59
+original a297d4c11c553ce8e3d9a066987586a5990bda85c6350895febbaca920fdbed7  
+stripped 76c4d52fb4d5ccd6732888aec356f0ea4ac14886fec7d5b8c5dff40cfee27f67
 
 ```
   1  THE FORMULA
