@@ -10,6 +10,7 @@ follows our last action. That is the whole habitat (Fig 11).
 from __future__ import annotations
 
 import io
+import json
 import os
 import re
 from collections import defaultdict
@@ -31,6 +32,11 @@ _FALLBACK_KEYS = ("ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Space", "E
 _METHOD_CARRY = os.environ.get('TETHER_GARC_METHOD_CARRY', '1') == '1'
 # WATSON 124 was WITHDRAWN (WATSON 129): a flat residual is a filter, never a verdict. Refuse the
 # ROUTE in its context, never the actuator kind globally, and re-engage rather than skip.
+# WATSON 147: the membrane across RUNS. Method rates are the only thing allowed to cross (Fig 4
+# :773), they are kind-level (no object, no position, no game id), and the new board re-verifies
+# each one by its own frame change. Unset path: nothing is loaded or saved, byte-identical.
+_METHODS_PATH = os.environ.get('TETHER_GARC_METHODS_PATH', '')
+_METHOD_KINDS = ('arrow', 'activate', 'letter', '@click')
 
 
 def frame(img) -> np.ndarray | None:
@@ -135,6 +141,36 @@ class PixelAgent:
         self.idle: int = 0
         # the membrane: per-kind method rates, compressed (no object ids, no positions)
         self.methods: dict = defaultdict(lambda: {"tried": 0, "moved": 0})
+        for kind, rates in self._load_methods().items():
+            self.methods[kind].update(rates)
+
+    def _load_methods(self) -> dict:
+        """The carried method rates, kind-level only; an unreadable or absent file carries nothing."""
+        if not _METHODS_PATH or not os.path.exists(_METHODS_PATH):
+            return {}
+        try:
+            with open(_METHODS_PATH, encoding='utf-8') as fh:
+                data = json.load(fh)
+        except (OSError, ValueError):
+            return {}
+        if not isinstance(data, dict):
+            return {}
+        return {k: {"tried": int(v.get("tried", 0)), "moved": int(v.get("moved", 0))}
+                for k, v in data.items() if k in _METHOD_KINDS and isinstance(v, dict)}
+
+    def _save_methods(self) -> None:
+        """Write ONLY the bounded kind rates, atomically; never an object, position or game id."""
+        if not _METHODS_PATH:
+            return
+        data = {k: {"tried": int(v["tried"]), "moved": int(v["moved"])}
+                for k, v in self.methods.items() if k in _METHOD_KINDS}
+        try:
+            tmp = _METHODS_PATH + '.tmp'
+            with open(tmp, 'w', encoding='utf-8') as fh:
+                json.dump(data, fh, sort_keys=True)
+            os.replace(tmp, _METHODS_PATH)
+        except OSError:
+            pass
 
     @staticmethod
     def _kind(key: str) -> str:
@@ -149,6 +185,7 @@ class PixelAgent:
 
     def new_game(self, obs=None):
         """The board expands; a carried METHOD is a head start, not a recording (Fig 4)."""
+        self._save_methods()          # the finished game's kind rates cross to the next board
         self.aff = defaultdict(lambda: {"tried": 0, "moved": 0, "refused": 0})
         self.prev = self.last = None
         self.game += 1
@@ -242,6 +279,8 @@ class PixelAgent:
                 m = self.methods[self._kind(want)]
                 m["tried"] += 1
                 m["moved"] += hit
+                if _METHODS_PATH and self.step_no % 25 == 0:
+                    self._save_methods()
             self.receipts.append({"cycle": self.step_no - 1, "key": want, "moved": moved,
                                   "baseline": base, "regions": len(rs),
                                   "credited": bool(moved > base + 8)})

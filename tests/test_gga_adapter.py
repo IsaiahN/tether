@@ -2,6 +2,7 @@
 
 No game id, no title, no genre: the fixture gives a brief and pixels only, exactly as GARC does.
 """
+import json
 import os
 import sys
 import types
@@ -183,6 +184,29 @@ def test_new_game_uses_clock_reset_not_a_threshold():
     assert ag.aff[(g, "ArrowLeft")]["tried"] >= 7, "the book was wiped"
     ag.step(obs(screen(), elapsed=0.05), ())   # clock went backwards: a real context boundary
     assert ag.game == g + 1, "the new game was not detected"
+
+
+def test_methods_persist_across_runs_kind_level_only():
+    """WATSON 147: the membrane across runs carries kind rates, never a recording."""
+    import tempfile
+    p = os.path.join(tempfile.mkdtemp(), 'methods.json')
+    was = ga._METHODS_PATH
+    try:
+        ga._METHODS_PATH = p
+        ag = ga.PixelAgent(cell=8)
+        ag.step(obs(screen(), elapsed=12.0), ())
+        ag.step(obs(screen(shift=8), elapsed=12.2), ())   # a real effect, credited to a kind
+        ag.new_game(obs(screen(), elapsed=0.1))           # boundary: the rates are saved
+        assert os.path.exists(p), "the method summary was not written"
+        with open(p, encoding='utf-8') as fh:
+            saved = json.load(fh)
+        assert saved and all(k in ('arrow', 'activate', 'letter', '@click') for k in saved), saved
+        assert all(set(v) == {'tried', 'moved'} for v in saved.values()), saved
+        ag2 = ga.PixelAgent(cell=8)
+        assert {k: dict(v) for k, v in ag2.methods.items()} == {
+            k: {'tried': v['tried'], 'moved': v['moved']} for k, v in saved.items()}
+    finally:
+        ga._METHODS_PATH = was
 
 
 def test_credit_reaches_the_pick():
