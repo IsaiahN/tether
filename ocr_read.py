@@ -17,7 +17,7 @@ _ENGINE = [None]
 
 def _engine():
     if _ENGINE[0] is None:
-        from sumoocr import SumoOCR          # lazy: only a caller that reads text pays
+        from sumoocr import SumoOCR  # lazy: only a caller that reads text pays
         _ENGINE[0] = SumoOCR()
     return _ENGINE[0]
 
