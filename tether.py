@@ -8943,19 +8943,26 @@ class Agent:
         if _RDL_TRANSLATE and "token_map" in rd:
             tr = _rdl_translator()
             if tr is not None:
+                # WATSON 144's gate read: tier 4 never releases while tier 3 has no settled
+                # preloads. C4 is what decides usability, so translate every RELEASED preload,
+                # whatever its tier (tier 1 releases at birth), once each -- cached in `translated`
+                # -- and let the usual rank decide. No standing, no atom, no price.
                 for pid in sorted(rd["released"]):
                     p = rd["preloads"].get(pid)
-                    if p is None or getattr(p, "tier", None) != 4:
+                    if p is None:
                         continue
-                    targets, unmapped = tr.translate(str(getattr(p, "text", "")),
-                                                     rd["token_map"], rd["known"])
-                    rd["translated"].setdefault(pid, (targets, unmapped))
-                    if unmapped:
-                        self.led.record(self.cycle, "IMPORT", "@rdl", "rdl_untranslatable",
-                                        **_rdl_stamp(p), count=len(unmapped),
-                                        tokens=sorted(unmapped)[:20],
-                                        reads="C2: recorded, never offered; no atom, no standing")
-                    for target in targets:
+                    got = rd["translated"].get(pid)
+                    if got is None:
+                        got = tr.translate(str(getattr(p, "text", "")),
+                                           rd["token_map"], rd["known"])
+                        rd["translated"][pid] = got
+                        if got[1]:
+                            self.led.record(self.cycle, "IMPORT", "@rdl", "rdl_untranslatable",
+                                            **_rdl_stamp(p), count=len(got[1]),
+                                            tokens=sorted(got[1])[:20],
+                                            reads="C2: recorded, never offered; no atom, "
+                                                  "no standing")
+                    for target in got[0]:
                         if target not in have and len(out) < _RDL_CAND_CAP:
                             out.append((target, 0.0))
                             have.add(target)
