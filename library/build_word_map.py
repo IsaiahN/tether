@@ -142,6 +142,18 @@ FLAT_NOTE = ("held on flat boards, settles as depth only on boards with depth; s
 # (and whose gloss holds the cue, when one is given); a name that does not resolve is dropped and
 # listed, never guessed
 SHAPE_BRIDGE = [
+    # WATSON 149: the shape_name -> WordNet concept rows the chain was missing. Every sense below
+    # was verified against data.noun (lex_filenum 25, noun.shape) before it was written; names
+    # with no noun.shape sense (plus, L, T) get no row, and a declared name that does not resolve
+    # (rectangle) is dropped and listed by the builder, never guessed.
+    {"shape_2d": [("dot", "noun.shape", "")],
+     "form_3d": [],
+     "objects": [("dot", "noun.artifact", ""), ("spot", "noun.artifact", ""),
+                 ("point", "noun.artifact", "")]},
+    {"shape_2d": [("diamond", "noun.shape", "")],
+     "form_3d": [("prism", "noun.shape", "")],
+     "objects": [("diamond", "noun.artifact", ""), ("gem", "noun.artifact", ""),
+                 ("kite", "noun.artifact", "")]},
     {"shape_2d": [("circle", "noun.shape", "ellipse"), ("disk", "noun.shape", ""),
                   ("disc", "noun.shape", "")],   # "disc": arc_percept's shape_name spelling
      "form_3d": [("sphere", "noun.shape", "")],

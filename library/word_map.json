@@ -67277,6 +67277,58 @@
     {
      "library_atoms": [],
      "matched": [
+      "diamond@example"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-example"
+     ],
+     "verb": "pass off",
+     "verb_lemmas": [
+      "pass off"
+     ],
+     "verb_lexname": "verb.motion",
+     "verb_synset": "v02052965"
+    },
+    {
+     "library_atoms": [],
+     "matched": [],
+     "n_sources": 1,
+     "sources": [
+      "gloss-forward"
+     ],
+     "verb": "play",
+     "verb_lemmas": [
+      "toy",
+      "fiddle",
+      "diddle",
+      "play"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01586278"
+    }
+   ],
+   "actions_capped": 0,
+   "actions_total": 2,
+   "concept": "bridge:diamond",
+   "dropped_by_lexname": 0,
+   "dropped_implausible_example": 1,
+   "names_matched": [
+    "diamond"
+   ],
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "synset": "n03187972"
+  },
+  {
+   "actions": [
+    {
+     "library_atoms": [],
+     "matched": [
       "dice@gloss"
      ],
      "n_sources": 2,
@@ -67664,6 +67716,390 @@
     {
      "library_atoms": [],
      "matched": [
+      "dot@example",
+      "dot@gloss"
+     ],
+     "n_sources": 2,
+     "sources": [
+      "reverse-example",
+      "reverse-gloss"
+     ],
+     "verb": "dot",
+     "verb_lemmas": [
+      "dot"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00507913"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "dot@example"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-example"
+     ],
+     "verb": "dispose",
+     "verb_lemmas": [
+      "dispose"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01496497"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "acid@example"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-example"
+     ],
+     "verb": "drop",
+     "verb_lemmas": [
+      "drop"
+     ],
+     "verb_lexname": "verb.consumption",
+     "verb_synset": "v01200661"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "acid@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "acid-wash",
+     "verb_lemmas": [
+      "acid-wash"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01537271"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "dot@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "bespangle",
+     "verb_lemmas": [
+      "bespangle"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01377444"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "acid@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "carboxylate",
+     "verb_lemmas": [
+      "carboxylate"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00526081"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "acid@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "citrate",
+     "verb_lemmas": [
+      "citrate"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00136673"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "acid@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "corrode",
+     "verb_lemmas": [
+      "corrode",
+      "rust"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00273963"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "acid@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "corrode",
+     "verb_lemmas": [
+      "corrode",
+      "eat",
+      "rust"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00274283"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "acid@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "denature",
+     "verb_lemmas": [
+      "denature"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00553874"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "acid@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "nitrate",
+     "verb_lemmas": [
+      "nitrate"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00185103"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "acid@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "nitrify",
+     "verb_lemmas": [
+      "nitrify"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00504901"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "acid@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "saponify",
+     "verb_lemmas": [
+      "saponify"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00538571"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "acid@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "saponify",
+     "verb_lemmas": [
+      "saponify"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00538852"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "dot@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "stipple",
+     "verb_lemmas": [
+      "stipple"
+     ],
+     "verb_lexname": "verb.creation",
+     "verb_synset": "v01681212"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "dot@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "stipple",
+     "verb_lemmas": [
+      "stipple"
+     ],
+     "verb_lexname": "verb.creation",
+     "verb_synset": "v01750302"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "acid@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "tan",
+     "verb_lemmas": [
+      "tan"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00511430"
+    },
+    {
+     "library_atoms": [
+      "MORPHOGENETIC|The self-constructing"
+     ],
+     "matched": [],
+     "n_sources": 1,
+     "sources": [
+      "hypernym:n03699396"
+     ],
+     "verb": "manufacture",
+     "verb_lemmas": [
+      "manufacture",
+      "fabricate",
+      "construct"
+     ],
+     "verb_lexname": "verb.creation",
+     "verb_synset": "v01653442"
+    }
+   ],
+   "actions_capped": 0,
+   "actions_total": 18,
+   "concept": "bridge:dot",
+   "dropped_by_lexname": 3,
+   "dropped_implausible_example": 6,
+   "names_matched": [
+    "acid",
+    "back breaker",
+    "battery-acid",
+    "dose",
+    "dot",
+    "elvis",
+    "loony toons",
+    "lucy in the sky with diamonds",
+    "pane",
+    "superman",
+    "window pane",
+    "zen"
+   ],
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "synset": "n02675657"
+  },
+  {
+   "actions": [
+    {
+     "library_atoms": [],
+     "matched": [
+      "gem@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "encrust",
+     "verb_lemmas": [
+      "encrust",
+      "incrust",
+      "beset"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01517355"
+    },
+    {
+     "library_atoms": [
+      "MECHANICAL|Lever",
+      "MECHANICAL|Pry"
+     ],
+     "matched": [],
+     "n_sources": 1,
+     "sources": [
+      "gloss-forward"
+     ],
+     "verb": "prize",
+     "verb_lemmas": [
+      "pry",
+      "prise",
+      "prize",
+      "lever",
+      "jimmy"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01593254"
+    }
+   ],
+   "actions_capped": 0,
+   "actions_total": 2,
+   "concept": "bridge:gem",
+   "dropped_by_lexname": 0,
+   "dropped_implausible_example": 2,
+   "names_matched": [
+    "gem",
+    "treasure"
+   ],
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "synset": "n03432972"
+  },
+  {
+   "actions": [
+    {
+     "library_atoms": [],
+     "matched": [
       "globe@example"
      ],
      "n_sources": 1,
@@ -67834,6 +68270,125 @@
     {
      "library_atoms": [],
      "matched": [
+      "kite@gloss"
+     ],
+     "n_sources": 2,
+     "sources": [
+      "reverse-gloss",
+      "derivation"
+     ],
+     "verb": "kite",
+     "verb_lemmas": [
+      "kite"
+     ],
+     "verb_lexname": "verb.motion",
+     "verb_synset": "v01848190"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "kite@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "kite",
+     "verb_lemmas": [
+      "kite"
+     ],
+     "verb_lexname": "verb.motion",
+     "verb_synset": "v01942560"
+    },
+    {
+     "library_atoms": [],
+     "matched": [],
+     "n_sources": 1,
+     "sources": [
+      "gloss-forward"
+     ],
+     "verb": "cover",
+     "verb_lemmas": [
+      "cover"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01332730"
+    },
+    {
+     "library_atoms": [],
+     "matched": [],
+     "n_sources": 1,
+     "sources": [
+      "hypernym:n03964744"
+     ],
+     "verb": "design",
+     "verb_lemmas": [
+      "plan",
+      "project",
+      "contrive",
+      "design"
+     ],
+     "verb_lexname": "verb.creation",
+     "verb_synset": "v01638368"
+    },
+    {
+     "library_atoms": [
+      "MORPHOGENETIC|Mean curvature flow",
+      "TEMPORAL|Temporal flow"
+     ],
+     "matched": [],
+     "n_sources": 1,
+     "sources": [
+      "gloss-forward"
+     ],
+     "verb": "flow",
+     "verb_lemmas": [
+      "hang",
+      "fall",
+      "flow"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01542668"
+    },
+    {
+     "library_atoms": [],
+     "matched": [],
+     "n_sources": 1,
+     "sources": [
+      "hypernym:n03964744"
+     ],
+     "verb": "play",
+     "verb_lemmas": [
+      "toy",
+      "fiddle",
+      "diddle",
+      "play"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01586278"
+    }
+   ],
+   "actions_capped": 0,
+   "actions_total": 6,
+   "concept": "bridge:kite",
+   "dropped_by_lexname": 1,
+   "dropped_implausible_example": 2,
+   "names_matched": [
+    "kite"
+   ],
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "synset": "n03621473"
+  },
+  {
+   "actions": [
+    {
+     "library_atoms": [],
+     "matched": [
       "marble@example"
      ],
      "n_sources": 1,
@@ -67956,6 +68511,457 @@
    },
    "standing": "none",
    "synset": "n03721047"
+  },
+  {
+   "actions": [
+    {
+     "library_atoms": [
+      "NETWORK|The percolation point"
+     ],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 2,
+     "sources": [
+      "reverse-gloss",
+      "derivation"
+     ],
+     "verb": "sharpen",
+     "verb_lemmas": [
+      "sharpen",
+      "taper",
+      "point"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00392960"
+    },
+    {
+     "library_atoms": [
+      "ELECTRICAL|stored charge"
+     ],
+     "matched": [
+      "point@example"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-example"
+     ],
+     "verb": "charge",
+     "verb_lemmas": [
+      "charge",
+      "level",
+      "point"
+     ],
+     "verb_lexname": "verb.competition",
+     "verb_synset": "v01152214"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@example"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-example"
+     ],
+     "verb": "circumscribe",
+     "verb_lemmas": [
+      "circumscribe"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01583494"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@example"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-example"
+     ],
+     "verb": "pinch",
+     "verb_lemmas": [
+      "pinch",
+      "vellicate"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00504019"
+    },
+    {
+     "library_atoms": [
+      "KINETIC|Contact"
+     ],
+     "matched": [
+      "point@example"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-example"
+     ],
+     "verb": "touch",
+     "verb_lemmas": [
+      "touch",
+      "adjoin",
+      "meet",
+      "contact"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01205696"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "acuminate",
+     "verb_lemmas": [
+      "acuminate"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00393227"
+    },
+    {
+     "library_atoms": [
+      "LINGUISTIC|Turn-Taking"
+     ],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "aim",
+     "verb_lemmas": [
+      "aim",
+      "take",
+      "train",
+      "take aim",
+      "direct"
+     ],
+     "verb_lexname": "verb.competition",
+     "verb_synset": "v01151110"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "boil",
+     "verb_lemmas": [
+      "boil"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00374668"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "boil",
+     "verb_lemmas": [
+      "boil"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00375021"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "bottom out",
+     "verb_lemmas": [
+      "bottom out"
+     ],
+     "verb_lexname": "verb.motion",
+     "verb_synset": "v02007898"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "braze",
+     "verb_lemmas": [
+      "braze"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01595697"
+    },
+    {
+     "library_atoms": [
+      "SOMNIAL|Catch-Up"
+     ],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "catch up",
+     "verb_lemmas": [
+      "catch up"
+     ],
+     "verb_lexname": "verb.motion",
+     "verb_synset": "v01998793"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "circulate",
+     "verb_lemmas": [
+      "circulate"
+     ],
+     "verb_lexname": "verb.motion",
+     "verb_synset": "v02042404"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "close",
+     "verb_lemmas": [
+      "close"
+     ],
+     "verb_lexname": "verb.motion",
+     "verb_synset": "v02104503"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "convert",
+     "verb_lemmas": [
+      "convert"
+     ],
+     "verb_lexname": "verb.competition",
+     "verb_synset": "v01084866"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "crest",
+     "verb_lemmas": [
+      "crest"
+     ],
+     "verb_lexname": "verb.motion",
+     "verb_synset": "v02007777"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "cross-index",
+     "verb_lemmas": [
+      "cross-index"
+     ],
+     "verb_lexname": "verb.social",
+     "verb_synset": "v02472958"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "culminate",
+     "verb_lemmas": [
+      "culminate"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00354030"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "culminate",
+     "verb_lemmas": [
+      "culminate"
+     ],
+     "verb_lexname": "verb.social",
+     "verb_synset": "v02526934"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "cycle on",
+     "verb_lemmas": [
+      "cycle on"
+     ],
+     "verb_lexname": "verb.motion",
+     "verb_synset": "v02051444"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "dropkick",
+     "verb_lemmas": [
+      "dropkick",
+      "drop-kick"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01372026"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "float",
+     "verb_lemmas": [
+      "float"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00566181"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "fly contact",
+     "verb_lemmas": [
+      "fly contact"
+     ],
+     "verb_lexname": "verb.motion",
+     "verb_synset": "v01941838"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "focus",
+     "verb_lemmas": [
+      "focus"
+     ],
+     "verb_lexname": "verb.perception",
+     "verb_synset": "v02161922"
+    },
+    {
+     "library_atoms": [
+      "NOETIC|Surrender win"
+     ],
+     "matched": [
+      "point@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "gain",
+     "verb_lemmas": [
+      "gain",
+      "advance",
+      "win",
+      "pull ahead",
+      "make headway",
+      "get ahead",
+      "gain ground"
+     ],
+     "verb_lexname": "verb.competition",
+     "verb_synset": "v01111028"
+    }
+   ],
+   "actions_capped": 30,
+   "actions_total": 55,
+   "concept": "bridge:point",
+   "dropped_by_lexname": 23,
+   "dropped_implausible_example": 28,
+   "names_matched": [
+    "point"
+   ],
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "synset": "n03974215"
   },
   {
    "actions": [
@@ -68636,6 +69642,207 @@
    },
    "standing": "none",
    "synset": "n04100174"
+  },
+  {
+   "actions": [
+    {
+     "library_atoms": [],
+     "matched": [
+      "spot@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "foul",
+     "verb_lemmas": [
+      "foul",
+      "befoul",
+      "defile",
+      "maculate"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00492410"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "spot@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "get",
+     "verb_lemmas": [
+      "get",
+      "catch"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01401115"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "spot@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "spatter",
+     "verb_lemmas": [
+      "spatter",
+      "bespatter"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01538629"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "spot@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "splotch",
+     "verb_lemmas": [
+      "splotch"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01532329"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "spot@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "spot",
+     "verb_lemmas": [
+      "spot"
+     ],
+     "verb_lexname": "verb.change",
+     "verb_synset": "v00509607"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "spot@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "spot",
+     "verb_lemmas": [
+      "spot",
+      "fleck",
+      "blob",
+      "blot"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01531998"
+    },
+    {
+     "library_atoms": [],
+     "matched": [
+      "spot@gloss"
+     ],
+     "n_sources": 1,
+     "sources": [
+      "reverse-gloss"
+     ],
+     "verb": "spot promote",
+     "verb_lemmas": [
+      "spot promote"
+     ],
+     "verb_lexname": "verb.social",
+     "verb_synset": "v02398314"
+    },
+    {
+     "library_atoms": [],
+     "matched": [],
+     "n_sources": 1,
+     "sources": [
+      "hypernym:n03953020"
+     ],
+     "verb": "conduct",
+     "verb_lemmas": [
+      "lead",
+      "take",
+      "direct",
+      "conduct",
+      "guide"
+     ],
+     "verb_lexname": "verb.motion",
+     "verb_synset": "v01999798"
+    },
+    {
+     "library_atoms": [],
+     "matched": [],
+     "n_sources": 1,
+     "sources": [
+      "hypernym:n03953020"
+     ],
+     "verb": "process",
+     "verb_lemmas": [
+      "serve",
+      "process",
+      "swear out"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01438681"
+    },
+    {
+     "library_atoms": [],
+     "matched": [],
+     "n_sources": 1,
+     "sources": [
+      "hypernym:n03953020"
+     ],
+     "verb": "render",
+     "verb_lemmas": [
+      "render"
+     ],
+     "verb_lexname": "verb.contact",
+     "verb_synset": "v01361240"
+    },
+    {
+     "library_atoms": [],
+     "matched": [],
+     "n_sources": 1,
+     "sources": [
+      "hypernym:n03953020"
+     ],
+     "verb": "store",
+     "verb_lemmas": [
+      "store"
+     ],
+     "verb_lexname": "verb.possession",
+     "verb_synset": "v02282506"
+    }
+   ],
+   "actions_capped": 0,
+   "actions_total": 11,
+   "concept": "bridge:spot",
+   "dropped_by_lexname": 1,
+   "dropped_implausible_example": 8,
+   "names_matched": [
+    "spot"
+   ],
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "synset": "n04286128"
   },
   {
    "actions": [
@@ -467630,8 +468837,8 @@
   "concept_actions_cap_note": "a DECLARED CONVENTION (build_word_map.ACTIONS_CAP), visible and movable, not derived; actions_total and actions_capped per row show what it cut",
   "concept_actions_counts": {
    "actions_by_source": {
-    "derivation": 292,
-    "gloss-forward": 1222,
+    "derivation": 294,
+    "gloss-forward": 1226,
     "hypernym:n00004475": 10,
     "hypernym:n00020827": 5,
     "hypernym:n01328702": 1,
@@ -467862,6 +469069,7 @@
     "hypernym:n03670849": 1,
     "hypernym:n03682487": 4,
     "hypernym:n03684823": 4,
+    "hypernym:n03699396": 1,
     "hypernym:n03699975": 8,
     "hypernym:n03700963": 2,
     "hypernym:n03705379": 2,
@@ -467899,9 +469107,10 @@
     "hypernym:n03928116": 8,
     "hypernym:n03940256": 4,
     "hypernym:n03948459": 1,
+    "hypernym:n03953020": 4,
     "hypernym:n03953416": 2,
     "hypernym:n03961939": 1,
-    "hypernym:n03964744": 5,
+    "hypernym:n03964744": 7,
     "hypernym:n03988170": 1,
     "hypernym:n03990474": 3,
     "hypernym:n03994008": 2,
@@ -468058,16 +469267,16 @@
     "hypernym:n14875077": 2,
     "hypernym:n14899152": 1,
     "hypernym:n14994328": 1,
-    "reverse-example": 3128,
-    "reverse-gloss": 3295
+    "reverse-example": 3136,
+    "reverse-gloss": 3341
    },
-   "actions_capped": 3146,
-   "actions_kept": 8674,
-   "actions_with_library_atoms": 1342,
-   "concepts": 1439,
-   "concepts_with_actions": 1315,
-   "dropped_by_lexname": 2068,
-   "dropped_implausible_example": 4202,
+   "actions_capped": 3176,
+   "actions_kept": 8738,
+   "actions_with_library_atoms": 1351,
+   "concepts": 1445,
+   "concepts_with_actions": 1321,
+   "dropped_by_lexname": 2096,
+   "dropped_implausible_example": 4249,
    "reverse_index_hits": 69071,
    "reverse_index_hits_by_where": {
     "example": 33905,
@@ -468107,18 +469316,18 @@
    "disagreements": 2148,
    "entries": 4048,
    "entries_mapped": 3025,
-   "priors": 3577,
+   "priors": 3591,
    "priors_by_source": {
-    "derivation": 376,
-    "gloss": 3201
+    "derivation": 378,
+    "gloss": 3213
    },
-   "priors_concepts": 1230,
+   "priors_concepts": 1236,
    "priors_moves_object": {
-    "false": 2886,
-    "own_lexname": 360,
-    "via_hypernym": 331
+    "false": 2897,
+    "own_lexname": 362,
+    "via_hypernym": 332
    },
-   "shape_bridge_rows": 6,
+   "shape_bridge_rows": 7,
    "status": {
     "context": 1545,
     "no_context": 762,
@@ -493179,6 +494388,30 @@
    "verb_synset": "v00701040"
   },
   {
+   "action_verb": "play",
+   "concept": "bridge:diamond",
+   "concept_synset": "n03187972",
+   "evidence": "inflected -ing",
+   "moves_object": false,
+   "moves_via": [
+    "v01586278 toy (verb.contact)",
+    "v01211699 manipulate (verb.contact)",
+    "v01210737 handle (verb.contact)",
+    "v01206218 touch (verb.contact)"
+   ],
+   "source": "gloss",
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "verb_lexname": "verb.contact",
+   "verb_sense_order": 19,
+   "verb_sense_reason": "object concept: lexname verb.contact fits a physical object (preferred over other lexnames; contact before motion), then sense order",
+   "verb_synset": "v01586278"
+  },
+  {
    "action_verb": "dice",
    "concept": "bridge:die",
    "concept_synset": "n03191029",
@@ -493245,6 +494478,53 @@
    "verb_sense_order": 1,
    "verb_sense_reason": "context overlap 1, then sense order",
    "verb_synset": "v01627355"
+  },
+  {
+   "action_verb": "manufacture",
+   "concept": "bridge:dot",
+   "concept_synset": "n02675657",
+   "evidence": "inflected -ed+e; via hypernym n03699396 lysergic_acid_diethylamide",
+   "moves_object": false,
+   "moves_via": [
+    "v01653442 manufacture (verb.creation)",
+    "v01653873 make (verb.creation)",
+    "v01653013 create_from_raw_material (verb.creation)",
+    "v01617192 make (verb.creation)"
+   ],
+   "source": "gloss",
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "verb_lexname": "verb.creation",
+   "verb_sense_order": 1,
+   "verb_sense_reason": "context overlap 0, then sense order",
+   "verb_synset": "v01653442",
+   "via_hypernym": "n03699396"
+  },
+  {
+   "action_verb": "prize",
+   "concept": "bridge:gem",
+   "concept_synset": "n03432972",
+   "evidence": "inflected -ed+e",
+   "moves_object": false,
+   "moves_via": [
+    "v01593254 pry (verb.contact)",
+    "v01346003 open (verb.contact)"
+   ],
+   "source": "gloss",
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "verb_lexname": "verb.contact",
+   "verb_sense_order": 2,
+   "verb_sense_reason": "object concept: lexname verb.contact fits a physical object (preferred over other lexnames; contact before motion), then sense order",
+   "verb_synset": "v01593254"
   },
   {
    "action_verb": "represent",
@@ -493364,6 +494644,140 @@
    "via_hypernym": "n04226537"
   },
   {
+   "action_verb": "kite",
+   "concept": "bridge:kite",
+   "concept_synset": "n03621473",
+   "evidence": "'+' from kite",
+   "moves_object": true,
+   "moves_via": [
+    "v01848190 kite (verb.motion)"
+   ],
+   "source": "derivation",
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "verb_lexname": "verb.motion",
+   "verb_sense_order": null,
+   "verb_synset": "v01848190"
+  },
+  {
+   "action_verb": "consist",
+   "concept": "bridge:kite",
+   "concept_synset": "n03621473",
+   "evidence": "inflected -ing",
+   "moves_object": false,
+   "moves_via": [
+    "v02658050 consist (verb.stative)",
+    "v02657219 match (verb.stative)",
+    "v02664769 equal (verb.stative)"
+   ],
+   "source": "gloss",
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "verb_lexname": "verb.stative",
+   "verb_sense_order": 3,
+   "verb_sense_reason": "context overlap 2, then sense order",
+   "verb_synset": "v02658050"
+  },
+  {
+   "action_verb": "cover",
+   "concept": "bridge:kite",
+   "concept_synset": "n03621473",
+   "evidence": "inflected -ed",
+   "moves_object": false,
+   "moves_via": [
+    "v01332730 cover (verb.contact)"
+   ],
+   "source": "gloss",
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "verb_lexname": "verb.contact",
+   "verb_sense_order": 1,
+   "verb_sense_reason": "object concept: lexname verb.contact fits a physical object (preferred over other lexnames; contact before motion), then sense order",
+   "verb_synset": "v01332730"
+  },
+  {
+   "action_verb": "design",
+   "concept": "bridge:kite",
+   "concept_synset": "n03621473",
+   "evidence": "inflected -ed; via hypernym n03964744 plaything",
+   "moves_object": false,
+   "moves_via": [
+    "v01638368 plan (verb.creation)",
+    "v01631534 create_by_mental_act (verb.creation)",
+    "v01617192 make (verb.creation)"
+   ],
+   "source": "gloss",
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "verb_lexname": "verb.creation",
+   "verb_sense_order": 1,
+   "verb_sense_reason": "context overlap 0, then sense order",
+   "verb_synset": "v01638368",
+   "via_hypernym": "n03964744"
+  },
+  {
+   "action_verb": "flow",
+   "concept": "bridge:kite",
+   "concept_synset": "n03621473",
+   "evidence": "inflected -n",
+   "moves_object": false,
+   "moves_via": [
+    "v01542668 hang (verb.contact)"
+   ],
+   "source": "gloss",
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "verb_lexname": "verb.contact",
+   "verb_sense_order": 5,
+   "verb_sense_reason": "object concept: lexname verb.contact fits a physical object (preferred over other lexnames; contact before motion), then sense order",
+   "verb_synset": "v01542668"
+  },
+  {
+   "action_verb": "play",
+   "concept": "bridge:kite",
+   "concept_synset": "n03621473",
+   "evidence": "inflected -ed; via hypernym n03964744 plaything",
+   "moves_object": false,
+   "moves_via": [
+    "v01586278 toy (verb.contact)",
+    "v01211699 manipulate (verb.contact)",
+    "v01210737 handle (verb.contact)",
+    "v01206218 touch (verb.contact)"
+   ],
+   "source": "gloss",
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "verb_lexname": "verb.contact",
+   "verb_sense_order": 19,
+   "verb_sense_reason": "object concept: lexname verb.contact fits a physical object (preferred over other lexnames; contact before motion), then sense order",
+   "verb_synset": "v01586278",
+   "via_hypernym": "n03964744"
+  },
+  {
    "action_verb": "hit",
    "concept": "bridge:marble",
    "concept_synset": "n03721047",
@@ -493434,6 +494848,28 @@
    "verb_sense_reason": "object concept: lexname verb.contact fits a physical object (preferred over other lexnames; contact before motion), then sense order",
    "verb_synset": "v01508368",
    "via_hypernym": "n02778669"
+  },
+  {
+   "action_verb": "point",
+   "concept": "bridge:point",
+   "concept_synset": "n03974215",
+   "evidence": "'+' from point",
+   "moves_object": false,
+   "moves_via": [
+    "v00392960 sharpen (verb.change)",
+    "v00140967 change_shape (verb.change)",
+    "v00109660 change (verb.change)"
+   ],
+   "source": "derivation",
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "verb_lexname": "verb.change",
+   "verb_sense_order": null,
+   "verb_synset": "v00392960"
   },
   {
    "action_verb": "pole",
@@ -493684,6 +495120,102 @@
    "verb_sense_reason": "context overlap 0, then sense order",
    "verb_synset": "v01642924",
    "via_hypernym": "n03563967"
+  },
+  {
+   "action_verb": "conduct",
+   "concept": "bridge:spot",
+   "concept_synset": "n04286128",
+   "evidence": "inflected -ed; via hypernym n03953020 place_of_business",
+   "moves_object": true,
+   "moves_via": [
+    "v01999798 lead (verb.motion)"
+   ],
+   "source": "gloss",
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "verb_lexname": "verb.motion",
+   "verb_sense_order": 4,
+   "verb_sense_reason": "object concept: lexname verb.motion fits a physical object (preferred over other lexnames; contact before motion), then sense order",
+   "verb_synset": "v01999798",
+   "via_hypernym": "n03953020"
+  },
+  {
+   "action_verb": "process",
+   "concept": "bridge:spot",
+   "concept_synset": "n04286128",
+   "evidence": "inflected -ed; via hypernym n03953020 place_of_business",
+   "moves_object": true,
+   "moves_via": [
+    "v01438681 serve (verb.contact)",
+    "v01438304 deliver (verb.contact)",
+    "v01433294 bring (verb.contact)",
+    "v01435380 transmit (verb.contact)",
+    "v01850315 move (verb.motion)"
+   ],
+   "source": "gloss",
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "verb_lexname": "verb.contact",
+   "verb_sense_order": 7,
+   "verb_sense_reason": "object concept: lexname verb.contact fits a physical object (preferred over other lexnames; contact before motion), then sense order",
+   "verb_synset": "v01438681",
+   "via_hypernym": "n03953020"
+  },
+  {
+   "action_verb": "render",
+   "concept": "bridge:spot",
+   "concept_synset": "n04286128",
+   "evidence": "inflected -ed; via hypernym n03953020 place_of_business",
+   "moves_object": false,
+   "moves_via": [
+    "v01361240 render (verb.contact)",
+    "v01264283 coat (verb.contact)",
+    "v01332730 cover (verb.contact)"
+   ],
+   "source": "gloss",
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "verb_lexname": "verb.contact",
+   "verb_sense_order": 10,
+   "verb_sense_reason": "object concept: lexname verb.contact fits a physical object (preferred over other lexnames; contact before motion), then sense order",
+   "verb_synset": "v01361240",
+   "via_hypernym": "n03953020"
+  },
+  {
+   "action_verb": "store",
+   "concept": "bridge:spot",
+   "concept_synset": "n04286128",
+   "evidence": "inflected -ed+e; via hypernym n03953020 place_of_business",
+   "moves_object": false,
+   "moves_via": [
+    "v02282506 store (verb.possession)",
+    "v02202384 keep (verb.possession)",
+    "v02203362 have (verb.possession)"
+   ],
+   "source": "gloss",
+   "stamp": {
+    "corpus": "wordnet-3.0",
+    "sha": "489f145e0f68877c",
+    "stage": "regularity"
+   },
+   "standing": "none",
+   "verb_lexname": "verb.possession",
+   "verb_sense_order": 2,
+   "verb_sense_reason": "context overlap 1, then sense order",
+   "verb_synset": "v02282506",
+   "via_hypernym": "n03953020"
   },
   {
    "action_verb": "consist",
@@ -550367,6 +551899,148 @@
   {
    "form_3d": [
     {
+     "gloss": "a polyhedron with two congruent and parallel faces (the bases) and whose lateral faces are parallelograms",
+     "lexname": "noun.shape",
+     "name": "prism",
+     "synset": "n13884511"
+    }
+   ],
+   "note": "held on flat boards, settles as depth only on boards with depth; settles as behaviour on any board",
+   "objects": [
+    {
+     "actions": [
+      {
+       "moves_object": false,
+       "moves_via": [
+        "v01586278 toy (verb.contact)",
+        "v01211699 manipulate (verb.contact)",
+        "v01210737 handle (verb.contact)",
+        "v01206218 touch (verb.contact)"
+       ],
+       "source": "gloss",
+       "verb": "play",
+       "verb_lexname": "verb.contact",
+       "verb_synset": "v01586278"
+      }
+     ],
+     "gloss": "a playing card in the minor suit that has one or more red rhombuses on it; \"he led a small diamond\"; \"diamonds were trumps\"",
+     "lexname": "noun.artifact",
+     "name": "diamond",
+     "synset": "n03187972"
+    },
+    {
+     "actions": [
+      {
+       "moves_object": false,
+       "moves_via": [
+        "v01593254 pry (verb.contact)",
+        "v01346003 open (verb.contact)"
+       ],
+       "source": "gloss",
+       "verb": "prize",
+       "verb_lexname": "verb.contact",
+       "verb_synset": "v01593254"
+      }
+     ],
+     "gloss": "art highly prized for its beauty or perfection",
+     "lexname": "noun.artifact",
+     "name": "gem",
+     "synset": "n03432972"
+    },
+    {
+     "actions": [
+      {
+       "moves_object": false,
+       "moves_via": [
+        "v02658050 consist (verb.stative)",
+        "v02657219 match (verb.stative)",
+        "v02664769 equal (verb.stative)"
+       ],
+       "source": "gloss",
+       "verb": "consist",
+       "verb_lexname": "verb.stative",
+       "verb_synset": "v02658050"
+      },
+      {
+       "moves_object": false,
+       "moves_via": [
+        "v01332730 cover (verb.contact)"
+       ],
+       "source": "gloss",
+       "verb": "cover",
+       "verb_lexname": "verb.contact",
+       "verb_synset": "v01332730"
+      },
+      {
+       "moves_object": false,
+       "moves_via": [
+        "v01542668 hang (verb.contact)"
+       ],
+       "source": "gloss",
+       "verb": "flow",
+       "verb_lexname": "verb.contact",
+       "verb_synset": "v01542668"
+      },
+      {
+       "moves_object": false,
+       "moves_via": [
+        "v01638368 plan (verb.creation)",
+        "v01631534 create_by_mental_act (verb.creation)",
+        "v01617192 make (verb.creation)"
+       ],
+       "source": "gloss",
+       "verb": "design",
+       "verb_lexname": "verb.creation",
+       "verb_synset": "v01638368"
+      },
+      {
+       "moves_object": false,
+       "moves_via": [
+        "v01586278 toy (verb.contact)",
+        "v01211699 manipulate (verb.contact)",
+        "v01210737 handle (verb.contact)",
+        "v01206218 touch (verb.contact)"
+       ],
+       "source": "gloss",
+       "verb": "play",
+       "verb_lexname": "verb.contact",
+       "verb_synset": "v01586278"
+      },
+      {
+       "moves_object": true,
+       "moves_via": [
+        "v01848190 kite (verb.motion)"
+       ],
+       "source": "derivation",
+       "verb": "kite",
+       "verb_lexname": "verb.motion",
+       "verb_synset": "v01848190"
+      }
+     ],
+     "gloss": "plaything consisting of a light frame covered with tissue paper; flown in wind at end of a string",
+     "lexname": "noun.artifact",
+     "name": "kite",
+     "synset": "n03621473"
+    }
+   ],
+   "shape_2d": [
+    {
+     "gloss": "a parallelogram with four equal sides; an oblique-angled equilateral parallelogram",
+     "lexname": "noun.shape",
+     "name": "diamond",
+     "synset": "n13882961"
+    }
+   ],
+   "stamp": {
+    "corpus": "declared+wordnet",
+    "sha": "489f145e0f68877c",
+    "stage": "abstraction"
+   },
+   "standing": "none"
+  },
+  {
+   "form_3d": [
+    {
      "gloss": "a solid figure bounded by a spherical surface (including the space it encloses)",
      "lexname": "noun.shape",
      "name": "sphere",
@@ -551183,6 +552857,11 @@
   }
  ],
  "shape_bridge_dropped": [
+  {
+   "row_dropped": [
+    "dot"
+   ]
+  },
   {
    "cue": "",
    "lemma": "hoop",
