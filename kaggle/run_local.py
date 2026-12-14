@@ -78,10 +78,9 @@ if os.name == "nt":
     os.makedirs(kroot, exist_ok=True)
     kwork = os.path.join(kroot, "working")
     if os.path.exists(kwork):
-        try:
+        import contextlib
+        with contextlib.suppress(OSError):
             os.rmdir(kwork)                    # a junction: removes the link, never the target
-        except OSError:
-            pass
     if not os.path.exists(kwork):
         import _winapi
         _winapi.CreateJunction(os.path.abspath(working), kwork)
