@@ -46,9 +46,20 @@ def main() -> int:
     blank_read, blank_abstained = ocr_read.lines(screen(["   "]))   # O2
     assert not blank_read, blank_read
 
-    si, edges = brief_read.load()                                  # O3
+    si, edges, vocab = brief_read.load()                           # O3
     rows = brief_read.read(text, si, edges)
     got = brief_read.intentions(rows)
+    model = brief_read.sentence_model(text, si, edges, vocab)      # O5
+    pred = {r["word"] for r in model["predicate"]}
+    arg = {r["word"] for r in model["argument"]}
+    assert {"avoid", "press"} <= pred, pred
+    assert "enemy" in arg, arg
+    assert all(r["pos"] for r in model["tokens"] if r["word"] in ("exit", "enemy", "space")), (
+        "a part of speech was not resolved", model["tokens"])
+    unfiltered = [x for x in (edges.get("press") or []) if x.get("relation") in
+                  ("CapableOf", "UsedFor", "ReceivesAction", "HasProperty", "IsA")]
+    filtered = next(r for r in model["predicate"] if r["word"] == "press")["conceptnet"]
+    assert len(filtered) <= len(unfiltered), "the role filter widened the sense set"
     assert any(r["entries"] for r in rows), "no library entry from the screen's words"
     assert any(v for v in got["can"].values()), "no ConceptNet action from the screen's words"
     assert any(len(v) > 1 for v in got["can"].values()), "ties were resolved away"

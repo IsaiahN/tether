@@ -33,13 +33,63 @@ def _stem(w: str) -> str:
     return w
 
 
-def load(dirs: Path = _LIB) -> tuple[dict, dict]:
-    """(synonym_index, edges). Read once by the caller and passed in; deterministic."""
+def load(dirs: Path = _LIB) -> tuple[dict, dict, dict]:
+    """(synonym_index, edges, vocabulary). Read once by the caller and passed in; deterministic.
+    `vocabulary` is word -> {"n"/"v"/"a"/"r": [WordNet lexnames]} (VerbNet classes ride the same
+    file), so a token's part of speech is a declared lookup, never a guess from its ending."""
     with open(dirs / "word_map.json", encoding="utf-8") as fh:
         si = json.load(fh).get("synonym_index") or {}
     with open(dirs / "relations.json", encoding="utf-8") as fh:
         edges = json.load(fh).get("edges") or {}
-    return si, edges
+    with open(dirs / "vocabulary.json", encoding="utf-8") as fh:
+        vocabulary = json.load(fh).get("vocabulary") or {}
+    return si, edges, vocabulary
+
+
+def sentence_model(text: str, synonym_index: dict, edges: dict, vocabulary: dict,
+                   nsm: dict | None = None) -> dict:
+    """NSM segments the sentence, then each element is pushed through the nets.
+
+    A token's ROLE comes from the NSM grammar (`nsm_parse`), its PART OF SPEECH from
+    `vocabulary`, its library entries from `word_map`, and its ConceptNet targets from
+    `relations` -- FILTERED by role (a THING keeps what it IS; an ACTION keeps what it CAN DO),
+    so a bare word can no longer contribute every sense it has. Ties are kept, unknowns are
+    recorded, and nothing is chosen: this is the model of the sentence, not a decision.
+    """
+    import nsm_parse
+
+    def pos_of(word: str):
+        return (vocabulary.get(word) or vocabulary.get(_stem(word)) or {})
+
+    roles = nsm_parse.parse(text, nsm, pos_of=pos_of)
+    model: dict = {"tokens": [], "predicate": [], "argument": [], "function": [], "unknown": []}
+    for role, word in roles:
+        key = word if (word in synonym_index or word in edges or word in vocabulary) \
+            else _stem(word)
+        pos = sorted((vocabulary.get(key) or {}).keys())
+        entries = [e.get("entry") for e in (synonym_index.get(key) or []) if e.get("entry")]
+        allowed = nsm_parse.allowed_relations(role)
+        cn = [{"relation": x.get("relation"), "target": x.get("target")}
+              for x in (edges.get(key) or [])
+              if x.get("relation") in _ACTION_REL and (allowed is None
+                                                      or x.get("relation") in allowed)]
+        if role == "ACTION":
+            category = "predicate"
+        elif role == "THING":
+            category = "argument"
+        elif role in ("DETERMINER", "MODAL", "CONNECTIVE", "PURPOSE") or role in \
+                ("SUBSTANTIVES", "RELATIONAL SUBSTANTIVES"):
+            category = "function"
+        else:
+            category = "unknown"
+        row = {"word": word, "key": key, "role": role, "category": category, "pos": pos,
+               "entries": entries[:4], "conceptnet": cn[:4],
+               "source": ("library" if entries else "") + ("+conceptnet" if cn else "")}
+        model["tokens"].append(row)
+        (model["predicate"] if category == "predicate" else
+         model["argument"] if category == "argument" else
+         model["function"] if category == "function" else model["unknown"]).append(row)
+    return model
 
 
 def read(text: str, synonym_index: dict, edges: dict, limit: int = 4) -> list[dict]:
