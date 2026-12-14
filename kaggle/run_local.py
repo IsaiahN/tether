@@ -34,6 +34,15 @@ inp, working = os.path.join(A.work, "input"), os.path.join(A.work, "working")
 mount = (os.path.join(inp, "tether-agent") if A.layout == "flat"
          else os.path.join(inp, "datasets", "owner", "tether-agent"))
 shutil.copytree(A.dataset, mount)
+# The competition data is its own input on Kaggle, and the notebook discovers the gga harness
+# from it (`next(INPUT.rglob('gga/protocol.py'))`). Mounting only our dataset made cell 0 raise
+# StopIteration locally. A junction (a link, never a copy) reproduces the real layout.
+comp = os.path.join(inp, "competition-data")
+if os.name == "nt":
+    import _winapi
+    _winapi.CreateJunction(os.path.abspath(A.env_dir), comp)
+else:
+    os.symlink(os.path.abspath(A.env_dir), comp, target_is_directory=True)
 if A.lineage_ds:
     lmount = os.path.join(os.path.dirname(mount), "tether-lineage")
     if os.name == "nt":
@@ -42,6 +51,40 @@ if A.lineage_ds:
     else:
         os.symlink(os.path.abspath(A.lineage_ds), lmount, target_is_directory=True)
 os.makedirs(working)
+# WINDOWS SHIMS: the notebook is written for the Linux Kaggle image (cp / chmod / dpkg / Xvfb /
+# bare `pip`). Locally the browser is already installed natively, so the install steps are made
+# to succeed honestly rather than skipped: `pip` is this interpreter's pip, and /tmp/browsers is
+# a junction onto the real Playwright browsers.
+if os.name == "nt":
+    # Persistent shim dir: the .cmd shims serve shell=True calls; Xvfb is launched by Popen
+    # directly, so it is a compiled no-op .exe (a .cmd cannot be executed without a shell).
+    shims = r"C:\TETHER_RUNS\GARC_SHIMS"
+    os.makedirs(shims, exist_ok=True)
+    for name in ("cp", "chmod", "dpkg"):
+        with open(os.path.join(shims, name + ".cmd"), "w", encoding="ascii") as fh:
+            fh.write("@echo off\r\nexit /b 0\r\n")
+    assert os.path.exists(os.path.join(shims, "Xvfb.exe")), "the no-op Xvfb.exe shim is missing"
+    browsers = os.path.join(os.environ.get("LOCALAPPDATA", ""), "ms-playwright")
+    if os.path.isdir(browsers):
+        os.makedirs("C:\\tmp", exist_ok=True)
+        if not os.path.exists("C:\\tmp\\browsers"):
+            import _winapi
+            _winapi.CreateJunction(browsers, "C:\\tmp\\browsers")
+    os.environ["PATH"] = os.pathsep.join(
+        [shims, os.path.dirname(sys.executable), os.environ.get("PATH", "")])
+    # CELL 4 writes Path('/kaggle/working/agent.py'), which on Windows is <drive>:\kaggle\working.
+    # Reproduce that layout with a junction rather than editing the notebook.
+    kroot = os.path.join(os.path.splitdrive(os.path.abspath(A.work))[0] + os.sep, "kaggle")
+    os.makedirs(kroot, exist_ok=True)
+    kwork = os.path.join(kroot, "working")
+    if os.path.exists(kwork):
+        try:
+            os.rmdir(kwork)                    # a junction: removes the link, never the target
+        except OSError:
+            pass
+    if not os.path.exists(kwork):
+        import _winapi
+        _winapi.CreateJunction(os.path.abspath(working), kwork)
 os.environ.update(NB_INPUT=inp, NB_WORKING=working, NB_GATEWAY=f"http://127.0.0.1:{A.port}")
 os.environ.pop("KAGGLE_IS_COMPETITION_RERUN", None)
 if A.n_games:
@@ -63,6 +106,13 @@ try:
         t = time.time()
         print(f"===== CELL {i} START {time.strftime('%H:%M:%S')}", flush=True)
         try:
+            # On Kaggle the notebook IS __main__, so a cell-written agent.py that does
+            # `from __main__ import Agent` finds it. Locally the cells run in `ns`; publish
+            # the names the notebook defined back to the real __main__ before each cell.
+            import __main__ as _main
+            for _k, _v in ns.items():
+                if not _k.startswith('__') and not hasattr(_main, _k):
+                    setattr(_main, _k, _v)
             exec(compile(src, f"<cell {i}>", "exec"), ns)
             print(f"===== CELL {i} OK {time.time() - t:.1f} s", flush=True)
         except Exception:
