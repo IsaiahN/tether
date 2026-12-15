@@ -46,7 +46,8 @@ def main() -> int:
 
     ag2 = stub({})
     ag2._probe_take()
-    assert ag2._probe_fed["name"] is None and ag2._probe_fed["source"] == "table", ag2._probe_fed  # P2
+    # P2
+    assert ag2._probe_fed["name"] is None and ag2._probe_fed["source"] == "table", ag2._probe_fed
 
     ag3 = stub({"o1": "T"})
     ag3._probe_fed = None
