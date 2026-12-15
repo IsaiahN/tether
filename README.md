@@ -30,7 +30,7 @@ The agent is the instantiation, not the claim.
 <details>
 <summary>Figure by figure index</summary>
 
-The thirteen figures are the canonical statement of the theory. They live in the [`figures/`](https://github.com/IsaiahN/tether/tree/general-agent/figures) folder of this repository and in the Zenodo record.
+The fourteen figures are the canonical statement of the theory, with Figure 14 carried as provisional. They live in the [`figures/`](https://github.com/IsaiahN/tether/tree/general-agent/figures) folder of this repository and in the Zenodo record.
 
 1. [The Agent: how structure grows](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_1_The_Agent_REV3.svg)
 2. [The Ground and the Alignment Problem](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_2_The_Ground_REV%20(1).svg)
@@ -278,7 +278,7 @@ No. Priors are inheritance, the head start a body gets from a lineage that alrea
 
 ## Contributing
 
-Contributions are welcome. Before proposing a mechanism, name the figure and the rule it implements, and census it against all thirteen figures and the operator table. A change that improves a number while making reasoning unreadable is a loss.
+Contributions are welcome. Before proposing a mechanism, name the figure and the rule it implements, and census it against all fourteen figures and the operator table. A change that improves a number while making reasoning unreadable is a loss.
 
 ## Community
 
