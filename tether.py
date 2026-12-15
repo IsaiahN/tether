@@ -2036,6 +2036,11 @@ _RDL_CAND_CAP = 8
 # WATSON 142: the declared, provenanced filter/translator. Card tokens map to EXISTING vocabulary
 # only; no new atoms, no standing, no price. Unmapped tokens are recorded, never offered.
 _RDL_TRANSLATE = armflag.arm("TETHER_RDL_TRANSLATE", default=True)
+# WATSON 161: a residual series persists through NON-OBSERVATION and dies only on evidence --
+# the tracker's permanence law one level up (Fig 6: "an object not found is NOT dead").
+# A slot still listed by the habitat that could not be read this frame keeps its series; a slot
+# the habitat no longer lists is popped, as before. OFF: today's pop for every non-verdict exit.
+_SERIES_HOLD = armflag.arm("TETHER_SERIES_HOLD", default=True)
 
 
 def _rdl_translator():
@@ -23650,10 +23655,10 @@ class Agent:
                 # an exit where the quantity exists and could not be READ is a defect. The
                 # total cannot tell those apart and was being read as if it could.
                 _x = why.get("exit", "unknown")
-                if _ARRIVAL and _x == "operand-unreadable" and slot in self._res:
-                    # (a) (the reviewer 2026-10-20 17:34): the operand is there and could not be
-                    # read THIS frame -- no reading, so the series is HELD (no append, no pop);
-                    # a one-frame flicker no longer breaks a trend the selector reads
+                if slot in self._res and self._series_keep(slot, _x):
+                    # (a) operand-unreadable (the reviewer 2026-10-20 17:34), and (WATSON 161)
+                    # any exit while the habitat still lists the slot: no reading, so the series
+                    # is HELD (no append, no pop). Non-observation is not death (Fig 6).
                     held.append(slot)
                 else:
                     popped[_x] = popped.get(_x, 0) + 1
@@ -26673,6 +26678,23 @@ class Agent:
         # resolution can name it (the consumer skips a None name, so a table route is unchanged).
         self._probe_fed = self._name_fed(p["slot"], "the probe's slot, taken")
         return act
+
+    def _series_keep(self, slot: str, why: str) -> bool:
+        """WATSON 161: may this slot's residual series survive a cycle with no reading?
+
+        `operand-unreadable` is the existing case (the quantity exists, the frame could not be
+        read). The permanence law is the general one: a slot the habitat still LISTS persists
+        through non-observation and dies only on evidence -- a slot it no longer lists. "A trend
+        should die when there is nothing to trend" stays true; this says what NOTHING means.
+        """
+        if why == "operand-unreadable":
+            return True
+        if not _SERIES_HOLD:
+            return False
+        try:
+            return slot in self.env.slots()
+        except (AttributeError, TypeError):
+            return False
 
     def _name_fed(self, slot: str | None, why: str) -> dict:
         """WATSON 156: the fed entry for a press made through `slot`: the term bound there now,

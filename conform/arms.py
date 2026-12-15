@@ -3515,6 +3515,11 @@ ARMS: dict[str, str] = {
                             "as low-weight candidates. No new atoms, no standing, no price; "
                             "unmapped tokens are recorded rdl_untranslatable, never offered. "
                             "OFF: no map loaded, no rows. default ON",
+    "TETHER_SERIES_HOLD": "WATSON 161 (Fig 6 permanence): a residual series survives a cycle "
+                          "with no reading while the habitat still lists its slot, and is "
+                          "popped only when the slot is gone -- non-observation is not death. "
+                          "operand-unreadable keeps its existing hold. OFF: pop on every "
+                          "non-verdict exit, as before. default ON",
     "TETHER_RDL_REBUILD": "Isaiah's C5 loop closed between generations (NEXT_STEPS 2026-11-16 "
                           "item 4; write-up 42 item 7): at lineage save, ONE rdl_parse.render "
                           "(parse(stats=...)) call re-renders the preload from the carried rdl_n "
