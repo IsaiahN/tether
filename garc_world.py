@@ -1,4 +1,4 @@
-"""THE GARC HABITAT, AS AN INTERFACE TO THE SAME AGENT (WATSON 158).
+﻿"""THE GARC HABITAT, AS AN INTERFACE TO THE SAME AGENT (WATSON 158).
 
 This is not a second loop. It implements the environment protocol `tether.Agent` already uses
 (`observe`, `slots`, `slot_owner`, `atoms`, `step`, `actions`, ...), so the one agent plays a
@@ -14,10 +14,13 @@ pixels and the actions are tools (click, press_key, sequence, wait).
 """
 from __future__ import annotations
 
+from typing import Any
+
 import numpy as np
 
 import arc_atoms
 import arc_percept
+import arc_predict
 
 
 def screen_grid(image) -> np.ndarray | None:
@@ -61,8 +64,9 @@ class GARCWorld:
         self._objects = arc_percept.Objects()
         self._board: np.ndarray | None = None
         self._obs: dict[str, int] = {}
+        self._alpha_max: dict[str, int] = {}
         self._actions: list[str] = []
-        self._atoms = arc_atoms.three_spaces([]) if False else None
+        self._atoms = None
 
     # -- perception -------------------------------------------------------------------------
     def see(self, obs) -> dict[str, int]:
@@ -80,7 +84,17 @@ class GARCWorld:
         self._board = self._colours(rgb)
         self._objects(self._board)
         self._obs = {name: int(v) for name, v in self._reads().items() if isinstance(v, int)}
+        for name, v in self._obs.items():
+            if v + 1 > self._alpha_max.get(name, 0):
+                self._alpha_max[name] = v + 1      # the observed range, never narrower
         return self._obs
+
+    def alphabet(self) -> dict[str, int]:
+        """PER SLOT: the observed value range plus one, at least 2. The SIZE is the domain's and
+        the loop only compares, so this declares what was seen rather than what could be: a
+        larger alphabet lengthens a bet's code and can never hide a value, which is the safe
+        direction when the board's range is not itself published."""
+        return {s: max(2, self._alpha_max.get(s, 2)) for s in self.slots()}
 
     def _reads(self) -> dict:
         out: dict = {}
@@ -102,9 +116,47 @@ class GARCWorld:
         return None if self._board is None else self._board.copy()
 
     def atoms(self) -> list:
+        """THE SAME GRAMMAR the ARC path gives the agent: PREDICT is the domain's atom set, and
+        here the domain is the same one-loop agent, so it is `arc_predict.predict()` passed into
+        `arc_atoms.three_spaces` exactly as `arc_holdout` does."""
         if self._atoms is None:
-            self._atoms = arc_atoms.three_spaces([])
+            self._atoms = arc_atoms.three_spaces(arc_predict.predict())
         return list(self._atoms)
+
+    def attribute_of(self) -> dict[str, str]:
+        """{slot: which attribute it holds}. The slot name is this habitat's own convention
+        (object.attribute), so the world declares it and the loop never splits a name."""
+        return {s: s.rsplit(".", 1)[1] for s in self.slots()}
+
+    def locus_masks(self) -> dict[str, set]:
+        """Each tracked object's cells -- the mask a per-locus reading is taken through."""
+        tr = getattr(self._objects, "tracked", {}) or {}
+        return {n: set(o["cells"]) for n, o in tr.items()
+                if isinstance(o, dict) and "cells" in o}
+
+    def derived(self) -> dict[str, tuple[str, ...]]:
+        """No pair slots exist in this habitat yet: nothing is computed from two objects."""
+        return {}
+
+    def derive(self, state: dict, _before: dict | None = None) -> dict[str, int]:
+        """The instrument applied to a predicted state: with no derived slots, the state itself."""
+        return dict(state)
+
+    def transform(self) -> Any:
+        """The coarse views this board offers: None, a READING (the loop records channel_closed).
+        A browser game is not a rendering of anything coarser that this habitat can see."""
+        return None
+
+    def objective(self) -> tuple[str, float]:
+        """The objective as this habitat states it: stay in play, and the ground's own score is
+        the only measure. No level or score field reaches the agent, so progress reads 0.0 --
+        an honest zero, not a guess."""
+        return "ALL(BECOME(game, continued))", 0.0
+
+    def arrival_resolve(self, _brk: bool) -> list[dict]:
+        """No arrival/break records exist for this habitat yet (the ARC path's `arrival_begin` /
+        `arrival_end` machinery is not ported). Returns none, recorded rather than invented."""
+        return []
 
     # -- acting (the interface: tools, never a game's internals) -----------------------------
     def actions(self) -> list[str]:
@@ -120,3 +172,4 @@ class GARCWorld:
             self._send("click", {"x": int(x or 0), "y": int(y or 0)})
         else:
             self._send("press_key", {"key": action})
+
