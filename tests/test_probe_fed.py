@@ -1,4 +1,4 @@
-"""WATSON 155: a taken probe names the bound term of its slot in the step's fed list.
+﻿"""WATSON 155: a taken probe names the bound term of its slot in the step's fed list.
 
   P1  _probe_take records the term bound at the probe's slot (role body, source term)
   P2  with no bound term the entry still exists, names None and says table (the consumer skips it)
@@ -31,7 +31,7 @@ def stub(bound):
     ag._probe_best = (ag._3a_probes[0], types.SimpleNamespace(action="ACTION1", coord=None), None)
     ag.rows = []
     ag.led = types.SimpleNamespace(record=lambda *a, **k: ag.rows.append((a, k)))
-    ag._took = lambda r, w: r.action
+    ag._took = lambda r, _w: r.action
     ag._probe_take = types.MethodType(tether.Agent._probe_take, ag)
     return ag
 
@@ -62,3 +62,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
