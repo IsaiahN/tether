@@ -22363,7 +22363,13 @@ class Agent:
         # The `bored()` exit above stays UNINFORMED and must: a probe chosen by the
         # current model can only confirm it, which is that branch's safety property.
         subject = self._curiosity_subject(before) if _AIMED_CURIOSITY else None
-        return self._explore(before, subject=subject), "draw"
+        act = self._explore(before, subject=subject)
+        # WATSON 156: the draw is aimed at a SLOT; the term bound there was dropped, so a
+        # curiosity press could never be settled either. system0 and reflex stay termless by
+        # construction (an object id / a stored form, not a library term).
+        if subject is not None:
+            self._draw_fed = self._name_fed(subject, "the curiosity subject, drawn")
+        return act, "draw"
 
     # -- SYSTEM 0, CONTACT-SEEKING. Isaiah, 2026-09-21: *I said RANDOM, but more accurately
     # what humans do is: TRY TO MAKE CONTACT. What happens if this touches or interacts with
@@ -26665,10 +26671,16 @@ class Agent:
         # WATSON 155: the probe's slot has a bound term at take time, and it was dropped --
         # 4 of 12 presses left here with fed empty. Recorded for the step's fed list, where a
         # resolution can name it (the consumer skips a None name, so a table route is unchanged).
-        _t = self.bound.get(p["slot"])
-        self._probe_fed = {"kind": "press", "name": _t, "slot": p["slot"], "role": "body",
-                           "source": "term" if _t else "table", "why": "the probe's slot, taken"}
+        self._probe_fed = self._name_fed(p["slot"], "the probe's slot, taken")
         return act
+
+    def _name_fed(self, slot: str | None, why: str) -> dict:
+        """WATSON 156: the fed entry for a press made through `slot`: the term bound there now,
+        or None with source table. A pure reading -- it writes nothing, so both exits share it
+        and a test can hold it to its content."""
+        _t = self.bound.get(slot) if slot is not None else None
+        return {"kind": "press", "name": _t, "slot": slot, "role": "body",
+                "source": "term" if _t else "table", "why": why}
 
     def _probe_attend(self, before: dict, ind: set) -> str | None:
         """16: the first queued re-observe whose slot is readable sets the focal slot, once."""
@@ -31667,6 +31679,7 @@ class Agent:
         # never reaches choose, so its rows read the last chosen step's -- or, never set, raised.
         self._split_term, self._routine_fed, self._last_real = None, [], None
         self._probe_fed = None
+        self._draw_fed = None
         if _THINK_CHOOSER and _STEP_BUDGET:
             self._spent = 0       # item 25 (1): one purse per step, choose's thinking charged to it
         if _7H_ROOT and self._root_id is None and self._alive:
@@ -32163,9 +32176,10 @@ class Agent:
                     else list(self._routine_fed) if by == "routine" else [])
             # THE ROUTE, WITH ITS SOURCE (the reviewer 15:49Z): which press came from the table and
             # which from a library term, so a zero here is read and not built in (Fig 10 :19).
-            if getattr(self, "_probe_fed", None) is not None:      # WATSON 155: the probe's slot
-                _fed.append(self._probe_fed)
-                self._probe_fed = None
+            for _attr in ("_probe_fed", "_draw_fed"):    # WATSONs 155/156: probe, then draw
+                if getattr(self, _attr, None) is not None:
+                    _fed.append(getattr(self, _attr))
+                    setattr(self, _attr, None)
             _r = self._last_real
             if by in ("discriminate:goal", "routine") and _r is not None:
                 _t = getattr(_r, "term", None)

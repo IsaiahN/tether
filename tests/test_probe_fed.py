@@ -33,6 +33,7 @@ def stub(bound):
     ag.led = types.SimpleNamespace(record=lambda *a, **k: ag.rows.append((a, k)))
     ag._took = lambda r, _w: r.action
     ag._probe_take = types.MethodType(tether.Agent._probe_take, ag)
+    ag._name_fed = types.MethodType(tether.Agent._name_fed, ag)
     return ag
 
 
@@ -48,6 +49,13 @@ def main() -> int:
     ag2._probe_take()
     # P2
     assert ag2._probe_fed["name"] is None and ag2._probe_fed["source"] == "table", ag2._probe_fed
+
+    # P4/P5 (WATSON 156): the shared builder names the bound term, or says table
+    ag4 = stub({"o7": "BOUND7"})
+    e = tether.Agent._name_fed(ag4, "o7", "why")
+    assert e["name"] == "BOUND7" and e["slot"] == "o7" and e["source"] == "term", e
+    e2 = tether.Agent._name_fed(ag4, None, "why")
+    assert e2["name"] is None and e2["source"] == "table", e2
 
     ag3 = stub({"o1": "T"})
     ag3._probe_fed = None
