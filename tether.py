@@ -26661,7 +26661,14 @@ class Agent:
                         probe=p["probe"], aim=p["aim"], action=r.action,
                         reads="3a said the intention was right and the execution wrong: the "
                               "intended act, repeated (16)")
-        return self._took(r, w)
+        act = self._took(r, w)
+        # WATSON 155: the probe's slot has a bound term at take time, and it was dropped --
+        # 4 of 12 presses left here with fed empty. Recorded for the step's fed list, where a
+        # resolution can name it (the consumer skips a None name, so a table route is unchanged).
+        _t = self.bound.get(p["slot"])
+        self._probe_fed = {"kind": "press", "name": _t, "slot": p["slot"], "role": "body",
+                           "source": "term" if _t else "table", "why": "the probe's slot, taken"}
+        return act
 
     def _probe_attend(self, before: dict, ind: set) -> str | None:
         """16: the first queued re-observe whose slot is readable sets the focal slot, once."""
@@ -31659,6 +31666,7 @@ class Agent:
         # PER STEP (the reviewer 2026-10-25 22:46): choose() resets these too, but a GIVEN action
         # never reaches choose, so its rows read the last chosen step's -- or, never set, raised.
         self._split_term, self._routine_fed, self._last_real = None, [], None
+        self._probe_fed = None
         if _THINK_CHOOSER and _STEP_BUDGET:
             self._spent = 0       # item 25 (1): one purse per step, choose's thinking charged to it
         if _7H_ROOT and self._root_id is None and self._alive:
@@ -32155,6 +32163,9 @@ class Agent:
                     else list(self._routine_fed) if by == "routine" else [])
             # THE ROUTE, WITH ITS SOURCE (the reviewer 15:49Z): which press came from the table and
             # which from a library term, so a zero here is read and not built in (Fig 10 :19).
+            if getattr(self, "_probe_fed", None) is not None:      # WATSON 155: the probe's slot
+                _fed.append(self._probe_fed)
+                self._probe_fed = None
             _r = self._last_real
             if by in ("discriminate:goal", "routine") and _r is not None:
                 _t = getattr(_r, "term", None)
