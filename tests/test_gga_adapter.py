@@ -235,6 +235,65 @@ def test_credit_compares_two_different_intervals():
     assert last['credited'] is True, "a real effect was not credited"
 
 
+def test_screen_counters_and_starter_are_parsed_from_words():
+    """WATSON 165/166: the screen's own labelled counters and starter instruction, read as words.
+
+    No game id and no meaning beyond the labels the screen itself prints. 'Highscore' must not
+    be captured as 'score' (the announcer's number is not the player's counter)."""
+    assert ga.parse_counters("Score: 12 Health: 3 Highscore: 99") == {"score": 12, "health": 3}
+    assert ga.parse_counters("Move around with Arrow Keys") == {}
+    assert ga.parse_starter("press space to start") == "Space"
+    assert ga.parse_starter("Press Enter to begin") == "Enter"
+    assert ga.parse_starter("Move around with Arrow Keys") is None
+
+
+def test_screen_reading_is_consumed_by_the_pick():
+    """WATSON 166: while the screen says press Space to start, that press is the pick -- and the
+    counter rides the receipt. The reader is injected, so no OCR engine is needed here."""
+    seen = []
+
+    def reader(_img):
+        seen.append(1)
+        return "PRESS SPACE TO START Score: 7"
+
+    ag = ga.PixelAgent(cell=8, screen_reader=reader)
+    d = ag.step(obs(screen(), elapsed=12.0), ())
+    assert d["params"]["steps"][1]["keys"][0] == "Space", (
+        "the screen's starter instruction was read and discarded")
+    ag.step(obs(screen(shift=8), elapsed=12.2), ())
+    assert ag.receipts and ag.receipts[0].get("score") == 7, ag.receipts
+    assert seen, "the screen reader never ran: the treatment did not execute"
+
+
+def test_starter_press_is_set_aside_if_the_text_never_clears():
+    """Fig 6: a key that never changes anything is set aside, not pressed forever."""
+    ag = ga.PixelAgent(cell=8, screen_reader=lambda _i: "PRESS SPACE TO START")
+    picks = []
+    for i in range(6):
+        d = ag.step(obs(screen(), elapsed=12.0 + 0.2 * i), ())
+        picks.append(d["params"]["steps"][1]["keys"][0])
+    assert picks[:3] == ["Space"] * 3, picks
+    assert picks[3] != "Space", picks
+
+
+def test_screen_read_off_arm_never_reads():
+    """The arm off is byte-identical to the old behaviour: no reader call, brief order wins."""
+    calls = []
+    was = ga._SCREEN_READ
+    ga._SCREEN_READ = False
+    try:
+        def reader(_img):
+            calls.append(1)
+            return "PRESS SPACE TO START"
+
+        ag = ga.PixelAgent(cell=8, screen_reader=reader)
+        d = ag.step(obs(screen(), elapsed=12.0), ())
+        assert d["params"]["steps"][1]["keys"][0] == "ArrowLeft", d
+        assert not calls, "the reader ran with the arm off"
+    finally:
+        ga._SCREEN_READ = was
+
+
 def test_agent_is_deterministic():
     out = []
     for _ in range(2):

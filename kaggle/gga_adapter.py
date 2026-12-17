@@ -37,6 +37,52 @@ _METHOD_CARRY = os.environ.get('TETHER_GARC_METHOD_CARRY', '1') == '1'
 # each one by its own frame change. Unset path: nothing is loaded or saved, byte-identical.
 _METHODS_PATH = os.environ.get('TETHER_GARC_METHODS_PATH', '')
 _METHOD_KINDS = ('arrow', 'activate', 'letter', '@click')
+# WATSON 165/166: the screen's own words are a perception channel. The Observation carries no
+# score field (protocol.py:101-139), so the counter the game itself renders is read off the
+# pixels, and a starter instruction the screen itself prints ("press space to start") is a
+# candidate intention while it stands. Generic words only: no game id, no title, no goal handed
+# over. OFF, or no OCR engine importable, abstains: byte-identical to the old loop.
+_SCREEN_READ = os.environ.get('TETHER_GARC_SCREEN_READ', '1') == '1'
+_SCREEN_MIN_CONF = 0.5        # a declared convention (Fig 10), as in ocr_read.py
+_COUNTER_LABELS = ("score", "health", "points", "lives")
+_STARTER_WORD = {"space": "Space", "enter": "Enter", "return": "Enter"}
+
+
+def parse_counters(text: str) -> dict:
+    """Labelled numbers the screen prints ('Score: 12'), first per label. 'Highscore' is not
+    'score': the announcer's number is not the player's counter."""
+    out: dict = {}
+    for m in re.finditer(r"\b(score|health|points|lives)\b[^\d]{0,4}(\d+)",
+                         str(text), flags=re.I):
+        out.setdefault(m.group(1).lower(), int(m.group(2)))
+    return out
+
+
+def parse_starter(text: str):
+    """The key a screen names to start ('press space to start'), or None. Generic syntax only."""
+    m = re.search(r"press\s+(space|enter|return)\b[^.]{0,30}?\b(start|begin|play)\b",
+                  str(text), flags=re.I)
+    return _STARTER_WORD[m.group(1).lower()] if m else None
+
+
+_OCR_ENGINE = [None]
+
+
+def _default_screen_reader(image) -> str:
+    """Pixels -> words, lazy: only a caller that reads text pays for the engine. Any failure
+    abstains with '' rather than guessing (Fig 10)."""
+    try:
+        if _OCR_ENGINE[0] is None:
+            from sumoocr import SumoOCR
+            _OCR_ENGINE[0] = SumoOCR()
+        words = []
+        for line in _OCR_ENGINE[0](image):
+            text = str(getattr(line, "text", "") or "")
+            if float(getattr(line, "conf", 0.0) or 0.0) >= _SCREEN_MIN_CONF and text.strip():
+                words.append(text)
+        return " ".join(words)
+    except Exception:
+        return ""
 
 
 def frame(img) -> np.ndarray | None:
@@ -128,8 +174,16 @@ def controls_keys(brief) -> list[str]:
 class PixelAgent:
     """One loop: perceive · bet · be wrong · mint · promote · act, per decision."""
 
-    def __init__(self, cell: int = 16):
+    def __init__(self, cell: int = 16, screen_reader=None):
         self.cell = cell
+        # the screen-read channel (WATSON 166): injected in tests, the lazy OCR engine live;
+        # either way it returns words or abstains with '', never a meaning
+        self._screen_reader = screen_reader or _default_screen_reader
+        self.screen_text: str = ""
+        self.screen_counter: dict = {}
+        self.screen_starter = None
+        self._starter_tries: int = 0
+        self._screen_reads: int = 0
         self.aff: dict = defaultdict(lambda: {"tried": 0, "moved": 0, "refused": 0})
         self.prev: np.ndarray | None = None
         self.last: dict | None = None
@@ -192,6 +246,8 @@ class PixelAgent:
         self.step_no = 0
         self.receipts = []
         self.idle = 0
+        self.screen_text, self.screen_counter, self.screen_starter = "", {}, None
+        self._starter_tries = 0
         info = getattr(obs, "info", None) if obs is not None else None
         self.keys = controls_keys(info)
         self.width = int((info or {}).get("width", 0)) if isinstance(info, dict) else 0
@@ -233,6 +289,24 @@ class PixelAgent:
                 {"x": width // 2 or 320, "y": height // 2 or 240} if name in ("click", "move") else {})
         return p
 
+    def _read_screen(self, cur) -> None:
+        """One screen reading: the game's own words and labelled counters (WATSON 166). Cadence
+        is the caller's (every third step): OCR costs ~0.3 s a frame, and the starter text it
+        looks for persists across frames. An unreadable screen changes nothing."""
+        try:
+            text = self._screen_reader(cur) or ""
+        except Exception:
+            text = ""
+        self._screen_reads += 1
+        self.screen_text = text
+        self.screen_counter = parse_counters(text)
+        starter = parse_starter(text)
+        if starter != self.screen_starter:
+            self._starter_tries = 0          # a new (or cleared) starter earns its own tries
+        self.screen_starter = starter
+        if starter is not None and starter not in self.keys:
+            self.keys.append(starter)        # the screen named a control the brief did not
+
     def _read_effect(self, before, after):
         """One press's cause-and-effect receipt: did it move any region?"""
         rs = regions(before, after, self.cell)
@@ -259,6 +333,11 @@ class PixelAgent:
                 cur = frame(f)
                 if cur is not None:
                     break
+        # the screen's own words and counters (WATSON 166), read before the bet is closed so the
+        # receipt carries the counter this frame shows; every third step, an abstention changes
+        # nothing and the previous reading stands
+        if _SCREEN_READ and cur is not None and self.step_no % 3 == 1:
+            self._read_screen(cur)
         # BASELINE IS THE PREVIOUS INTERVAL, not this one. Computing it from (prev, cur) and then
         # crediting the effect of (last.before, cur) compares the SAME frame pair twice, so the
         # credit can never fire (WATSON 97: 73/73 receipts had moved == baseline).
@@ -283,7 +362,10 @@ class PixelAgent:
                     self._save_methods()
             self.receipts.append({"cycle": self.step_no - 1, "key": want, "moved": moved,
                                   "baseline": base, "regions": len(rs),
-                                  "credited": bool(moved > base + 8)})
+                                  "credited": bool(moved > base + 8),
+                                  "score": self.screen_counter.get("score"),
+                                  "health": self.screen_counter.get("health"),
+                                  "starter": self.screen_starter})
             if len(self.receipts) > 400:
                 self.receipts.pop(0)
         self.prev = cur
@@ -324,10 +406,23 @@ class PixelAgent:
                     "reason": {"residual": base, "key": "-", "untried": 0, "game": self.game,
                                "reason": "all controls held; release, do not stack"}}
         free_untried = [k for k in untried if k in free]
-        want = (free_untried[0] if free_untried and (self.idle % 3 == 0 or not scored)
-                else (free[0] if free else "Space"))
+        # the screen's starter instruction, while it stands, is the pick (WATSON 166): the game
+        # is telling any reader what begins it, and a phase where nothing has begun is not a
+        # steering problem. Three tries, then set aside like any dead key (Fig 6).
+        picked_starter = False
+        want = None
+        if _SCREEN_READ and self.screen_starter is not None and self._starter_tries < 3:
+            starter = next((k for k in free
+                            if _norm_key(k) == _norm_key(self.screen_starter)), None)
+            if starter is not None:
+                want, picked_starter = starter, True
+                self._starter_tries += 1
+        if want is None:
+            want = (free_untried[0] if free_untried and (self.idle % 3 == 0 or not scored)
+                    else (free[0] if free else "Space"))
         # a key that never moved anything after several trials is set aside, not deleted (Fig 6)
-        if self.aff[(self.game, want)]["tried"] >= 4 and self.aff[(self.game, want)]["moved"] == 0:
+        if not picked_starter and self.aff[(self.game, want)]["tried"] >= 4 \
+                and self.aff[(self.game, want)]["moved"] == 0:
             self.idle += 1
             want = next((k for k in scored if _norm_key(k) not in held
                          and self.aff[(self.game, k)]["moved"] > 0), want)
@@ -346,4 +441,7 @@ class PixelAgent:
                                 {"keys": [want], "duration_ms": 0}]}
         self.last = {"want": want, "before": cur, "tool": tool}
         return {"tool": tool, "params": params, "reason": {
-            "residual": base, "key": want, "untried": len(untried), "game": self.game}}
+            "residual": base, "key": want, "untried": len(untried), "game": self.game,
+            "score": self.screen_counter.get("score"),
+            "health": self.screen_counter.get("health"),
+            "starter": self.screen_starter, "screen_reads": self._screen_reads}}
