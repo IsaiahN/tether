@@ -175,3 +175,31 @@ first tick, 2026-12-17; from the run record only):
   bits, actions counted only (63 turns / 49 presses), never summed; (5) repetition flagged,
   not banked as traction -- reproduced starter/counter are stability, the declining maxima
   are the finding and stay banked unexplained.
+
+BETWEEN-LOOP AUDIT #4 (run work_20261217_120000, banked by the pipeline queue loop tick,
+2026-12-17; from the run record only):
+  1. Start vs now: previous audited run 100332 was 67 turns, counter max 53, ArrowRight
+     2/1/0, ArrowLeft 7/3/2; this run is 65 turns, counter max 53, ArrowRight 7/3/2,
+     ArrowLeft 2/1/0. Outcome unchanged (53 again); Left/Right scored credit swapped again.
+  2. Traction held: starter reproduced (opens Space x3, starter rows 8, Space 6/2/1);
+     counter channel reproduced (score rows 64/65, dscore 49/49 with 13 positive); scored
+     differentiation reproduced (ArrowUp 10, ArrowRight 2 -- regained, Space 1). Refused:
+     ArrowLeft's scored credit (2 last run) did not reproduce (0 here).
+  3. Open, with closers: variance source (timing vs carry drift -- readings accumulate);
+     rise attribution (previous-interval baseline, synthetic first); Kaggle scored-grade
+     execution (Q5 vendor attach in retest kernels; Q1 gate now fixed so slots proceed);
+     unified starter (Q2, the queue's next pre-registration); history cleanup scope (Q6 --
+     this run's cleanup again deleted 060000/100332 dirs, viewer back to 1 run).
+  4. Aggregate, unmerged: outcome variance (now 53,53,45,35,53,53); per-key scored stability
+     (only ArrowUp/Space stable); divergence source; rise attribution; Kaggle execution;
+     unified starter; cleanup scope.
+  5. Status: MUST-REMAIN-TRUE -- starter/counter channels reproduce (5 runs); identical-HEAD
+     outcome varies (max 35-53); cleanup as-is deletes scheduled history (measured twice).
+     POSSIBLY-TRUE -- divergence is timing or carry drift. EXCLUDED -- ArrowLeft or
+     ArrowRight scored stability as individual facts (they swap); monotonic outcome trend.
+  6. Rooms: every item in (3)/(4) except must-remain-true rows. Next room by queue order:
+     Q2 unified starter (Q1 DONE in WATSON 172); its pre-registration is the next tick's job.
+  Five failures: (1) no closure renamed -- variance banked, no reach counted; (2) anchor
+  matched -- behaviour only; (3) no inert term -- receipt fields named; (4) pricing
+  descriptive in bits, actions counted (65/49), never summed; (5) repetition flagged --
+  reproduced channels are stability, the Left/Right swap is the finding.
