@@ -65,6 +65,46 @@ PROMOTE: `scored` stays per-game in the aff book. Nothing recording-like crosses
 methods file keeps its {tried, moved} kind-level shape. `GARCWorld` does not carry this slot
 yet, and on Kaggle sumoocr is absent so the spread slots abstain byte-identically until vendored.
 
+BETWEEN-LOOP AUDIT (added 2026-12-17 on the user's challenge; the guide's six questions, run
+after the loop, plus the five named failures -- omitted from the first banking of this record):
+  1. Start vs now: started at a title screen the agent could not start and a counter it read
+     only when labelled; now the counter is read in play (73/74 rows) and consumed. Narrowed
+     on the channel and rebinding faces; widened in that the next residual is now visible --
+     a rise credited to a press is not yet that press causing staying on the line.
+  2. Traction held: starter consumption reproduced on two post-166 runs; delta credit and
+     rank consumption in unit tests (gate, not ground); on the ground run, dscore 49/49 with
+     11 positive, per-key scored ArrowUp 7 / ArrowLeft 3 / Space 1, divergence at turn 8.
+     Refused with reason: Highscore as score; a fourth starter/moved-nothing press set aside;
+     a refused press's scored credit undone.
+  3. Open, with closers: (a) does scored consumption improve counter outcome over repeated
+     runs? -- repeated scheduled local runs vs the post-166 baseline, counter max/survival;
+     (b) is rise-under-press causal enough? -- a previous-interval dscore baseline, synthetic
+     counter series first; (c) can sumoocr execute on Kaggle? -- vendored wheel + smoke kernel
+     COMPLETE; (d) does the slot cross to GARCWorld/tether.Agent? -- a local notebook run on
+     that path; (e) health: readable anywhere, or score-only honestly? -- a frame that prints
+     a health number/bar legibly.
+  4. Aggregate, unmerged: outcome-over-repetition; rise attribution; Kaggle execution;
+     GARCWorld migration; health readability; OCR latency cost (74 turns vs 99); starter
+     phrasing beyond press-space/enter syntax.
+  5. Status: MUST-REMAIN-TRUE -- settling is necessary, not sufficient (Fig 5 :69); the ground
+     is the only metric (Fig 1 :23); consumption changed behaviour without improving outcome
+     (45 < 53, measured). POSSIBLY-TRUE -- scored ranking improves outcome over repetitions;
+     rise-under-press is mostly causal; sumoocr is absent on Kaggle (presence never smoked).
+     EXCLUDED -- the ranking ignoring the counter; Highscore as the player's score; the
+     two-identical-runs refuter on a deterministic panel; any daily pooled reading ranking
+     a mechanism.
+  6. Rooms (neither forced nor excluded): 3a, 3b, 3c, 3d, 3e and the aggregate rest. Next
+     room: outcome-over-repetition needs no new code -- scheduled runs accumulate it; the
+     first code room after that is 3b if drops in counter still credit the wrong press.
+  Five failures check: (1) not a rename -- 166 consumed starter text, 169 binds counter
+  pick->close, a different bond on a different residual; (2) anchor matched -- local behaviour
+  for contact, pooled Kaggle scalar for nothing; (3) no inert term -- STUCK AT/PERCEIVE/ROUTE/
+  MINT/SETTLE/PROMOTE each name a code site above; (4) pricing descriptive in bits, priced in
+  actions only -- 99 -> 74 turns is the observed action price, bits unpriced, never summed;
+  (5) repetition not counted as reach -- identical scheduled runs will be reported unchanged.
+  From 2026-12-17 this audit runs per NEW local run in the viewer-monitor automation
+  (aut_28371bb3c001X63HhR0q4qeckx, replacing aut_2807c40c20019s0cEXKPrq82q5, report-only).
+
 USER FORMULA (recorded verbatim, not applied): `floor = 720 * p_pixels * q_pixels^2`
 Supplied 2026-12-17 with no definitions; a repo grep finds no `p_pixels`, `q_pixels` or `floor`.
 Per the user's "just ignore the p v np stuff" and the recorded choice, this is a note only: it
