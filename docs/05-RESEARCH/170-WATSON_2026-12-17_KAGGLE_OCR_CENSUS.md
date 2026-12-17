@@ -44,3 +44,20 @@ PRE-REGISTERED NEXT L1 (vendoring, one change):
 
 No agent code changed by this record. The daily spread slots continue to abstain on Kaggle
 until the vendoring L1 above faces its refuter.
+
+OUTCOME (pipeline improvement loop tick 2, 2026-12-17; DECIDES branch taken: PASS):
+  Vendor dataset `thezetaproject/tether-arc-agent-vendor` v1 published and API-verified
+  (vendor.zip 20.5 MB: onnxruntime 1.28.0 cp313 wheel sha256 54fa221d... + sumoocr 1.0.0).
+  Smoke `tether-smoke-vendor-20261217b` COMPLETE: Kaggle UNPACKED vendor.zip into the mount
+  itself (`vendor/` dir present -- the notebook's folder path works as-is), pip install
+  --no-index --no-deps rc=0, onnxruntime 1.28.0, vendored sumoocr constructed, OCR reads
+  'PRESS SPACE TO START' and 'Score: 12' at conf 1.0. Refuter not met at any stage
+  (unpack/install/protobuf/empty-OCR all passed; protobuf 7.36.2 on the image is fine).
+  Local ground with --vendor-ds mounted: cell 1 manifest-checks the vendor copy, sumoocr
+  loads from WORK/vendor, 67 turns 0 refused, score rows 63/67, starter rows 8, scored
+  positives 13 -- treatment executed through the vendored path (counter max 53 here vs 35
+  in the previous scheduled run is panel variance, not a vendor effect: same instrument).
+  Adopted: notebook startup binds TETHER_VENDOR when attached (guarded; absent = abstains,
+  byte-identical), run_local gains --vendor-ds. Retest slots must attach the vendor dataset
+  to actually execute the screen channel on Kaggle -- until a scored kernel's own receipts
+  show score/dscore, the Kaggle execution claim stays at smoke grade.

@@ -27,6 +27,7 @@ ap.add_argument("--no-rerun", action="store_true")
 # kaggle/build_lineage.py's output, MOUNTED (a junction; a link off Windows), never copied: the notebook's own copy into
 # working is the one a Kaggle run makes too
 ap.add_argument("--lineage-ds", default=None)
+ap.add_argument("--vendor-ds", default=None)   # WATSON 170: the OCR vendor dataset, mounted like lineage
 ap.add_argument("--cells", type=int, default=None)   # only the first N code cells (5: up to the lineage, no play)
 A = ap.parse_args()
 assert not os.path.exists(A.work), ("the work dir exists", A.work)
@@ -50,6 +51,13 @@ if A.lineage_ds:
         _winapi.CreateJunction(os.path.abspath(A.lineage_ds), lmount)
     else:
         os.symlink(os.path.abspath(A.lineage_ds), lmount, target_is_directory=True)
+if A.vendor_ds:
+    vmount = os.path.join(os.path.dirname(mount), "tether-vendor")
+    if os.name == "nt":
+        import _winapi
+        _winapi.CreateJunction(os.path.abspath(A.vendor_ds), vmount)
+    else:
+        os.symlink(os.path.abspath(A.vendor_ds), vmount, target_is_directory=True)
 os.makedirs(working)
 # WINDOWS SHIMS: the notebook is written for the Linux Kaggle image (cp / chmod / dpkg / Xvfb /
 # bare `pip`). Locally the browser is already installed natively, so the install steps are made
