@@ -294,6 +294,59 @@ def test_screen_read_off_arm_never_reads():
         ga._SCREEN_READ = was
 
 
+def test_bare_hud_number_is_the_score():
+    """WATSON 169: in play the screen shows a bare number, no label. The smallest plausible
+    counter line is the player's score; a labelled counter always wins over a bare one."""
+    assert ga.parse_counter("Score: 12", bare=34) == 12
+    assert ga.parse_counter("Move around", bare=34) == 34
+    assert ga.parse_counter("Move around", bare=None) is None
+
+
+def test_counter_delta_is_credited_to_the_press():
+    """WATSON 169: a rising counter credits the press that preceded the rise, per key."""
+    ag = ga.PixelAgent(cell=8, screen_reader=lambda _i: "PRESS SPACE TO START")
+    ag.step(obs(screen(), elapsed=12.0), ())            # Space (starter)
+    ag.screen_counter = {"score": 0}
+    ag.screen_starter = None
+    scored = ag.step(obs(screen(), elapsed=12.2), ())   # closes Space, picks next
+    want = scored["params"]["steps"][1]["keys"][0]
+    ag.screen_counter = {"score": 7}                     # counter rose under `want`
+    ag.screen_starter = None
+    ag.step(obs(screen(), elapsed=12.4), ())             # closes `want`
+    assert ag.aff[(ag.game, want)]["scored"] == 1, ag.aff[(ag.game, want)]
+    assert ag.receipts[-1].get("dscore") == 7, ag.receipts[-1]
+
+
+def test_ranking_consumes_the_counter():
+    """WATSON 169: with starter text absent, the key whose presses raised the counter is picked."""
+    ag = ga.PixelAgent(cell=8, screen_reader=lambda _i: "")
+    ag.step(obs(screen(), elapsed=12.0), ())
+    ag.aff[(ag.game, "ArrowLeft")].update(tried=3, moved=0, scored=3)
+    ag.aff[(ag.game, "ArrowRight")].update(tried=3, moved=2, scored=0)
+    ag.idle = 1
+    d = ag.step(obs(screen(), elapsed=12.2), ())
+    assert d["params"]["steps"][1]["keys"][0] == "ArrowLeft", (
+        "the counter credit was recorded and discarded by the ranking")
+
+
+def test_counter_arm_off_never_credits():
+    """WATSON 169: the arm off is byte-identical -- no scored credit, no dscore on receipts."""
+    was = ga._COUNTER_USE
+    ga._COUNTER_USE = False
+    try:
+        ag = ga.PixelAgent(cell=8, screen_reader=lambda _i: "")
+        ag.step(obs(screen(), elapsed=12.0), ())
+        key = ag.last["want"]
+        ag.screen_counter = {"score": 0}
+        ag.step(obs(screen(), elapsed=12.2), ())
+        ag.screen_counter = {"score": 9}
+        ag.step(obs(screen(), elapsed=12.4), ())
+        assert ag.aff[(ag.game, key)]["scored"] == 0
+        assert "dscore" not in ag.receipts[-1], ag.receipts[-1]
+    finally:
+        ga._COUNTER_USE = was
+
+
 def test_agent_is_deterministic():
     out = []
     for _ in range(2):

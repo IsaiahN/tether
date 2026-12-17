@@ -58,6 +58,26 @@ def parse_counters(text: str) -> dict:
     return out
 
 
+# WATSON 169: the counter is also CONSUMED. In play the screen shows a bare number with no
+# label (the labelled "Score:" appears only on the title screen), so the smallest plausible
+# counter line is taken as the score. A press under which the counter rises earns scored
+# credit beside the pixel-motion credit, and the ranking reads both. Same arm family as the
+# screen read; OFF is byte-identical to WATSON 166 behaviour.
+_COUNTER_USE = os.environ.get('TETHER_GARC_COUNTER_USE', '1') == '1'
+
+
+def parse_counter(text: str, bare=None):
+    """The player's score counter: a labelled 'Score:' wins; otherwise the smallest bare
+    number a screen shows (the in-play HUD). 'Highscore' is never the player's counter."""
+    labelled = parse_counters(text)
+    if "score" in labelled:
+        return labelled["score"]
+    if bare is not None:
+        return bare
+    nums = [int(m) for m in re.findall(r"\b\d{1,6}\b", str(text))]
+    return min(nums) if nums else None
+
+
 def parse_starter(text: str):
     """The key a screen names to start ('press space to start'), or None. Generic syntax only."""
     m = re.search(r"press\s+(space|enter|return)\b[^.]{0,30}?\b(start|begin|play)\b",
@@ -184,7 +204,7 @@ class PixelAgent:
         self.screen_starter = None
         self._starter_tries: int = 0
         self._screen_reads: int = 0
-        self.aff: dict = defaultdict(lambda: {"tried": 0, "moved": 0, "refused": 0})
+        self.aff: dict = defaultdict(lambda: {"tried": 0, "moved": 0, "refused": 0, "scored": 0})
         self.prev: np.ndarray | None = None
         self.last: dict | None = None
         self.game: int = 0
@@ -240,7 +260,7 @@ class PixelAgent:
     def new_game(self, obs=None):
         """The board expands; a carried METHOD is a head start, not a recording (Fig 4)."""
         self._save_methods()          # the finished game's kind rates cross to the next board
-        self.aff = defaultdict(lambda: {"tried": 0, "moved": 0, "refused": 0})
+        self.aff = defaultdict(lambda: {"tried": 0, "moved": 0, "refused": 0, "scored": 0})
         self.prev = self.last = None
         self.game += 1
         self.step_no = 0
@@ -299,7 +319,13 @@ class PixelAgent:
             text = ""
         self._screen_reads += 1
         self.screen_text = text
-        self.screen_counter = parse_counters(text)
+        counters = parse_counters(text)
+        score = parse_counter(text)       # WATSON 169: labelled, else the bare in-play HUD
+        if score is not None:
+            counters["score"] = score
+        elif not text.strip() and "score" in self.screen_counter:
+            counters["score"] = self.screen_counter["score"]   # an abstention changes nothing
+        self.screen_counter = counters
         starter = parse_starter(text)
         if starter != self.screen_starter:
             self._starter_tries = 0          # a new (or cleared) starter earns its own tries
@@ -345,6 +371,7 @@ class PixelAgent:
         if cur is not None and self.prev is not None:
             self._base = sum(r["n"] for r in regions(self.prev, cur, self.cell))
         # close the previous bet: credit the key that moved more than the interval BEFORE it
+        scored_hit = False
         if self.last is not None and cur is not None:
             want = self.last["want"]
             moved, _same, rs = self._read_effect(self.last["before"], cur)
@@ -352,6 +379,18 @@ class PixelAgent:
             row["tried"] += 1
             hit = int(moved > base + 8)
             row["moved"] += hit
+            # WATSON 169: beside pixel motion, a press under which the game's own counter
+            # rose earns scored credit. Both readings must be present; a falling or absent
+            # counter credits nothing, and the arm off omits the field entirely.
+            dscore = None
+            if _COUNTER_USE and _SCREEN_READ:
+                prev_score = self.last.get("score")
+                cur_score = self.screen_counter.get("score")
+                if prev_score is not None and cur_score is not None:
+                    dscore = cur_score - prev_score
+                    if dscore > 0:
+                        row["scored"] = row.get("scored", 0) + 1
+                        scored_hit = True
             if _METHOD_CARRY:
                 # compress the success to its kind: the position/object is thrown away, which is
                 # what makes the result reapplicable on a board whose objects are different.
@@ -360,12 +399,15 @@ class PixelAgent:
                 m["moved"] += hit
                 if _METHODS_PATH and self.step_no % 25 == 0:
                     self._save_methods()
-            self.receipts.append({"cycle": self.step_no - 1, "key": want, "moved": moved,
-                                  "baseline": base, "regions": len(rs),
-                                  "credited": bool(moved > base + 8),
-                                  "score": self.screen_counter.get("score"),
-                                  "health": self.screen_counter.get("health"),
-                                  "starter": self.screen_starter})
+            receipt = {"cycle": self.step_no - 1, "key": want, "moved": moved,
+                       "baseline": base, "regions": len(rs),
+                       "credited": bool(moved > base + 8),
+                       "score": self.screen_counter.get("score"),
+                       "health": self.screen_counter.get("health"),
+                       "starter": self.screen_starter}
+            if dscore is not None:
+                receipt["dscore"] = dscore
+            self.receipts.append(receipt)
             if len(self.receipts) > 400:
                 self.receipts.pop(0)
         self.prev = cur
@@ -381,12 +423,19 @@ class PixelAgent:
             row = self.aff[(self.game, self.last['want'])]
             row['refused'] += 1
             row['moved'] = max(0, row['moved'] - 1)
+            if scored_hit:      # a refused press earns no credit of either kind
+                row['scored'] = max(0, row.get('scored', 0) - 1)
 
         # BET: untried controls first; then the ones with the best observed hit rate.
         untried = [k for k in self.keys if self.aff[(self.game, k)]["tried"] == 0]
         def rank(k):
             r = self.aff[(self.game, k)]
             local = (r["moved"] - r["refused"]) / max(1, r["tried"])
+            # WATSON 169: the settled counter credit composes over the same row -- a key whose
+            # presses raised the game's own counter ranks beside a key that moved pixels.
+            # Arm off: this term is absent, byte-identical to the WATSON 166 ranking.
+            if _COUNTER_USE:
+                local += r.get("scored", 0) / max(1, r["tried"])
             # a carried method is a HEAD START on a board where this control is still untried:
             # it is re-verified here by the same ground check as everything else (Fig 4 :775).
             if _METHOD_CARRY and r["tried"] == 0:
@@ -420,12 +469,16 @@ class PixelAgent:
         if want is None:
             want = (free_untried[0] if free_untried and (self.idle % 3 == 0 or not scored)
                     else (free[0] if free else "Space"))
-        # a key that never moved anything after several trials is set aside, not deleted (Fig 6)
+        # a key that never earned anything after several trials is set aside, not deleted
+        # (Fig 6): moved pixels, or -- with the counter arm on -- raised the counter
+        def _paid(k):
+            rr = self.aff[(self.game, k)]
+            return rr["moved"] > 0 or (_COUNTER_USE and rr.get("scored", 0) > 0)
+
         if not picked_starter and self.aff[(self.game, want)]["tried"] >= 4 \
-                and self.aff[(self.game, want)]["moved"] == 0:
+                and not _paid(want):
             self.idle += 1
-            want = next((k for k in scored if _norm_key(k) not in held
-                         and self.aff[(self.game, k)]["moved"] > 0), want)
+            want = next((k for k in scored if _norm_key(k) not in held and _paid(k)), want)
 
         # The starter's exact protocol: a hold until the next turn for keys, or a click at the
         # viewport coordinate. `sequence` is the tether routine algebra on GARC's side.
@@ -439,7 +492,8 @@ class PixelAgent:
             tool = "sequence"
             params = {"steps": [{"keys": [], "duration_ms": 50},
                                 {"keys": [want], "duration_ms": 0}]}
-        self.last = {"want": want, "before": cur, "tool": tool}
+        self.last = {"want": want, "before": cur, "tool": tool,
+                     "score": self.screen_counter.get("score")}
         return {"tool": tool, "params": params, "reason": {
             "residual": base, "key": want, "untried": len(untried), "game": self.game,
             "score": self.screen_counter.get("score"),
