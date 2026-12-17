@@ -9,8 +9,9 @@ pixels and the actions are tools (click, press_key, sequence, wait).
     colour keeps its index across frames (a recolour is a changed reading, not a new object);
   - objects, their attributes and their identity across frames come from `arc_percept`, the
     same decomposition the ARC path uses -- permanence by overlap, death only on evidence;
-  - nothing here knows a game's id, title or genre, and no score is read: the ground is the
-    gateway's.
+  - nothing here knows a game's id, title or genre; the only score it reads is the counter
+    the screen itself prints, published as a `screen.*` perception slot (WATSON 171) -- the
+    gateway's pooled scalar still never reaches a decision.
 """
 from __future__ import annotations
 
@@ -56,10 +57,20 @@ class _Colours:
 
 class GARCWorld:
     """The browser game as the agent's habitat. `obs` is one gga Observation (or anything with
-    `.image`, `.info`, `.elapsed_s`); `send(tool, params)` is the reply door."""
+    `.image`, `.info`, `.elapsed_s`).
 
-    def __init__(self, send=None) -> None:
+    The harness is ASYNC (the frame a press produced arrives next turn), while the core loop
+    reads before/after inside one step. So this world keeps a presentation queue (WATSON 171):
+    `see_pending` queues the arriving frame decoded; `observe` returns the PRESENTED frame;
+    `step` records the press and presents the queued frame, so the core's perceive pairs
+    (presented-before, press, queued-after) correctly on its closing replay. `see` keeps the
+    old synchronous meaning (queue + present at once) for direct drivers and tests.
+    `screen_reader(rgb) -> text`, when supplied, is read every third arriving frame and its
+    labelled/bare counters publish as `screen.*` slots (perception, never a decision)."""
+
+    def __init__(self, send=None, screen_reader=None) -> None:
         self._send = send
+        self._screen_reader = screen_reader
         self._colours = _Colours()
         self._objects = arc_percept.Objects()
         self._board: np.ndarray | None = None
@@ -67,26 +78,103 @@ class GARCWorld:
         self._alpha_max: dict[str, int] = {}
         self._actions: list[str] = []
         self._atoms = None
+        self._pending_board: np.ndarray | None = None
+        self._presented: bool = False
+        self._sees: int = 0
+        self._screen_last: dict[str, int] = {}
+        self.sent: list = []          # every press the core asked this world to make, in order
+
+    def reset(self) -> None:
+        """A new game: perception starts cold (the colour table and tracks do not cross)."""
+        self._colours = _Colours()
+        self._objects = arc_percept.Objects()
+        self._board = self._pending_board = None
+        self._obs, self._screen_last = {}, {}
+        self._presented, self._sees = False, 0
+        self.sent = []
 
     # -- perception -------------------------------------------------------------------------
-    def see(self, obs) -> dict[str, int]:
-        """One frame in: decode, keep colour indices stable, decompose objects. Returns the
-        VALUES-ONLY readings, the same shape `ArcWorld.observe` returns."""
-        rgb = screen_grid(getattr(obs, "image", None))
+    @staticmethod
+    def _to_rgb(img):
+        """One harness frame -> RGB ndarray or None. The harness hands JPEG BYTES (the async
+        pilot's bug: bytes decoded to nothing, so nothing presented -- WATSON 171 U6); ndarrays
+        and PIL images pass through `screen_grid` as before."""
+        if img is None:
+            return None
+        if isinstance(img, (bytes, bytearray, memoryview)):
+            try:
+                import io
+
+                from PIL import Image
+                with Image.open(io.BytesIO(bytes(img))) as im:
+                    return np.asarray(im.convert("RGB"))
+            except Exception:
+                return None
+        return screen_grid(img)
+
+    def _decode(self, obs):
+        candidates = [getattr(obs, "image", None)]
+        for f in (getattr(obs, "frames", None) or ()):
+            if isinstance(f, (tuple, list)):            # protocol frames: (elapsed_s, jpeg)
+                candidates.append(f[-1] if f else None)
+            elif isinstance(f, dict):
+                candidates.append(f.get("jpeg") or f.get("image"))
+            else:
+                candidates.append(getattr(f, "image", None) or getattr(f, "jpeg", None))
+        for img in candidates:
+            rgb = self._to_rgb(img)
+            if rgb is not None:
+                return rgb
+        return None
+
+    def _queue(self, obs) -> bool:
+        rgb = self._decode(obs)
         if rgb is None:
-            for f in (getattr(obs, "frames", None) or ()):
-                img = f.get("jpeg") if isinstance(f, dict) else getattr(f, "image", None)
-                rgb = screen_grid(img)
-                if rgb is not None:
-                    break
-        if rgb is None:
-            return self._obs
-        self._board = self._colours(rgb)
+            return False
+        self._pending_board = self._colours(rgb)
+        self._sees += 1
+        if self._screen_reader is not None and self._sees % 3 == 1:
+            try:
+                text = self._screen_reader(rgb) or ""
+            except Exception:
+                text = ""
+            import ocr_read
+            counters = ocr_read.parse_counters(text)
+            score = ocr_read.parse_counter(text)
+            if score is not None:
+                counters["score"] = score
+            for k in ("score", "health"):
+                if k in counters:
+                    self._screen_last[k] = int(counters[k])
+        return True
+
+    def present_pending(self) -> bool:
+        """Present the queued frame: decompose it (the tracker advances once, in frame order)
+        and publish its readings, screen counters included."""
+        if self._pending_board is None:
+            return False
+        self._board = self._pending_board
+        self._pending_board = None
         self._objects(self._board)
         self._obs = {name: int(v) for name, v in self._reads().items() if isinstance(v, int)}
+        for k, v in self._screen_last.items():
+            self._obs[f"screen.{k}"] = int(v)
         for name, v in self._obs.items():
             if v + 1 > self._alpha_max.get(name, 0):
                 self._alpha_max[name] = v + 1      # the observed range, never narrower
+        self._presented = True
+        return True
+
+    def see_pending(self, obs) -> bool:
+        """Queue one arriving frame without presenting it (the async runner's half)."""
+        return self._queue(obs)
+
+    def see(self, obs) -> dict[str, int]:
+        """One frame in, presented at once (the synchronous drivers' and tests' meaning):
+        decode, keep colour indices stable, decompose objects. Returns the VALUES-ONLY
+        readings, the same shape `ArcWorld.observe` returns."""
+        self._queue(obs)
+        self.present_pending()
         return self._obs
 
     def alphabet(self) -> dict[str, int]:
@@ -148,9 +236,9 @@ class GARCWorld:
         return None
 
     def objective(self) -> tuple[str, float]:
-        """The objective as this habitat states it: stay in play, and the ground's own score is
-        the only measure. No level or score field reaches the agent, so progress reads 0.0 --
-        an honest zero, not a guess."""
+        """The objective as this habitat states it: stay in play. No level field reaches the
+        agent (the screen's own counter is a perception slot, not a level), so progress reads
+        0.0 -- an honest zero, not a guess."""
         return "ALL(BECOME(game, continued))", 0.0
 
     def arrival_resolve(self, _brk: bool) -> list[dict]:
@@ -166,10 +254,14 @@ class GARCWorld:
         self._actions = [str(a) for a in (actions or ())]
 
     def step(self, action: str, x: int | None = None, y: int | None = None) -> None:
-        if self._send is None:
-            raise RuntimeError("GARCWorld.step: no reply door (send) was supplied")
-        if action == "click":
-            self._send("click", {"x": int(x or 0), "y": int(y or 0)})
-        else:
-            self._send("press_key", {"key": action})
+        """Record the press the core asked for, forward it on the reply door when one was
+        supplied (a synchronous driver), and present the queued frame -- in the async runner
+        that queued frame is this press's outcome, read by perceive as its `after`."""
+        self.sent.append((action, x, y))
+        if self._send is not None:
+            if action == "click":
+                self._send("click", {"x": int(x or 0), "y": int(y or 0)})
+            else:
+                self._send("press_key", {"key": action})
+        self.present_pending()
 

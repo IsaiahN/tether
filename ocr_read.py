@@ -33,6 +33,31 @@ def lines(image, min_conf: float = MIN_CONF) -> tuple[list[dict], list[dict]]:
     return read, abstained
 
 
+def parse_counters(text: str) -> dict:
+    """Labelled numbers the screen prints ('Score: 12'), first per label. 'Highscore' is not
+    'score': the announcer's number is not the player's counter. (WATSON 171: the same pure
+    parsers the GARC habitat publishes as slots; the legacy adapter carries its own copies
+    until it retires.)"""
+    import re
+    out: dict = {}
+    for m in re.finditer(r"\b(score|health|points|lives)\b[^\d]{0,4}(\d+)", str(text), flags=re.I):
+        out.setdefault(m.group(1).lower(), int(m.group(2)))
+    return out
+
+
+def parse_counter(text: str, bare=None):
+    """The player's score counter: a labelled 'Score:' wins; otherwise the smallest bare
+    number a screen shows (the in-play HUD)."""
+    labelled = parse_counters(text)
+    if "score" in labelled:
+        return labelled["score"]
+    if bare is not None:
+        return bare
+    import re
+    nums = [int(m) for m in re.findall(r"\b\d{1,6}\b", str(text))]
+    return min(nums) if nums else None
+
+
 def text_of(image, min_conf: float = MIN_CONF) -> str:
     """The screen's words as one string, reading order as the engine returns it."""
     read, _abstained = lines(image, min_conf)

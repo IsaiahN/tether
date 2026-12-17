@@ -31362,7 +31362,7 @@ class Agent:
                     for k in ("A", "B") if p.get(k) in gone]
         return out
 
-    def step(self, action: str | None = None) -> bool:
+    def step(self, action: str | None = None, coord=None) -> bool:
         """One turn (_step_body). C1 (A), the overrun safety net (Isaiah 2026-10-22 12:36; the
         reviewer 12:37, 15:17, 15:34): the thinking deadline (_think_until) is cap.AT for the step
         and cleared after it, so the end path is never cut. A cut at any growing loop's head ends
@@ -31390,7 +31390,7 @@ class Agent:
             self._dem_paid = []
             self._reach_wall = 0.0
         try:
-            return self._step_body(action)
+            return self._step_body(action, coord)
         except cap.CapReached as cut:
             return self._cut_step(cut)
         finally:
@@ -31694,7 +31694,7 @@ class Agent:
         self._cut = True
         return self._pressed
 
-    def _step_body(self, action: str | None = None) -> bool:
+    def _step_body(self, action: str | None = None, coord=None) -> bool:
         """One turn. Returns False if no action was proposed -- which is a legal outcome. Under
         TETHER_CAP_MIDSTEP a deadline passed between two lookups ends the turn at the route."""
         # PER STEP (the reviewer 2026-10-25 22:46): choose() resets these too, but a GIVEN action
@@ -31984,6 +31984,11 @@ class Agent:
         # aim a later positioned action at where something used to be -- the stale-state defect
         # in the shape that looks like a working aim.
         self._aimed = None
+        if action is not None and coord is not None:
+            # WATSON 171: a caller replaying a press it chose earlier (the async GARC runner
+            # closes a press with a given-action step when its outcome frame arrives) hands
+            # the aim back with the action; without it a positioned press would go unaimed.
+            self._aimed = tuple(coord)
         self._last_landed = None
         self._press_seen = None
         self._hyp_why = None          # per step: choose sets it when it runs

@@ -191,8 +191,82 @@ def controls_keys(brief) -> list[str]:
     return found or list(_FALLBACK_KEYS)
 
 
+class GarcInterface:
+    """PURE INTERFACE (WATSON 171): intent -> harness tool call, and nothing else.
+
+    Stateless translation only: read a tool's own schema, fill its params, map a chosen
+    key/click to the starter's exact protocol. No scores, no credits, no ranking, no choice --
+    decision logic added here is a defect by construction (guarded by
+    tests/test_garc_unified.py U5 and by the factory being the only notebook path). The one
+    agent that decides is `tether.Agent` on `GARCWorld`, built by `garc_factory`."""
+
+    @staticmethod
+    def spec(tools, name):
+        for t in tools or ():
+            n = getattr(t, "name", None) or getattr(t, "tool", None)
+            if n == name or (isinstance(t, dict) and t.get("name") == name):
+                return t
+        return None
+
+    @staticmethod
+    def params_for(tools, name, want, width, height):
+        """Fill the tool's OWN schema, so a schema change is read rather than guessed."""
+        spec = GarcInterface.spec(tools, name)
+        schema = {}
+        if spec is not None:
+            if isinstance(spec, dict):
+                schema = spec.get("schema") or spec.get("inputSchema") or {}
+            else:
+                schema = (getattr(spec, "schema", None) or getattr(spec, "input_schema", None)
+                          or getattr(spec, "json_schema", None) or {})
+        props = schema.get("properties", {}) if isinstance(schema, dict) else {}
+        default = {"x": width // 2 or 320, "y": height // 2 or 240,
+                   "key": want, "keys": [want], "duration_ms": 100, "duration": 100,
+                   "button": "left", "steps": 5, "dx": 0, "dy": 0, "amount": 1}
+        p = {}
+        for k in props:
+            p[k] = default.get(k, want if "key" in k else default.get(k.split("_")[0], 0))
+        if not props:  # no schema in the fixture: the documented minimal params
+            p = {"key": want} if name in ("press_key", "key_down", "key_up") else (
+                {"keys": [want]} if name == "hold_keys" else
+                {"x": width // 2 or 320, "y": height // 2 or 240} if name in ("click", "move") else {})
+        return p
+
+    @staticmethod
+    def click_xy(gx, gy, width, height):
+        """A coarse-grid cell -> a viewport coordinate (the legacy click enumeration)."""
+        w, h = width or 1600, height or 1000
+        return {"x": round((gx + 0.5) * (w - 1) / 5), "y": round((gy + 0.5) * (h - 1) / 4)}
+
+    @staticmethod
+    def sequence_params(key):
+        """The starter's exact protocol for a key: a hold until the next turn."""
+        return {"steps": [{"keys": [], "duration_ms": 50}, {"keys": [key], "duration_ms": 0}]}
+
+    @staticmethod
+    def translate(action, coord, tools, width, height):
+        """One chosen intent -> (tool, params). `coord` is a viewport pixel position for a
+        positioned ('click') action, as the core chose it from perception; a legacy
+        '@click:gx,gy' action maps through the coarse grid. No choice is made here."""
+        if action is None:
+            return "wait", {"duration_ms": 50, "release_inputs": True}
+        if action == "click":
+            x, y = coord if coord is not None else (width // 2 or 320, height // 2 or 240)
+            return "click", {"x": int(x), "y": int(y)}
+        if isinstance(action, str) and action.startswith("@click:"):
+            gx, gy = (int(v) for v in action.split(":", 1)[1].split(","))
+            return "click", GarcInterface.click_xy(gx, gy, width, height)
+        if GarcInterface.spec(tools, "sequence") is None \
+                and GarcInterface.spec(tools, "press_key") is not None:
+            return "press_key", GarcInterface.params_for(tools, "press_key", action, width, height)
+        return "sequence", GarcInterface.sequence_params(action)
+
+
 class PixelAgent:
-    """One loop: perceive · bet · be wrong · mint · promote · act, per decision."""
+    """LEGACY (WATSON 171): the pre-unification decision loop, kept only until the notebook
+    path switches to the factory-built core agent. New decision logic belongs in
+    `tether.Agent`/`garc_world.py`, never here; this class delegates all translation to
+    `GarcInterface` above."""
 
     def __init__(self, cell: int = 16, screen_reader=None):
         self.cell = cell
@@ -280,34 +354,10 @@ class PixelAgent:
             self.keys.extend(f"@click:{gx},{gy}" for gx in range(5) for gy in range(4))
 
     def _spec(self, tools, name):
-        for t in tools or ():
-            n = getattr(t, "name", None) or getattr(t, "tool", None)
-            if n == name or (isinstance(t, dict) and t.get("name") == name):
-                return t
-        return None
+        return GarcInterface.spec(tools, name)
 
     def _params(self, tools, name, want, width, height):
-        """Fill the tool's OWN schema, so a schema change is read rather than guessed."""
-        spec = self._spec(tools, name)
-        schema = {}
-        if spec is not None:
-            if isinstance(spec, dict):
-                schema = spec.get("schema") or spec.get("inputSchema") or {}
-            else:
-                schema = (getattr(spec, "schema", None) or getattr(spec, "input_schema", None)
-                          or getattr(spec, "json_schema", None) or {})
-        props = schema.get("properties", {}) if isinstance(schema, dict) else {}
-        default = {"x": width // 2 or 320, "y": height // 2 or 240,
-                   "key": want, "keys": [want], "duration_ms": 100, "duration": 100,
-                   "button": "left", "steps": 5, "dx": 0, "dy": 0, "amount": 1}
-        p = {}
-        for k in props:
-            p[k] = default.get(k, want if "key" in k else default.get(k.split("_")[0], 0))
-        if not props:  # no schema in the fixture: the documented minimal params
-            p = {"key": want} if name in ("press_key", "key_down", "key_up") else (
-                {"keys": [want]} if name == "hold_keys" else
-                {"x": width // 2 or 320, "y": height // 2 or 240} if name in ("click", "move") else {})
-        return p
+        return GarcInterface.params_for(tools, name, want, width, height)
 
     def _read_screen(self, cur) -> None:
         """One screen reading: the game's own words and labelled counters (WATSON 166). Cadence
@@ -484,14 +534,11 @@ class PixelAgent:
         # viewport coordinate. `sequence` is the tether routine algebra on GARC's side.
         if want.startswith("@click:"):
             gx, gy = (int(v) for v in want.split(":", 1)[1].split(","))
-            w, h = self.width or 1600, self.height or 1000
             tool = "click"
-            params = {"x": round((gx + 0.5) * (w - 1) / 5),
-                      "y": round((gy + 0.5) * (h - 1) / 4)}
+            params = GarcInterface.click_xy(gx, gy, self.width, self.height)
         else:
             tool = "sequence"
-            params = {"steps": [{"keys": [], "duration_ms": 50},
-                                {"keys": [want], "duration_ms": 0}]}
+            params = GarcInterface.sequence_params(want)
         self.last = {"want": want, "before": cur, "tool": tool,
                      "score": self.screen_counter.get("score")}
         return {"tool": tool, "params": params, "reason": {
