@@ -111,6 +111,38 @@ Per the user's "just ignore the p v np stuff" and the recorded choice, this is a
 is not in any code, ranking, price or threshold, and wiring it would need its own census,
 definitions and pre-registration first.
 
+BETWEEN-LOOP AUDIT #3 (run work_20261217_100332, the vendoring-check local run; banked by the
+pipeline improvement loop tick 2, 2026-12-17; from the run record only):
+  1. Start vs now: previous audited run 060000 was 63 turns, counter max 35, ArrowRight
+     11/4/3, ArrowLeft 2/1/0; this run is 67 turns, counter max 53, ArrowUp 33/15/10,
+     ArrowLeft 7/3/2, ArrowRight 2/1/0. Starter and channel faces unchanged; outcome face
+     widened back up under the same HEAD (eb3c0e43) and the same instrument files (vendored
+     copy) -- panel variance, sequence now 53, 53, 45, 35, 53.
+  2. Traction held: starter reproduced (opens Space x3, starter rows 8, Space 6/2/1);
+     counter channel reproduced (score rows 63/67, dscore 49/49 with 13 positive vs 11);
+     scored differentiation reproduced (ArrowUp 10, ArrowLeft 2 -- regained, Space 1).
+     Refused: ArrowRight's scored credit (3 last run) did not reproduce (0 here).
+  3. Open, with closers: divergence source -- timing vs methods-carry drift (vary one, hold
+     the other; scheduled readings accumulate the distribution free); rise attribution
+     (previous-interval dscore baseline, synthetic series first); Kaggle scored-grade
+     execution (retest kernels attach the vendor dataset AND the red word-map gate is
+     fixed -- the gate currently stops every spread slot at step 1); unified-core starter
+     (closed-loop pilot never started the game; screen.starter slot + a proper choose entry).
+  4. Aggregate, unmerged: outcome variance; per-key scored stability beyond ArrowUp;
+     divergence source; rise attribution; Kaggle scored execution; unified starter;
+     red word-map gate.
+  5. Status: MUST-REMAIN-TRUE -- starter and counter channels reproduce (4 runs); identical-
+     code runs vary in outcome (35 vs 53 at the same HEAD). POSSIBLY-TRUE -- divergence is
+     timing noise or carry drift (nothing separates them). EXCLUDED -- monotonic outcome
+     decline (53 recurs); ArrowRight scored stability (3 -> 0).
+  6. Rooms: every item in (3)/(4) except the must-remain-true rows. Next room by the loop's
+     rule: first room with a committed pre-registration -- vendoring is faced and closed
+     (WATSON 170 outcome); the next pre-registration to write is for the top remaining room.
+  Five failures: (1) no closure renamed -- a variance reading banked, no reach counted;
+  (2) anchor matched -- behaviour record only; (3) no inert term -- claims name receipt
+  fields/counts; (4) pricing descriptive in bits, actions counted (67/49), never summed;
+  (5) repetition flagged -- reproduced channels are stability, variance is the finding.
+
 BETWEEN-LOOP AUDIT #2 (run work_20261217_060000, banked by the pipeline improvement loop's
 first tick, 2026-12-17; from the run record only):
   1. Start vs now: previous audited run 035231 was 74 turns, counter max 45, ArrowLeft
