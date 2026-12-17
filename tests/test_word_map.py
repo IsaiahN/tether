@@ -39,9 +39,11 @@ def _load() -> dict:
 
 # the root modules admitted to read the word map, as data (each RECORD-ONLY: rows, no action
 # choice): affordance.py, TETHER_AFFORDANCE (Isaiah 2026-11-16 "does this roll?"; its priors are
-# bets with no standing, judged by the first press). The header's "readers" is the builder's and
-# still [] -- to be brought level at the next rebuild.
-READERS_RECORD_ONLY = ("affordance.py", "tether.py")  # tether.py: TETHER_CATEGORY_ORDER, order only
+# bets with no standing, judged by the first press). brief_read.py (WATSON 172/Q1): reads
+# word_map+relations+vocabulary read-only and returns candidate-intention rows/models --
+# writes no standing, chooses nothing; sole importer is tests/test_ocr_read.py. The header's
+# "readers" is the builder's and still [] -- to be brought level at the next rebuild.
+READERS_RECORD_ONLY = ("affordance.py", "tether.py", "brief_read.py")  # tether.py: order only
 
 
 def check_w0(doc: dict) -> None:
