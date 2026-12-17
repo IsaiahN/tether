@@ -110,3 +110,36 @@ Supplied 2026-12-17 with no definitions; a repo grep finds no `p_pixels`, `q_pix
 Per the user's "just ignore the p v np stuff" and the recorded choice, this is a note only: it
 is not in any code, ranking, price or threshold, and wiring it would need its own census,
 definitions and pre-registration first.
+
+BETWEEN-LOOP AUDIT #2 (run work_20261217_060000, banked by the pipeline improvement loop's
+first tick, 2026-12-17; from the run record only):
+  1. Start vs now: previous audited run 035231 was 74 turns, counter max 45, ArrowLeft
+     14/8/3; this run is 63 turns, counter max 35, ArrowLeft 2/1/0, ArrowRight 11/4/3.
+     Starter face unchanged; outcome face narrowed downward again (53, 53 -> 45 -> 35).
+  2. Traction held: starter reproduced (Space 9/3/1, opens Space x3); counter channel
+     reproduced (score on 62/63 rows, dscore 49/49 with 11 positive); scored differentiation
+     reproduced (ArrowUp 7, Space 1, ArrowRight first 3). Refused: ArrowLeft's earlier
+     credit did not reproduce (2/1/0) despite an identical first 8 keys.
+  3. Open, with closers: outcome trend vs noise (more scheduled readings); divergence source
+     -- methods-carry drift vs browser-timing nondeterminism (vary one, hold the other);
+     rise attribution (previous-interval dscore baseline, synthetic series first); Kaggle
+     execution (WATSON 170 vendoring smoke); unified-core starter (closed-loop pilot's
+     title stall); scheduled-run history cleanup scope (delete only scheduled `work_2*`
+     dirs -- this run's cleanup also deleted older scheduled history because pilot dirs
+     counted toward the keep-5).
+  4. Aggregate, unmerged: outcome trend; trajectory nondeterminism source; rise attribution;
+     Kaggle execution; unified starter; history cleanup scope; OCR latency (actions price).
+  5. Status: MUST-REMAIN-TRUE -- consumption is not outcome improvement (53,53 -> 45 -> 35,
+     measured); starter and counter channels reproduce (3 runs each). POSSIBLY-TRUE --
+     decline is carry drift or timing noise (nothing separates them); scored ranking helps
+     or hurts outcome (unsettled). EXCLUDED -- identical-panel determinism (first 8 keys
+     identical, trajectories split); keep-5 cleanup as-is (history loss measured).
+  6. Rooms: every item in (3)/(4) except the must-remain-true rows. Next room by the loop's
+     rule: first pre-registered room in the record (WATSON 170 vendoring); the cleanup fix
+     needs its own pre-registration (seat script, outside the repo) before it can be touched.
+  Five failures: (1) no closure renamed -- this audit banks a repetition reading, counts no
+  reach; (2) anchor matched -- behaviour record only, no pooled-score attribution; (3) no
+  inert term -- each claim names a receipt field or count above; (4) pricing descriptive in
+  bits, actions counted only (63 turns / 49 presses), never summed; (5) repetition flagged,
+  not banked as traction -- reproduced starter/counter are stability, the declining maxima
+  are the finding and stay banked unexplained.
