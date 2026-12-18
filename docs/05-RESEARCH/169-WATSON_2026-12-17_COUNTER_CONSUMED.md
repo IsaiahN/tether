@@ -203,3 +203,35 @@ BETWEEN-LOOP AUDIT #4 (run work_20261217_120000, banked by the pipeline queue lo
   matched -- behaviour only; (3) no inert term -- receipt fields named; (4) pricing
   descriptive in bits, actions counted (65/49), never summed; (5) repetition flagged --
   reproduced channels are stability, the Left/Right swap is the finding.
+
+BETWEEN-LOOP AUDIT #5 (run work_20261218_060000, banked by the pipeline queue loop tick,
+2026-12-18; from the run record only):
+  1. Start vs now: previous audited run 120000 was 65 turns, counter max 53, ArrowRight
+     7/3/2, ArrowLeft 2/1/0; this run is 71 turns, counter max 53, ArrowLeft 7/3/2,
+     ArrowRight 2/1/0, ArrowUp credited 19 -> 16. Outcome unchanged; Left/Right scored
+     swapped back (third swap); first 8 keys identical again.
+  2. Traction held: starter reproduced (opens Space x3, starter rows 8, Space 6/2/1);
+     counter channel reproduced (score rows 67/71, dscore 49/49 with 13 positive); scored
+     differentiation reproduced (ArrowUp 10, ArrowLeft 2 -- regained, Space 1). Refused:
+     ArrowRight's scored credit (2 last run) did not reproduce (0 here).
+  3. Open, with closers: divergence source -- timing vs methods-carry drift (closer:
+     per-run episode lag records vs the methods file state at run start; vary one, hold
+     the other); rise attribution (previous-interval baseline, synthetic first); Kaggle
+     scored-grade execution (Q5 vendor attach; Q1 gate fixed); unified phase B remainder
+     (per-turn step budget, WATSON 178 addendum); cleanup scope (Q6 -- this run's cleanup
+     again left the viewer at 1 run).
+  4. Aggregate, unmerged: Left/Right scored anti-correlation across runs (3 swaps measured,
+     ArrowUp/Space stable); divergence source; rise attribution; Kaggle execution; unified
+     budget; cleanup scope.
+  5. Status: MUST-REMAIN-TRUE -- starter/counter channels reproduce (9 runs incl. manual);
+     counter max mode is 53 (last five readings 53,53,35,53,53 -- 35 stands as the outlier
+     branch, not a trend). POSSIBLY-TRUE -- divergence is a rare timing branch after
+     identical openings, or carry-drift rank flips on untried keys. EXCLUDED -- ArrowLeft
+     or ArrowRight scored stability as individual facts; monotonic outcome trend.
+  6. Rooms: every item in (3)/(4) except must-remain-true rows. Next room by queue order:
+     Q2 remainder (per-turn budget pre-registration is the next tick's job now the streak
+     has reset).
+  Five failures: (1) no closure renamed -- swap pattern banked, no reach counted; (2) anchor
+  matched -- behaviour record only; (3) no inert term -- receipt fields named; (4) pricing
+  descriptive in bits, actions counted (71/49), never summed; (5) repetition flagged --
+  channels are stability, the swap is the finding.
