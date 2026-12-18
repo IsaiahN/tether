@@ -87,4 +87,16 @@ metalaw reading.
    is one evidence pool, not a witness (Fig 2).
 5. Keep the lineage: record what was unreachable, what was imported, and what would reverse it.
 
+### The overall goal: bundled as direction, not as a question
+
+The overall goal is bundled as direction, not as a question. Bundled together,
+the four slots act as one shared pretext: whatever sub-question a tick opens,
+it has to attach to a slot, so the work can't drift sideways even while the
+sub-questions change freely. That's the alignment function — a compass doesn't
+need to be a single searchable proposition.
+
+But the moment work actually runs, the bundle gets unbundled: each slot's
+residual becomes its own named question with its own DECIDES/refuter, its own
+panel, its own end-of-search rule.
+
 Cite a figure as `Fig N :line` against `docs/01-FOUNDATIONS/03-FIGURES_TEXT.md`.
