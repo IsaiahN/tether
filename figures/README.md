@@ -89,14 +89,66 @@ metalaw reading.
 
 ### The overall goal: bundled as direction, not as a question
 
-The overall goal is bundled as direction, not as a question. Bundled together,
-the four slots act as one shared pretext: whatever sub-question a tick opens,
-it has to attach to a slot, so the work can't drift sideways even while the
-sub-questions change freely. That's the alignment function — a compass doesn't
-need to be a single searchable proposition.
+The overall goal is bundled as **direction**, not as a question. It carries
+three things at once: pretext, the history already banked, including the
+stated reason that can stand in front of the work; context, the situation now,
+the evidence pool and named crossing on the table; and subtext, the point not
+yet said, the residual the loop is actually chasing. Held together, these act
+as a bearing. Whatever sub-question a tick opens must attach to the live
+context, so the work cannot drift sideways even while the sub-questions change
+freely. That is the alignment function. A compass is a direction-bearer, and
+it need not be a single searchable proposition.
 
-But the moment work actually runs, the bundle gets unbundled: each slot's
-residual becomes its own named question with its own DECIDES/refuter, its own
-panel, its own end-of-search rule.
+But the moment work actually runs, the bundle is unbundled. Each residual
+becomes its own named question with its own DECIDES/refuter, its own panel,
+and its own end-of-search rule. Unbundling does not discard pretext, context
+and subtext. It re-scales them. Each per-object room must carry all three at
+its own grain, or it degrades into a specific failure. Lose subtext and you
+get literalism: the words land, the point doesn't. Lose context and you get
+misapplication: the right meaning in the wrong place. Lose pretext and you
+get rote: you know what to do here, not why, so you cannot carry it elsewhere.
+Lose all three and nothing transfers: a guess stands in for the message. The
+DECIDES/refuter keeps the subtext in words. The panel and evidence pool keep
+the context named. The PRIOR CASE and banked rows keep the pretext attachable.
+
+### Pretext, context, subtext: why a room must carry all three
+
+| Term | Root and direction | Working meaning | Corridor bearing |
+|---|---|---|---|
+| **Context** | Latin *contexere*, "weave together"; direction: beside the text | What surrounds the message, the conversation, the situation, what is on the table now | The live evidence pool, the named crossing, the room's closure searched, one pool (Fig 2 :40) |
+| **Subtext** | Beneath the text, under it | What is meant but not said: the implication, the purpose, the gap between the words and the point | The residual actually being chased, named by DECIDES before search |
+| **Pretext** | Latin *praetexere*, "weave in front of"; direction: before or in front of the text | Two senses: the history each person brings before the words arrive, and a stated reason standing in front of the real one | Banked rows and lineage, plus the caution that a registered room pull can be a front for the real residual |
+
+That second sense of pretext is the load-bearing warning: a stated reason
+standing in front of the real one. It is why a room's DECIDES and refuter must
+be written before search. Otherwise the registered pull silently substitutes
+for the question, and you get the "technically true" answer — malicious
+compliance with the ticket rather than an answer to the gap.
+
+Failure by failure, as the eight combinations degrade:
+
+- **Pretext + context + subtext: Understanding.** Transfers, but agreement is
+  still not proof (Fig 2 :40; Fig 8 :40).
+- **Missing subtext: Literalism.** The words land, the point doesn't; hides
+  the point. On purpose: malicious compliance, the "technically true" answer —
+  exactly Fig 9 :60, "Never let a filter hand you a verdict."
+- **Missing context: Misapplication.** The right meaning in the wrong place;
+  bends. On purpose: quoting out of context, cherry-picking.
+- **Missing pretext: Rote.** Knows what to do here, not why, so cannot carry
+  it elsewhere; hides the reason. On purpose: slogans, "just follow the
+  procedure" — repetition as traction.
+- **Pretext only: Projection.** The listener's own assumptions fill the gap;
+  stretches. That is Fig 9 :27-28, "describe it before you go looking, or any
+  frame you pick will seem to fit."
+- **Context only: Noise.** Heard but read as vague or trivial; hides.
+- **Subtext only: Rumor.** The point travels with no situation and no shared
+  mindset; stretches and hides.
+- **None: Nothing transfers.** A guess stands in for the message; hides
+  completely.
+
+The practical rule: at the bundle level, all three are a direction and not a
+proposition to search. At the room level, all three must be re-named
+explicitly. If any one goes missing in a room, the room has not failed to find
+an answer. It has failed to be about the right question.
 
 Cite a figure as `Fig N :line` against `docs/01-FOUNDATIONS/03-FIGURES_TEXT.md`.
