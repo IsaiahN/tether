@@ -80,6 +80,31 @@ def main() -> int:
     assert seen, "nothing presented after a JPEG-bytes frame"                  # U6
     assert "screen.score" in seen, sorted(seen)                                # U4
 
+    # U7: a noisy gradient JPEG frame must present a BOUNDED slot count (the 645k-slot,
+    # 46,000 s close measured on a real frame -- perception coarsening is Q2's first piece)
+    import io as _io2
+
+    from PIL import Image as _Image2
+    rng = np.random.default_rng(0)
+    grad = np.tile(np.arange(96, dtype=np.uint8) * 2, (64, 1))
+    noisy = np.stack([grad, grad // 2, np.full_like(grad, 180)], axis=-1)
+    noisy = np.clip(noisy.astype(int) + rng.integers(-25, 26, noisy.shape), 0, 255).astype(np.uint8)
+    noisy[10:22, 10:22] = (200, 30, 30)
+    buf2 = _io2.BytesIO()
+    _Image2.fromarray(noisy).save(buf2, format="JPEG", quality=55)
+    noisy_obs = types.SimpleNamespace(image=buf2.getvalue(), frames=(), info=obs(screen()).info,
+                                      elapsed_s=3.0, held={}, last_action={})
+    bounded = garc_world.GARCWorld().see(noisy_obs)
+    assert 0 < len(bounded) < 5000, f"slot explosion: {len(bounded)} slots"     # U7
+
+    # U8: the starter instruction the screen prints publishes as screen.starter (index+1
+    # over the advertised actions; Space is index 4 in ACTIONS, so 5)
+    starter_world = garc_world.GARCWorld(
+        screen_reader=lambda _rgb: "PRESS SPACE TO START Score: 3")
+    starter_world.set_actions(ACTIONS)
+    seen_starter = starter_world.see(obs(screen()))
+    assert seen_starter.get("screen.starter") == 5, seen_starter.get("screen.starter")  # U8
+
     for rel in ("garc_factory.py", "garc_world.py"):                           # U5
         with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
             text = fh.read()

@@ -127,11 +127,21 @@ class GARCWorld:
                 return rgb
         return None
 
+    @staticmethod
+    def _coarsen(rgb):
+        """Bound the board before decomposition (Q2's first piece, measured): quantize
+        colours to 32-wide bands (JPEG noise and gradients merge; distinct colours <= 512),
+        then centre-sample every 4th pixel. A 640x640 frame becomes at most 160x160 cells --
+        the slot count is structurally bounded where the full-resolution board presented
+        645,073 slots on a real frame (a 45,693 s close step)."""
+        q = ((rgb.astype(np.int32) // 32) * 32 + 16).clip(0, 255).astype(np.uint8)
+        return np.ascontiguousarray(q[2::4, 2::4])
+
     def _queue(self, obs) -> bool:
         rgb = self._decode(obs)
         if rgb is None:
             return False
-        self._pending_board = self._colours(rgb)
+        self._pending_board = self._colours(self._coarsen(rgb))
         self._sees += 1
         if self._screen_reader is not None and self._sees % 3 == 1:
             try:
@@ -146,6 +156,15 @@ class GARCWorld:
             for k in ("score", "health"):
                 if k in counters:
                     self._screen_last[k] = int(counters[k])
+            if text.strip():
+                # screen.starter: the key the screen names to start, as index+1 over the
+                # advertised actions (0 = none named). Perception only -- whether the agent
+                # uses it is the core loop's business (Q2), never this world's.
+                starter = ocr_read.parse_starter(text)
+                offered = self._actions or ["ArrowLeft", "ArrowRight", "ArrowUp",
+                                            "ArrowDown", "Space", "Enter"]
+                self._screen_last["starter"] = offered.index(starter) + 1 \
+                    if starter in offered else 0
         return True
 
     def present_pending(self) -> bool:

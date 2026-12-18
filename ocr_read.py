@@ -58,6 +58,16 @@ def parse_counter(text: str, bare=None):
     return min(nums) if nums else None
 
 
+def parse_starter(text: str):
+    """The key a screen names to start ('press space to start'), or None. Generic syntax
+    only (WATSON 171/Q2: published by GARCWorld as the screen.starter slot)."""
+    import re
+    m = re.search(r"press\s+(space|enter|return)\b[^.]{0,30}?\b(start|begin|play)\b",
+                  str(text), flags=re.I)
+    words = {"space": "Space", "enter": "Enter", "return": "Enter"}
+    return words[m.group(1).lower()] if m else None
+
+
 def text_of(image, min_conf: float = MIN_CONF) -> str:
     """The screen's words as one string, reading order as the engine returns it."""
     read, _abstained = lines(image, min_conf)
