@@ -151,4 +151,11 @@ proposition to search. At the room level, all three must be re-named
 explicitly. If any one goes missing in a room, the room has not failed to find
 an answer. It has failed to be about the right question.
 
+Unattended, the maintainer's office is the same at this grain: use the tether
+and keep the work on task, regardless of what shape the sub-questions take, so
+the general search goal is eventually completed. Direction is never waited
+on; it is derived from the live residual each tick, and a tick that only
+reports — without a room worked, opened or closed, or a named guard stop —
+has failed, however accurate the report.
+
 Cite a figure as `Fig N :line` against `docs/01-FOUNDATIONS/03-FIGURES_TEXT.md`.
