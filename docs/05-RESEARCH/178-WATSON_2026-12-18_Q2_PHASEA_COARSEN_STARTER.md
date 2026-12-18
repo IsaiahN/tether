@@ -33,3 +33,16 @@ on the presented frame, replacing the runner's bare choose() call) proven CLOSED
 live local game -- the unified agent starting the game under its own presses. Playback/
 replay evidence does not count for this (user ruling, 2026-12-18: playback is not transfer;
 transfer is methods/library composition crossing into live situations).
+
+PHASE B ADDENDUM (2026-12-18, this commit): prepare_step extracted verbatim from
+_step_body (224 lines; _step_body calls it at the identical point -- full pytest green,
+ARC path unchanged by construction) and the factory runner now calls it before choose().
+U9 red-first (AttributeError) then green. CLOSED-LOOP pilot (live Game, notebook variant,
+NB_TRAIN_S=60): turn1 ArrowRight/system0 9.56 s; turn2 **Space/system0** 48.29 s -- the
+starter key is discovered by exploration once pre-choose state is fresh (the bare-choose
+runner repeated ArrowUp for 280 turns); turn3 (closing the Space press on the first
+in-game frame + prepare + choose) 323.88 s, episode expiring at 3 turns. So: entry works,
+starter discovery works, sustained play is now blocked on step cost -- the close step over
+a game frame's slots with the default work_budget=15000 (ARC wires 5000/4000; the deadline/
+cut machinery is episode-scoped, _cut_step ends the agent, so a per-turn budget is a design
+choice to pre-register next, not a wire to hack). Q2 remains OPEN at that step.

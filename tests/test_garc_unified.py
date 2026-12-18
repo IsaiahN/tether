@@ -105,6 +105,14 @@ def main() -> int:
     seen_starter = starter_world.see(obs(screen()))
     assert seen_starter.get("screen.starter") == 5, seen_starter.get("screen.starter")  # U8
 
+    # U9: prepare_step is the proper choose entry -- it runs the pre-choose phases on the
+    # presented frame (slots registered, before observed) so a following choose() sees this
+    # frame's turnover, not the previous frame's stale state (Q2 phase B)
+    r2 = garc_factory.make_garc_agent(actions=ACTIONS, screen_reader=lambda _rgb: "")
+    r2.world.see(obs(screen()))
+    before2, _focal2, ok2 = r2.agent.prepare_step()
+    assert ok2 and before2 and r2.agent.slots, (ok2, r2.agent.slots[:4])          # U9
+
     for rel in ("garc_factory.py", "garc_world.py"):                           # U5
         with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
             text = fh.read()

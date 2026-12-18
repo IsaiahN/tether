@@ -31694,64 +31694,17 @@ class Agent:
         self._cut = True
         return self._pressed
 
-    def _step_body(self, action: str | None = None, coord=None) -> bool:
-        """One turn. Returns False if no action was proposed -- which is a legal outcome. Under
-        TETHER_CAP_MIDSTEP a deadline passed between two lookups ends the turn at the route."""
-        # PER STEP (the reviewer 2026-10-25 22:46): choose() resets these too, but a GIVEN action
-        # never reaches choose, so its rows read the last chosen step's -- or, never set, raised.
-        self._split_term, self._routine_fed, self._last_real = None, [], None
-        self._probe_fed = None
-        self._draw_fed = None
-        if _THINK_CHOOSER and _STEP_BUDGET:
-            self._spent = 0       # item 25 (1): one purse per step, choose's thinking charged to it
-        if _7H_ROOT and self._root_id is None and self._alive:
-            self._intent_root()   # 7h: the first step of every live situation
-        self._touch_cache = None      # a new step is a new frame, so contact and owners go
-        self._seam_now = False        # B: set again by perceive only if this step's outcome breaks
-        self._peer_cache = None
-        self._decomp_cache = None
-        self._frame_cache = {}
-        # G5 (the reviewer 2026-10-25 11:03, 11:12): a break read on a frame that ARRIVED with no
-        # action (ArcWorld.arrive, between steps) is taken here, before anything reads the board:
-        # its row with no action, K2's successors for this step's _present, C's window. Not a
-        # seam: no action produced it, so this step's own outcome is scored. In a step that
-        # follows env.step nothing is pending (perceive drained it), so this reads [].
-        _fb = getattr(self.env, "frame_breaks", None)
-        _head_brk = _fb() if _fb is not None else []
-        if _ARRIVAL_GAP:
-            _head_brk = _head_brk + self._arrival_gap()
-        if _head_brk:                   # read as PERCEIVE, so its rows carry the step running
-            if _BOARD_BOUNDARY and _BOND_PER_BOARD and composer._BOND_TEST and self.trace:
-                # r946 5: the board being left is scored here, BEFORE the break below cuts its
-                # window; the retarget it ends in does not score it again
-                self._bond_tests(NEW_BOARD)
-                self._bond_at = self.cycle
-            with self._step_scope("PERCEIVE"):
-                for _b in _head_brk:
-                    self._window_at = len(self.trace)
-                    self.iface.note_break()     # TETHER_AIM_ROUTED: aims read only what follows
-                    self.led.record(self.cycle, "PERCEIVE", "@frame", "frame_break",
-                                    of=("@frame",), action=None, **_b)
-                    if _KIND_CARRY and _b.get("successor"):
-                        self._succ_in = {**getattr(self, "_succ_in", {}), **_b["successor"]}
-                        self._succ_form = {**getattr(self, "_succ_form", {}),
-                                           **_b["successor_form"]}
-                        self._old_form = {**getattr(self, "_old_form", {}),
-                                          **_b.get("old_form", {})}
-                    if _ARRIVAL_ALIAS:                  # 10: read at this step's turnover
-                        self._aa_due = self.cycle
-                        self._aa_form = {**getattr(self, "_aa_form", {}),
-                                         **(_b.get("old_form") or {})}
-                        self._aa_succ = {**getattr(self, "_aa_succ", {}),
-                                         **(_b.get("successor") or {})}
-                self._memo_clear_at_break()     # P3: this board's instance memos
-                if _INSTANCE_RETIRE:
-                    self._retire_due = self.cycle   # 2: read at this step's turnover (_present)
-                if _BOARD_BOUNDARY:
-                    # r696 row 1 (a): a frame that ARRIVED with no action is a new board -- the
-                    # agent's own reading (R9: 24 of 24 game switches, none within a level). Its
-                    # board-named state resets; the library and the lineage carry. Never a game id.
-                    self.retarget(self.env, self._new_board_level(), how=NEW_BOARD)
+    def prepare_step(self):
+        """The pre-choose phases of a step, on the currently presented frame (WATSON 178/Q2
+        phase B): turnover (_present), alphabet, kinds/affordance reads, goal readings and
+        focal selection -- everything _step_body ran before choose(), extracted verbatim so
+        an async runner can run it on the frame it is about to choose from, instead of
+        calling choose() on stale state. Returns (before, focal, ok); ok False means the
+        step already ended exactly as _step_body's no-slots/no-actions exits end it (cycle
+        advanced, _last_action cleared). _step_body calls this at the identical point, so
+        the synchronous path is unchanged; a second call on the same presented frame (the
+        async runner's close-then-prepare pattern) re-runs turnover reads on that frame,
+        which are idempotent except for record-only narration rows."""
         if _W_EVICT_EVERY_STEP:
             self._w_evict(hard=True, why="every step (W-2's check)")
         if _CONSOLIDATE:
@@ -31873,7 +31826,7 @@ class Agent:
             # count reading as a rule was itself miscounting.
             self._last_action = None
             self.cycle += 1
-            return False
+            return before, None, False
         # THE SAME OUTCOME ONE FIELD OVER, and it is the fix for a CRASH rather than a
         # silence. `drive.choose` indexes `sorted(actions)[... % len(actions)]` and divides
         # by zero on an empty tuple, so six of twenty-five public games died at cycle 0 --
@@ -31888,7 +31841,7 @@ class Agent:
                                       "not read here")
             self._last_action = None
             self.cycle += 1
-            return False
+            return before, None, False
         # ATTEND TO WHAT OWES MOST. R+_s is defined and already measured; picking
         # slots[0] made the phase histogram a function of alphabetical order, so
         # renaming a slot moved an instrument. Ties break on owing, then on name, which
@@ -31976,6 +31929,71 @@ class Agent:
                     # reason is noise wearing a mechanism's clothes.
                     focal = _hit[0]
                     self.gamma.book["focus_by_cue"] = self.gamma.book.get("focus_by_cue", 0) + 1
+        if _THINK_CHOOSER:
+            self._tc_focal = focal
+        return before, focal, True
+
+    def _step_body(self, action: str | None = None, coord=None) -> bool:
+        """One turn. Returns False if no action was proposed -- which is a legal outcome. Under
+        TETHER_CAP_MIDSTEP a deadline passed between two lookups ends the turn at the route."""
+        # PER STEP (the reviewer 2026-10-25 22:46): choose() resets these too, but a GIVEN action
+        # never reaches choose, so its rows read the last chosen step's -- or, never set, raised.
+        self._split_term, self._routine_fed, self._last_real = None, [], None
+        self._probe_fed = None
+        self._draw_fed = None
+        if _THINK_CHOOSER and _STEP_BUDGET:
+            self._spent = 0       # item 25 (1): one purse per step, choose's thinking charged to it
+        if _7H_ROOT and self._root_id is None and self._alive:
+            self._intent_root()   # 7h: the first step of every live situation
+        self._touch_cache = None      # a new step is a new frame, so contact and owners go
+        self._seam_now = False        # B: set again by perceive only if this step's outcome breaks
+        self._peer_cache = None
+        self._decomp_cache = None
+        self._frame_cache = {}
+        # G5 (the reviewer 2026-10-25 11:03, 11:12): a break read on a frame that ARRIVED with no
+        # action (ArcWorld.arrive, between steps) is taken here, before anything reads the board:
+        # its row with no action, K2's successors for this step's _present, C's window. Not a
+        # seam: no action produced it, so this step's own outcome is scored. In a step that
+        # follows env.step nothing is pending (perceive drained it), so this reads [].
+        _fb = getattr(self.env, "frame_breaks", None)
+        _head_brk = _fb() if _fb is not None else []
+        if _ARRIVAL_GAP:
+            _head_brk = _head_brk + self._arrival_gap()
+        if _head_brk:                   # read as PERCEIVE, so its rows carry the step running
+            if _BOARD_BOUNDARY and _BOND_PER_BOARD and composer._BOND_TEST and self.trace:
+                # r946 5: the board being left is scored here, BEFORE the break below cuts its
+                # window; the retarget it ends in does not score it again
+                self._bond_tests(NEW_BOARD)
+                self._bond_at = self.cycle
+            with self._step_scope("PERCEIVE"):
+                for _b in _head_brk:
+                    self._window_at = len(self.trace)
+                    self.iface.note_break()     # TETHER_AIM_ROUTED: aims read only what follows
+                    self.led.record(self.cycle, "PERCEIVE", "@frame", "frame_break",
+                                    of=("@frame",), action=None, **_b)
+                    if _KIND_CARRY and _b.get("successor"):
+                        self._succ_in = {**getattr(self, "_succ_in", {}), **_b["successor"]}
+                        self._succ_form = {**getattr(self, "_succ_form", {}),
+                                           **_b["successor_form"]}
+                        self._old_form = {**getattr(self, "_old_form", {}),
+                                          **_b.get("old_form", {})}
+                    if _ARRIVAL_ALIAS:                  # 10: read at this step's turnover
+                        self._aa_due = self.cycle
+                        self._aa_form = {**getattr(self, "_aa_form", {}),
+                                         **(_b.get("old_form") or {})}
+                        self._aa_succ = {**getattr(self, "_aa_succ", {}),
+                                         **(_b.get("successor") or {})}
+                self._memo_clear_at_break()     # P3: this board's instance memos
+                if _INSTANCE_RETIRE:
+                    self._retire_due = self.cycle   # 2: read at this step's turnover (_present)
+                if _BOARD_BOUNDARY:
+                    # r696 row 1 (a): a frame that ARRIVED with no action is a new board -- the
+                    # agent's own reading (R9: 24 of 24 game switches, none within a level). Its
+                    # board-named state resets; the library and the lineage carry. Never a game id.
+                    self.retarget(self.env, self._new_board_level(), how=NEW_BOARD)
+        before, focal, _prepared = self.prepare_step()
+        if not _prepared:
+            return False
         by = "given"
         if _THINK_CHOOSER:
             self._tc_focal = focal

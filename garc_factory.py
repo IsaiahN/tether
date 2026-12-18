@@ -124,8 +124,14 @@ class UnifiedGarcAgent:
             self.agent.step(act, coord)       # closes the press on its true before/after pair
             self.closed += 1
 
-        before = self.world.observe()
-        if before and self.agent is not None:
+        # Q2 phase B: the proper choose entry -- prepare_step runs the core's pre-choose
+        # phases (turnover, alphabet, focal) on the presented frame, so choose() reads this
+        # frame's state rather than the previous close's stale state.
+        if self.agent is not None:
+            before, _focal, _prepared = self.agent.prepare_step()
+        else:
+            before, _prepared = {}, False
+        if before and _prepared and self.agent is not None:
             chosen, by = self.agent.choose(before)
         else:
             chosen, by = (actions[0] if actions else None), "interface"
