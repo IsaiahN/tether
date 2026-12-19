@@ -31,3 +31,23 @@ the slowest turn in the pilot log; a pilot without profile output is
 treatment-absent, not a pass.
 REFUTER: as in DECIDES. This profile settles no capability claim.
 Goal slot: plumbing-freedom.
+
+OUTCOME (this commit): REFUTER FIRED on the turn-count clause. Live pilot
+work_unified_20261218_201953 (cProfile in the pilot variant only; no repo
+code changed): turn1 28.89s {present 2.95, close 0, prepare 24.36, choose
+0.11}; turn2 90.39s {present 0.07, close 34.40, prepare 55.28, choose 0.45};
+episode expired at 2 turns (DECIDES required >=3). Slowest-turn profile
+(89.98s cumulative, cProfile-inflated): asyncio _run 51.07s cum (incl.
+selectors.select 39.25s idle waiting on the browser/game), tether.py:10477
+<genexpr> 40.69s cum / :10492 <genexpr> 39.30s / :10461 (_kind) 38.60s /
+:3484 (_object_kind) 38.47s — one nested call chain, 43% of turn cumulative,
+no single function >=50%. Decompose-side functions (arc_percept/garc_world)
+do not appear in the top 8. Reading (MODE=specified for shares, grounded for
+turn existence): the close/prepare seconds concentrate in tether kind
+classification over presented objects plus async idle while the run waits;
+cProfile overhead itself changed the turn economics (turn1 prepare 24.36s
+vs 6.06s unprofiled), so absolutes do not transfer — shares within the turn
+are the reading. Next room per the pre-reg diffuse branch: per-slot settle
+instrumentation inside tether (timers at the _kind/_object_kind site and
+the settle loop), or a lower-overhead sampling profile. Seat-script pilot
+variant retains cProfile printing; repo tree unchanged by this profile.
