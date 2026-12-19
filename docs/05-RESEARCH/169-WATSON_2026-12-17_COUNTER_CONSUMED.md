@@ -351,3 +351,36 @@ ledger (TRUNCATED at 14 rows in own dir), offline_track (69 turns)):
   CARRIED METHOD (supersedes #7's procedural form): single-flight must be mechanical --
   run_local should refuse/serialize on a live junction lock, because the contact
   automation and queue pilots now overlap by schedule, not by oversight.
+
+BETWEEN-LOOP AUDIT #9 (run work_20261218_231943, HEAD eb3c0e43, banked by the pipeline
+queue-loop tick, 2026-12-18; from the run record only. PATH: legacy PixelAgent scheduled
+tape, MODE=specified. Instruments: ledger (COMPLETE this run), receipts, offline_track
+(agreeing at 67 turns); discards as #6):
+  1. Start vs now: vs #8 (14 ledger rows, score max 11 truncated, ArrowUp credited 17):
+     this run 67 ledger turns, counter max 53, ArrowUp credited 16 (one flip), all other
+     per-key aggregates identical (Space 6/2/1, ArrowLeft 7/3/2, ArrowRight 2/1/0,
+     ArrowDown 1/0/0); dscore 45 rows/13 positive. Outcome unchanged in structure.
+  2. Traction held: starter reproduced (Space first press); counter channel reproduced
+     (63 score rows, max 53); scored differentiation reproduced (ArrowUp 10, ArrowLeft
+     2, Space 1). Refused: ArrowDown credit (1 try, 0 again).
+  3. Open, with closers and goal slots: ledger truncation cause from #8 stays open as a
+     mechanism (plumbing-freedom; closer: mechanical single-flight guard in run_local --
+     this run proves single-flight works when honored: contact finished before the
+     pilot started, ledger complete, instruments agree); ArrowUp single credited flip
+     17->16 (Q4 variance, plumbing-freedom); -50 semantics from #6 (NO-SLOT, attached
+     to Q3 in #7, still open); ArrowDown n=1 (NO-SLOT, attached Q4 in #7).
+  4. Aggregate, unmerged: identical aggregates x4 runs with one credited flip;
+     ledger/track agreement restored under single-flight; junction race dormant,
+     not fixed.
+  5. Status: MUST-REMAIN-TRUE -- deterministic aggregates reproduce (4 runs); counter
+     max mode 53. POSSIBLY-TRUE -- the single credited flip is a timing branch (Q4).
+     EXCLUDED -- ledger completeness under concurrent run_local (measured #7/#8).
+  6. Rooms: junction mechanical guard (plumbing-freedom) -- procedural rule measured
+     insufficient twice, single-flight honored once; Q2 per-slot settle timers inside
+     _step_body (plumbing-freedom, WATSON 192 diffuse branch) remains next by queue
+     order; Q3/Q4 unchanged.
+  Five failures: (1) no closure renamed -- flip banked as variance, no reach counted;
+  (2) anchor matched -- tape record only; (3) no inert term -- instruments named,
+  ledger completeness stated per run; (4) pricing descriptive, actions counted
+  (67/49), never summed; (5) repetition flagged -- determinism is the finding.
+  Extended checks clean: tape never read as unified transfer, no prestige.
