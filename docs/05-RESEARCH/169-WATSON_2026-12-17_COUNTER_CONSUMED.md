@@ -633,3 +633,35 @@ discards as #6):
   (4) pricing descriptive, actions counted (70/49), never summed; (5) repetition
   flagged -- family rotation is the finding. Extended checks clean: tape never read as
   unified transfer, no prestige.
+
+BETWEEN-LOOP AUDIT #18 (run work_20261219_124942, HEAD eb3c0e43, banked by the pipeline
+queue-loop tick, 2026-12-19; from the run record only. PATH: legacy PixelAgent scheduled
+tape, MODE=specified. Instruments: ledger (COMPLETE, 71 = offline_track 71), receipts;
+discards as #6):
+  1. Start vs now: vs #17 (70 turns, counter max 53, ArrowUp 33/17/10): this run
+     71 turns, counter max 53, ArrowUp 33/18/10 (single credited flip +1), all other
+     aggregates identical (Space 6/2/1, ArrowLeft 7/3/2, ArrowRight 2/1/0,
+     ArrowDown 1/0/0). Outcome unchanged in structure; AU family second consecutive.
+  2. Traction held: starter reproduced (Space first press); counter channel reproduced
+     (67 score rows, max 53); scored differentiation reproduced (ArrowUp 10, ArrowLeft
+     2, Space 1). Refused: ArrowDown credit (1 try, 0 -- eleventh consecutive run).
+  3. Open, with closers and goal slots: episode identity with AU x9 / AL x2 / Space x1
+     by stamp order (Q4 variance, plumbing-freedom; closer: game-selection record +
+     methods state at run start); track affordance ArrowUp 31/51 vs receipts tried
+     33 instrument disagreement persists (plumbing-freedom); credited flip 17->18
+     (Q4 variance, same closer); -50 semantics from #6 (NO-SLOT, attached Q3, still
+     open); ArrowDown n=1 (NO-SLOT, attached Q4).
+  4. Aggregate, unmerged: AU family consecutive x2; receipts constant 49; instruments
+     agree on turns (71=71) under single-flight.
+  5. Status: MUST-REMAIN-TRUE -- starter channel reproduces (18 runs). POSSIBLY-TRUE
+     -- credited flip is a timing branch (Q4, closer above). EXCLUDED -- single-episode
+     determinism (already #13); behaviour change beyond family+flip assignment.
+  6. Rooms: Q4 variance with AU x9 case table (plumbing-freedom); Q2 per-fit
+     scoring-cost design (plumbing-freedom, WATSON 201 outcome -- next by queue
+     order); junction mechanical guard (plumbing-freedom, exported);
+     Q3 rise attribution (library-leverage).
+  Five failures: (1) no closure renamed -- flip banked as variance, no reach counted;
+  (2) anchor matched -- tape record only; (3) no inert term -- instrument disagreement
+  named; (4) pricing descriptive, actions counted (71/49), never summed; (5) repetition
+  flagged -- family+flip are the finding. Extended checks clean: tape never read as
+  unified transfer, no prestige.
