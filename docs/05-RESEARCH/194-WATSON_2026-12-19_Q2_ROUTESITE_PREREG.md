@@ -32,3 +32,24 @@ EXECUTES CHECK at implementation: wrapper counts per (scope,line) on a
 synthetic step vs same-site populations (ROUTE sites fire 0-1x per step).
 REFUTER: as in DECIDES. No capability claim settled by profiling.
 Goal slot: plumbing-freedom.
+
+OUTCOME (this commit): PROFILE COMPLETE at scope grain; site-line key
+refuted as an instrument. EXECUTES CHECK (synthetic): _step_scope fires
+per close step (PERCEIVE x4, ROUTE x1, ACCEPT x2, MINT x6-10, SETTLE x3).
+Live pilot work_unified_20261219_022124 (single-flight held; site-keyed
+scope timers at the pilot seam, no core change): turn1 scopes {} (no
+close); turn2 close 21.70s {PERCEIVE@141 11.225, MINT@141 9.581, ROUTE@141
+0.374}; turn3 close 704.59s {MINT@141 409.463 (58.1%), ROUTE@141 218.528
+(31.0%), ACCEPT@141 63.292, PERCEIVE@141 13.397}. DECIDES: >=3 turns YES;
+slowest-turn dominant scope MINT >=50% YES (58.1% of close). But the
+caller-line key collapsed: every site printed @141 (the wrapper's own
+contextmanager frame), so line grain did not discriminate the four MINT
+sites (tether.py:32380/32385/32392/32395) — site-line instrument refuted,
+scope grain complete. Cross-check with WATSON 191 site timers same pilot:
+mint_at 4556 calls/59.164s sits INSIDE the 409.463s MINT scope — most MINT
+scope time is the mint-walk code between _mint_at calls, not _mint_at
+itself; object_kind (turn3: 2268 calls/17.346s) is minor on the slow turn.
+Next design pre-reg aims at MINT-scope internals (the walk between
+_mint_at calls) with site timers keyed by walking the stack to the first
+tether.py frame instead of _getframe(1). Seat-script variant retains
+timers; repo tree unchanged by this profile.
