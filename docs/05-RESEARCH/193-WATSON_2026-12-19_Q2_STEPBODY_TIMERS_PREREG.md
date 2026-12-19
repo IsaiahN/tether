@@ -32,3 +32,21 @@ EXECUTES CHECK at implementation: _step_scope calls per scope on a synthetic
 step vs same-site populations (scopes fire per step, routed slots per loop).
 REFUTER: as in DECIDES. No capability claim settled by profiling.
 Goal slot: plumbing-freedom.
+
+OUTCOME (this commit): PROFILE COMPLETE — DECIDES met. EXECUTES CHECK first
+(synthetic): _step_scope fires per close step (PERCEIVE x4, ROUTE x1,
+ACCEPT x2, MINT x6-10, SETTLE x3 per step; turn1 none — no close). Live
+pilot work_unified_20261219_005128 (single-flight held; timers at the pilot
+seam wrapping Agent._step_scope, no core change): turn1 scopes {} (no
+close); turn2 close 21.58s scopes{PERCEIVE 11.412, MINT 9.459, ROUTE 0.374,
+ACCEPT 0.358}; turn3 close 299.34s scopes{ROUTE 209.088 (69.8%), ACCEPT
+59.312 (19.8%), MINT 18.246, PERCEIVE 12.786, SETTLE 0.078} — scope sum
+~299.5s brackets close (order check pass). DECIDES: >=3 turns YES; timers
+every close turn YES; dominant scope ROUTE >=50% of slowest close YES
+(69.8%). Reading: the slow turn's seconds sit in ROUTE (the routed-slots
+pass at tether.py:32072/32082 — mint-owed sorting/routing over bound slots),
+then ACCEPT; PERCEIVE/MINT/SETTLE scopes are minor on the slow turn, and
+the WATSON 191 site timers agree in shape (mint_at 55.369s sits inside the
+ROUTE/ACCEPT span, object_kind absent on turn 3). Next design pre-reg aims
+at ROUTE-scope internals. Seat-script variant retains scope timers; repo
+tree unchanged by this profile.
