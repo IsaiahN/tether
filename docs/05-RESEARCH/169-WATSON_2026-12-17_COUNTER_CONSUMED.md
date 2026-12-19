@@ -508,3 +508,36 @@ only. PATH: legacy PixelAgent scheduled tape, MODE=specified. Instruments: ledge
   table incl. their disagreement; (4) pricing descriptive, actions counted (73/49),
   never summed; (5) repetition flagged -- determinism pattern broken, flagged not
   smoothed. Extended checks clean: tape never read as unified transfer, no prestige.
+
+BETWEEN-LOOP AUDIT #14 (run work_20261219_064942, HEAD eb3c0e43, banked by the pipeline
+queue-loop tick, 2026-12-19; from the run record only. PATH: legacy PixelAgent scheduled
+tape, MODE=specified. Instruments: ledger (COMPLETE, 64 = offline_track 64), receipts;
+discards as #6):
+  1. Start vs now: vs #13 (73 turns, counter max 11, ArrowLeft 33/15/4, ArrowUp 4/1/1):
+     this run 64 turns, counter max 11, ArrowLeft 33/16/3, ArrowUp 2/0/1, Space 11/4/1 --
+     inverted episode family persists a second consecutive run; outcome unchanged
+     from #13 in structure.
+  2. Traction held: starter reproduced (Space first press); credited 21/49 tape-grade;
+     scored positives only 5 (dscore 49 rows). Refused: ArrowUp scored dominance
+     (1 here, was 10 in the #6-#12 family); ArrowDown credit (1 try, 0 -- eighth run).
+  3. Open, with closers and goal slots: episode-identity cause (Q4 variance,
+     plumbing-freedom; closer: game-selection record + methods state at run start --
+     two inverted runs now discriminate episode rotation from carry flips of #9-#12);
+     track affordance ArrowLeft 22/44 vs receipts tried 33 disagreement persists
+     (plumbing-freedom); -50 semantics from #6 (NO-SLOT, attached Q3, still open);
+     ArrowDown n=1 (NO-SLOT, attached Q4).
+  4. Aggregate, unmerged: inverted episode x2 (051942, 064942) vs deterministic
+     ArrowUp family x7; receipts constant 49; instruments agree on turns (64=64)
+     under single-flight.
+  5. Status: MUST-REMAIN-TRUE -- starter channel reproduces (14 runs). POSSIBLY-TRUE
+     -- episode rotation between two game families explains inversion+ceiling 11.
+     EXCLUDED -- deterministic-forever aggregates (already excluded #13, now 2 runs).
+  6. Rooms: Q4 variance with two-episode discriminating case (plumbing-freedom);
+     Q2 candidate-pool/index design (plumbing-freedom, WATSON 197 outcome -- next by
+     queue order); junction mechanical guard (plumbing-freedom, exported);
+     Q3 rise attribution (library-leverage).
+  Five failures: (1) no closure renamed -- inversion banked as episode case;
+  (2) anchor matched -- tape record only; (3) no inert term -- instrument disagreement
+  named, not averaged; (4) pricing descriptive, actions counted (64/49), never summed;
+  (5) repetition flagged -- two-episode pattern is the finding. Extended checks clean:
+  tape never read as unified transfer, no prestige.
