@@ -272,3 +272,43 @@ sequence; its turn count 70 disagrees with ledger turns 58 -- open face below)):
   (58/49), never summed; (5) repetition flagged -- reproduced channels are stability,
   the identical-rows/variance pattern is the finding. Extended checks: no tape read as
   live transfer, no prestige read as traction, instruments named with discards above.
+
+BETWEEN-LOOP AUDIT #7 (run work_20261218_201942, HEAD eb3c0e43, banked by the pipeline
+queue-loop tick, 2026-12-18; from the run record plus the discriminating measurements
+the viewer audit named. PATH: legacy PixelAgent scheduled tape, MODE=specified.
+Instruments: receipts (present), garc_game_ledger (ABSENT in this run's working dir --
+see (3)), offline_track (69 turns)):
+  1. Start vs now: ledger absent, so score arc unreadable from this dir; receipts are
+     49 presses, per-key aggregates identical to #6 (Space 6/2/1, ArrowLeft 7/3/2,
+     ArrowRight 2/1/0, ArrowUp 33/17/10, ArrowDown 1/0/0) with 36/49 rows byte-identical
+     to #6 and different file hashes (B5295326... vs 79990F30...) -- deterministic
+     opening replayed, not a copied file. Outcome vs #6: unchanged aggregates.
+  2. Traction held: none newly evidencable beyond #6 (credited 23, scored positives 13
+     are the same counts on near-identical rows); starter/counter channels not
+     observable without the ledger. Refused: any behaviour-change claim from this run.
+  3. Open, with closers and goal slots: missing ledger cause SETTLED by measurement --
+     the contact run (started 20:19:42) and the queue pilot (20:19:53) overlapped on
+     the shared C:\kaggle\working junction; the contact ledger landed in the pilot's
+     working dir (71 rows there, mixed formats, last row = pilot turn 2) because
+     run_local retargets the junction per invocation. Receipts intact in own dir.
+     Junction race room (plumbing-freedom): never overlap run_local invocations;
+     closer is a single-flight guard or per-run junction target. Ledger-58-vs-track-70
+     mismatch from #6 remains open (plumbing-freedom) -- this run's track says 69.
+  4. Aggregate, unmerged: junction shared-state race (measured); deterministic receipt
+     replay (36/49 identical rows); ledger instrument gap; turn-count mismatch.
+  5. Status: MUST-REMAIN-TRUE -- deterministic opening aggregates reproduce across
+     consecutive runs under carried methods. POSSIBLY-TRUE -- residual row differences
+     (13/49) are timing branch points. EXCLUDED -- copied-file duplication (hashes
+     differ); behaviour change in this run (aggregates identical, ledger absent).
+  6. Rooms: junction isolation (plumbing-freedom) -- procedural single-flight rule
+     carried below; Q2 close-internals settle instrumentation remains next by queue
+     order (plumbing-freedom, WATSON 189 outcome); Q3/Q4 unchanged.
+  Five failures: (1) no closure renamed -- race measured, not narrated; (2) anchor
+  matched -- tape record + file hashes only; (3) no inert term -- the absent ledger is
+  named as the missing instrument, not silently zeroed; (4) pricing descriptive,
+  actions counted (49 receipts), never summed; (5) repetition flagged -- identical
+  aggregates are determinism evidence, not traction. Extended checks clean: tape never
+  read as live transfer, no prestige, failed/missing instrument named with discard.
+  CARRIED METHOD: run_local invocations are single-flight on this host -- the
+  C:\kaggle\working junction is shared mutable state; pilots and the scheduled
+  contact run must never overlap (stamps 201942/201953 measured the race).
