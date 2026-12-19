@@ -33,3 +33,20 @@ SINGLE-FLIGHT: pilot must not overlap a scheduled contact run (WATSON 169
 audit #8 junction race) — check summary.log tail stamp before launching.
 REFUTER: as in DECIDES. No capability claim settled by profiling.
 Goal slot: plumbing-freedom.
+
+OUTCOME (this commit): DIFFUSE branch banked. Live sampling pilot
+work_unified_20261218_232434 (single-flight held: contact 231943 finished
+before launch): turn1 8.27s samples{other31, decompose34, kind125};
+turn2 40.77s {decompose241, kind439, other270, settle-mint1}; turn3
+755.61s {other11397, decompose3418, settle-mint990, kind369} of 16174
+samples (other 70.5%, decompose 21.1%, settle-mint 6.1%, kind 2.3%).
+DECIDES faced: >=3 turns YES; slowest-turn profile YES; >=50% group is
+"other" (unclassified) — not a design target, so the actionable reading is
+diffuse: decompose is the largest NAMED group at 21%, no actionable group
+reaches 50%. Sampler overhead declared: turn3 wall 755.61s vs 284-338s in
+unprofiled pilots (20ms stack walks contend during dense loops), so shares
+within the turn are the reading, absolutes do not transfer. Next room per
+the pre-reg diffuse branch: per-slot timers inside _step_body's settle
+loop (the last unnamed grain), or classifier refinement for "other" stack
+tops (tether perceive/settle internals not matching name substrings).
+Seat-script variant retains sampler+site timers; repo tree unchanged.
