@@ -541,3 +541,35 @@ discards as #6):
   named, not averaged; (4) pricing descriptive, actions counted (64/49), never summed;
   (5) repetition flagged -- two-episode pattern is the finding. Extended checks clean:
   tape never read as unified transfer, no prestige.
+
+BETWEEN-LOOP AUDIT #15 (run work_20261219_081944, HEAD eb3c0e43, banked by the pipeline
+queue-loop tick, 2026-12-19; from the run record only. PATH: legacy PixelAgent scheduled
+tape, MODE=specified. Instruments: ledger (COMPLETE, 73 = offline_track 73), receipts;
+discards as #6):
+  1. Start vs now: vs #14 (64 turns, counter max 11, ArrowLeft 33/16/3, ArrowUp 2/0/1):
+     this run 73 turns, counter max 11, Space 41/22/11 dominant, ArrowLeft 2/1/0,
+     ArrowUp 2/0/1 -- a THIRD episode family (Space-dominant); ceiling 11 unchanged.
+  2. Traction held: starter reproduced (Space first press and starter=Space on final
+     row); credited 20/49 tape-grade; scored positives 5 (dscore 49 rows).
+  3. Open, with closers and goal slots: episode identity across three families
+     (Q4 variance, plumbing-freedom; closer: game-selection record + methods state at
+     run start -- now three discriminating cases); track affordance Space 22/41 vs
+     receipts credited 22/tried 41 AGREE this run (disagreement from #13/#14 closed
+     for Space, ArrowLeft track 1/2 vs receipts 2/1 still differs -- plumbing-freedom);
+     -50 semantics from #6 (NO-SLOT, attached Q3, still open); ArrowDown n=1
+     (NO-SLOT, attached Q4, eighth consecutive run).
+  4. Aggregate, unmerged: three episode families in three consecutive runs
+     (ArrowUp x7 deterministic, ArrowLeft x2 inverted, Space x1); receipts constant
+     49; instruments agree on turns under single-flight.
+  5. Status: MUST-REMAIN-TRUE -- starter channel reproduces (15 runs). POSSIBLY-TRUE
+     -- episode rotation among >=3 families. EXCLUDED -- single-episode determinism;
+     behaviour change claims beyond family assignment (unmeasured closer above).
+  6. Rooms: Q4 variance with three-episode discriminating case
+     (plumbing-freedom); Q2 slow-turn-guaranteed panel design (plumbing-freedom,
+     WATSON 198 outcome -- next by queue order); junction mechanical guard
+     (plumbing-freedom, exported); Q3 rise attribution (library-leverage).
+  Five failures: (1) no closure renamed -- families banked as cases, no reach counted;
+  (2) anchor matched -- tape record only; (3) no inert term -- instruments named incl.
+  their remaining disagreement; (4) pricing descriptive, actions counted (73/49),
+  never summed; (5) repetition flagged -- family pattern is the finding. Extended
+  checks clean: tape never read as unified transfer, no prestige.
