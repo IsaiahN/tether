@@ -384,3 +384,33 @@ tape, MODE=specified. Instruments: ledger (COMPLETE this run), receipts, offline
   ledger completeness stated per run; (4) pricing descriptive, actions counted
   (67/49), never summed; (5) repetition flagged -- determinism is the finding.
   Extended checks clean: tape never read as unified transfer, no prestige.
+
+BETWEEN-LOOP AUDIT #10 (run work_20261219_004942, HEAD eb3c0e43, banked by the pipeline
+queue-loop tick, 2026-12-19; from the run record only. PATH: legacy PixelAgent scheduled
+tape, MODE=specified. Instruments: ledger (COMPLETE, 66 turns = offline_track 66),
+receipts, offline_track; discards as #6):
+  1. Start vs now: vs #9 (67 ledger turns, counter max 53, ArrowUp credited 16): this
+     run 66 turns, counter max 53, ArrowUp credited 16, all other per-key aggregates
+     identical (Space 6/2/1, ArrowLeft 7/3/2, ArrowRight 2/1/0, ArrowDown 1/0/0);
+     dscore 45 rows/13 positive again. Outcome unchanged.
+  2. Traction held: starter reproduced (Space first press); counter channel reproduced
+     (62 score rows, max 53); scored differentiation reproduced (ArrowUp 10, ArrowLeft
+     2, Space 1). Refused: ArrowDown credit (1 try, 0 -- fifth consecutive run).
+  3. Open, with closers and goal slots: ledger/track agreement restored under
+     single-flight for a second consecutive run (mechanical guard still owed --
+     plumbing-freedom; closer: run_local lock, WATSON 169 #8); determinism vs the
+     single credited flip in #9 (Q4 variance, plumbing-freedom); -50 semantics from
+     #6 (NO-SLOT, attached Q3); ArrowDown n=1 (NO-SLOT, attached Q4).
+  4. Aggregate, unmerged: identical aggregates x5 runs (one credited flip total);
+     instruments agree under single-flight (66=66, after 67=67); junction race dormant
+     while honored, unguarded mechanically.
+  5. Status: MUST-REMAIN-TRUE -- deterministic aggregates (5 runs); counter max mode
+     53. POSSIBLY-TRUE -- ledger completeness holds whenever single-flight holds
+     (2 runs). EXCLUDED -- behaviour change in this run (aggregates identical).
+  6. Rooms: junction mechanical guard (plumbing-freedom); Q2 ROUTE-site profile
+     (plumbing-freedom, WATSON 194 pre-reg) remains next by queue order; Q3/Q4 unchanged.
+  Five failures: (1) no closure renamed -- agreement banked as instrument fact;
+  (2) anchor matched -- tape record only; (3) no inert term -- instruments named per
+  run; (4) pricing descriptive, actions counted (66/49), never summed; (5) repetition
+  flagged -- determinism is the finding. Extended checks clean: tape never read as
+  unified transfer, no prestige.
