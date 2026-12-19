@@ -32,3 +32,20 @@ EXECUTES CHECK at implementation: MINT scope entries per site on a synthetic
 step vs same-site populations (sites fire 0-2x per step; _mint_at per slot).
 REFUTER: as in DECIDES. No capability claim settled by profiling.
 Goal slot: plumbing-freedom.
+
+OUTCOME (this commit): PROFILE COMPLETE at both grains — DECIDES met.
+EXECUTES CHECK (synthetic): _step_scope fires per close step (PERCEIVE x2-4,
+ROUTE x1, ACCEPT x2, MINT x6-10, SETTLE x3). Live pilot
+work_unified_20261219_035112 (single-flight held; stack-walk site keys at
+the pilot seam, no core change): turn2 close 21.57s {PERCEIVE@run:5190
+11.225, MINT@_step_body:32392 9.301, ROUTE@run:5190 0.384}; turn3 close
+291.15s {ROUTE@run:5190 201.738 (69.3% of close), ACCEPT@_step_body:32283
+58.295, MINT@_step_body:32392 17.686, MINT@_mint_in_step:28592 0.151 (4314
+calls), PERCEIVE@run:5190 12.533}. DECIDES: >=3 turns YES; timers present
+YES; top MINT sub-site _step_body:32392 = 99% of MINT-scope seconds YES.
+Larger finding: the close-dominant site this turn is ROUTE@run:5190
+(201.738s, one entry) — likely the routed-slots pass entered from run()
+rather than the two ledger-record ROUTE sites at :32072/:32082, which the
+stack-walk key now separates by caller function:line. Next design pre-reg
+aims at ROUTE@run:5190's body first, MINT@32392 second. Site-keyed timers
+retained in the variant; repo tree unchanged by this profile.
