@@ -312,3 +312,42 @@ see (3)), offline_track (69 turns)):
   CARRIED METHOD: run_local invocations are single-flight on this host -- the
   C:\kaggle\working junction is shared mutable state; pilots and the scheduled
   contact run must never overlap (stamps 201942/201953 measured the race).
+
+BETWEEN-LOOP AUDIT #8 (run work_20261218_214942, HEAD eb3c0e43, banked by the pipeline
+queue-loop tick, 2026-12-18; from the run record plus hash/row measurements. PATH:
+legacy PixelAgent scheduled tape, MODE=specified. Instruments: receipts (present),
+ledger (TRUNCATED at 14 rows in own dir), offline_track (69 turns)):
+  1. Start vs now: ledger turn1 Space/residual0 -> turn14 elapsed 4.2s score 11; receipts
+     49 presses with per-key aggregates identical to #6/#7 a third time (Space 6/2/1,
+     ArrowLeft 7/3/2, ArrowRight 2/1/0, ArrowUp 33/17/10, ArrowDown 1/0/0); hash differs
+     from #7 (101edb80... vs 79990f30...), 36/49 rows byte-identical to #7. Counter max
+     in ledger rows 11 (truncated arc; receipts carry the full 49).
+  2. Traction held: starter reproduced (Space first press in ledger); credited 23 and
+     scored positives 13 unchanged; counter channel observable only via receipts
+     (dscore 45 rows) because the ledger truncates. Refused: any arc/trend claim from
+     the 14-row ledger.
+  3. Open, with closers and goal slots: ledger truncation cause MEASURED -- contact run
+     started 21:49:42, queue pilot 21:50:25; the shared C:\kaggle\working junction was
+     retargeted mid-run a second time despite audit #7's carried single-flight method
+     (plumbing-freedom; closer: mechanical single-flight guard in run_local --
+     lockfile/refuse-if-junction-live -- not another procedural rule); ledger-vs-track
+     turn mismatch persists (14 vs 69; plumbing-freedom); -50 semantics and ArrowDown
+     n=1 remain NO-SLOT strays attached to Q3/Q4 respectively in #7.
+  4. Aggregate, unmerged: identical receipt aggregates x3 runs (36/49 rows identical
+     pairwise again); junction race recurred under automation concurrency; ledger
+     truncation vs track divergence widening (58/70 -> 0/69 -> 14/69).
+  5. Status: MUST-REMAIN-TRUE -- deterministic aggregates reproduce (3 runs).
+     POSSIBLY-TRUE -- residual 13/49 row differences are timing branches. EXCLUDED --
+     copied-file duplication (hash differs again); ledger completeness under overlap.
+  6. Rooms: junction single-flight enforcement (plumbing-freedom) -- procedural rule
+     measured insufficient twice, mechanical guard is the next room candidate;
+     Q2 sampling profile (plumbing-freedom, WATSON 191 diffuse branch) remains next
+     by queue order; Q3/Q4 unchanged.
+  Five failures: (1) no closure renamed -- race re-measured, not re-narrated; (2) anchor
+  matched -- tape + hashes only; (3) no inert term -- truncated ledger named as failed
+  instrument, receipts named as surviving one; (4) pricing descriptive, actions counted
+  (49 receipts / 14 ledger rows), never summed; (5) repetition flagged -- determinism
+  is the finding, identical aggregates are not traction. Extended checks clean.
+  CARRIED METHOD (supersedes #7's procedural form): single-flight must be mechanical --
+  run_local should refuse/serialize on a live junction lock, because the contact
+  automation and queue pilots now overlap by schedule, not by oversight.
