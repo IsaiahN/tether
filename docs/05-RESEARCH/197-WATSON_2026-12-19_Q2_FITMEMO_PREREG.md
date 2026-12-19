@@ -36,3 +36,19 @@ REFUTER: as in DECIDES. Adoption needs (a) AND (b); the 30-turn WATSON 180
 gate remains the later Q2-room settle, not this change's.
 Goal slot: plumbing-freedom (+ library-leverage: the walk is the library
 being asked per slot; cheaper asks = more composition per budget).
+
+OUTCOME (this commit): REFUTER FIRED on clause (b). Clause (a) passed:
+U13 red-first (0 hits) then green, full suite + ruff green with memo on.
+Live pilot work_unified_20261219_065431 (single-flight held; memo counters
+printed: hits 0, misses 4314): every routed lookup's _fit_key differed —
+no repeated same-key fit exists on the slow turn to memoize (4314 lookups,
+4314 distinct keys: slots/excludes/bound terms all vary per call).
+lookup_unit seconds on slowest turn ROSE to 288.024s (vs 192.252s
+WATSON 196 baseline; _fit_key's sorted-library tuple is itself part of
+the lookup cost). DECIDES required AND: (a) pass, (b) fail -> refuter.
+Memo REVERTED unadopted; tree clean at HEAD + this record. Reading: the
+library-fit walk cost is per-distinct-fit work (candidate scoring in
+_library_fit), not repetition — the next design must cut candidate work
+per fit (pool size / index by residual shape), not cache fits. Seat-script
+variant retains counters; they read 0 forever on this code if re-enabled,
+which is itself the measurement.
