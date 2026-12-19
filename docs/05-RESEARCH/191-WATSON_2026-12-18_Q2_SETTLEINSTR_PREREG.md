@@ -34,3 +34,22 @@ loop calls on a real step against their same-site populations — called is
 not has-occasions; report ratios in the pre-reg implementation tick.
 REFUTER: as in DECIDES. No capability claim is settled by instrumentation.
 Goal slot: plumbing-freedom.
+
+OUTCOME (this commit): REFUTER FIRED on the dominant-site clause (diffuse
+branch). EXECUTES CHECK first (synthetic, MODE=specified): _object_kind
+4 calls turn1 / +4 turn2 / +0 turn3 at 26-68 slots; _mint_at 6 calls by
+turn3; _ex_settle 0 on replay steps. Live pilot
+work_unified_20261218_215025 (timers at the pilot seam — tether module
+global + Agent method wrappers in the variant; no core code changed):
+turn1 8.33s sites{object_kind 2158 calls/5.824s} phases prepare 6.14s;
+turn2 41.04s sites{object_kind 2158/17.145s} close 23.18s (object_kind =
+74% of close); turn3 338.15s sites{mint_at 4314/61.944s} close 337.58s
+(mint_at = 18% of close). ex_settle never fired. DECIDES: >=3 turns YES;
+timers present slowest turn YES; >=50% site on slowest turn NO (mint_at
+18%; ~276s of close unattributed by these three sites). REFUTER FIRED.
+Reading: kind classification dominates the turn-2 close, minting is a real
+but minority term on the slowest turn, and most of the slowest close sits
+in still-uninstrumented _step_body internals (perceive/decompose/settle
+loops beyond the three sites). Next room per the diffuse branch: sampling
+profile (low-overhead) or per-slot timers inside _step_body's settle loop.
+Seat-script variant retains site timers; repo tree unchanged by this profile.
