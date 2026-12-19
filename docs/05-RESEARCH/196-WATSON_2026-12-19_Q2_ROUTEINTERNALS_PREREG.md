@@ -33,3 +33,20 @@ EXECUTES CHECK at implementation: sub-site calls per route() on a synthetic
 step vs slots routed that step (same-site populations, ratios reported).
 REFUTER: as in DECIDES. No capability claim settled by profiling.
 Goal slot: plumbing-freedom.
+
+OUTCOME (this commit): PROFILE COMPLETE — DECIDES met. EXECUTES CHECK
+(synthetic): _lookup_unit + _library_fit fire together (6 calls turn3,
+identical seconds — nested), _persists never fires synthetic. Live pilot
+work_unified_20261219_052122 (single-flight held; sub-site timers at the
+pilot seam, route_record counted by stack-walk for a route() frame — no
+core change): turn2 ROUTE scope 0.404s (sub-sites ~0); turn3 close 287.73s,
+ROUTE@run:5190 199.43s containing lookup_unit 4314 calls/192.252s and
+library_fit 4314/192.138s (one nested chain, 96.4% of ROUTE scope),
+route_record 62557 calls/0.513s (ledger records are NOT the cost),
+persists absent. DECIDES: >=3 turns YES; timers present YES; dominant
+sub-site lookup_unit/library_fit chain >=50% of ROUTE YES (96%). Reading:
+the slow turn's routing cost is the per-slot library-fit walk
+(_lookup_unit -> _library_fit over the closure for 4314 routed occasions),
+not ledger recording, not _persists. Next design pre-reg aims at the
+library-fit walk inside route() (indexing/retrieval per routed slot).
+Seat-script variant retains sub-site timers; repo tree unchanged.
