@@ -39,3 +39,19 @@ REFUTER: as in DECIDES. The 30-turn WATSON 180 gate remains the later
 Q2-room settle, not this change's.
 Goal slot: plumbing-freedom (+ library-leverage: cheaper asks per routed
 slot = more composition attempted per step budget).
+
+OUTCOME (this commit): REFUTER FIRED — pilot <3 turns, clause (b)
+unmeasurable. Clause (a) passed: U14 red-first (owed missing) then green
+(cap0: <=1 _cl_left call = the per-fit base-left, None returned, slot in
+owed_import), full suite + ruff green with cap on. Live pilot
+work_unified_20261219_083249 (single-flight held): turn1 13.72s Space;
+turn2 66.61s ArrowUp (close 35.32s, object_kind 29.516s — no lookup_unit
+site entry, no slow turn occurred); episode expired at 2 turns, cell
+199.6s. DECIDES required >=3 turns with lookup seconds halved vs 192.252s
+on a comparable slow turn — no slow turn materialized, so (b) is refuted
+by panel incapacity, not measured false. Cap REVERTED unadopted; tree
+clean at HEAD + this record. Reading: cap64 did not prevent a 2-turn
+episode (turn2 prepare/object_kind dominated), and whether it halves
+lookup seconds on a slow turn remains unmeasured — the next panel must
+guarantee a slow turn occurs (longer episode or state-seeded pilot) before
+any pool-cap claim. Seat-script variant retains counters; repo unchanged.
