@@ -25,6 +25,7 @@ per game, and the library load is the carry, never a recording.
 from __future__ import annotations
 
 import importlib.util
+import time
 from pathlib import Path
 
 import gamma
@@ -73,6 +74,7 @@ class UnifiedGarcAgent:
         self.agent = None
         self._pending = None          # (action, coord, by) chosen, not yet closed
         self._last_elapsed = None
+        self.last_phases = {}         # WATSON 188: per-turn phase seconds (diagnostic only)
         self.turns = 0
         self.closed = 0
         if actions:
@@ -115,22 +117,29 @@ class UnifiedGarcAgent:
         self._last_elapsed = elapsed
         self._ensure_agent(actions)
 
+        _t0 = time.perf_counter()
         self.world.see_pending(obs)
         if self.world.board() is None:
             self.world.present_pending()
+        _present = time.perf_counter() - _t0
+        _t1 = time.perf_counter()
         if self._pending is not None:
             act, coord, _by = self._pending
             self._pending = None
             self.agent.step(act, coord)       # closes the press on its true before/after pair
             self.closed += 1
+        _close = time.perf_counter() - _t1
 
         # Q2 phase B: the proper choose entry -- prepare_step runs the core's pre-choose
         # phases (turnover, alphabet, focal) on the presented frame, so choose() reads this
         # frame's state rather than the previous close's stale state.
+        _t2 = time.perf_counter()
         if self.agent is not None:
             before, _focal, _prepared = self.agent.prepare_step()
         else:
             before, _prepared = {}, False
+        _prepare = time.perf_counter() - _t2
+        _t3 = time.perf_counter()
         if before and _prepared and self.agent is not None:
             chosen, by = self.agent.choose(before)
         else:
@@ -140,6 +149,8 @@ class UnifiedGarcAgent:
         if chosen is not None:
             self._pending = (chosen, coord, by)
         tool, params = self._mod.GarcInterface.translate(chosen, coord, tools, width, height)
+        self.last_phases = {"present": _present, "close": _close,
+                            "prepare": _prepare, "choose": time.perf_counter() - _t3}
         self.turns += 1
         return {"tool": tool, "params": params,
                 "reason": {"key": chosen, "by": by,

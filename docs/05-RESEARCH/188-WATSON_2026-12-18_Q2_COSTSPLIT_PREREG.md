@@ -29,3 +29,16 @@ SYNTHETIC GATE: U12 red-first (no last_phases) then green.
 REFUTER: as in DECIDES. This profile settles no capability claim; it buys
 the instrument the next design is aimed by.
 Goal slot: plumbing-freedom.
+
+OUTCOME (this commit): U12 red-first (AttributeError) then green; targeted
+tests + ruff green. Live profile pilot work_unified_20261218_185037
+(stride-4 panel, timers on): turn1 8.47s {present 1.78, close 0, prepare
+6.06, choose 0.04}; turn2 40.31s {present 0.03, close 21.70, prepare 18.42,
+choose 0.16}; turn3 284.03s {present 0.03, close 283.46, prepare 0.31,
+choose 0.23}. DECIDES met: >=3 turns, timers every turn, dominant phase on
+the slowest turn = close at 99.8% (>=50%). PROFILE COMPLETE. The slow turn's
+seconds are in the CLOSE step (agent.step: perceive/decompose/settle over
+the presented frame), not prepare/choose/present. Next design room aims at
+the close step's internals (decompose vs settle split is the next profile
+grain if needed). Timers adopted as diagnostic instrumentation (nothing in
+the agent reads last_phases; consumer = pilot print + this record).

@@ -113,6 +113,15 @@ def main() -> int:
     before2, _focal2, ok2 = r2.agent.prepare_step()
     assert ok2 and before2 and r2.agent.slots, (ok2, r2.agent.slots[:4])          # U9
 
+    # U12: the runner records per-phase seconds each turn (WATSON 188 cost-split
+    # profile; diagnostic only -- nothing in the agent reads last_phases)
+    r4 = garc_factory.make_garc_agent(actions=ACTIONS, screen_reader=lambda _rgb: "")
+    r4.turn(obs(screen()))
+    r4.turn(obs(screen(shift=4), elapsed=1.2))
+    phases = r4.last_phases
+    assert set(phases) == {"present", "close", "prepare", "choose"}, phases      # U12
+    assert all(isinstance(v, float) and v >= 0 for v in phases.values()), phases  # U12
+
     for rel in ("garc_factory.py", "garc_world.py"):                           # U5
         with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
             text = fh.read()
