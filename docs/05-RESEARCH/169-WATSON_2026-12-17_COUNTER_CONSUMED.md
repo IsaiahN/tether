@@ -573,3 +573,32 @@ discards as #6):
   their remaining disagreement; (4) pricing descriptive, actions counted (73/49),
   never summed; (5) repetition flagged -- family pattern is the finding. Extended
   checks clean: tape never read as unified transfer, no prestige.
+
+BETWEEN-LOOP AUDIT #16 (run work_20261219_094944, HEAD eb3c0e43, banked by the pipeline
+queue-loop tick, 2026-12-19; from the run record only. PATH: legacy PixelAgent scheduled
+tape, MODE=specified. Instruments: ledger (COMPLETE, 61 = offline_track 61), receipts;
+discards as #6):
+  1. Start vs now: vs #15 (73 turns, counter max 11, Space 41/22/11 dominant, ArrowLeft
+     2/1/0): this run 61 turns, counter max 11, ArrowLeft 35/19/3 dominant, Space 9/3/1 --
+     ArrowLeft family again (second consecutive), ceiling 11 unchanged.
+  2. Traction held: starter reproduced (Space first press); credited 23/49 tape-grade;
+     scored positives 5 (dscore 49 rows). Refused: ArrowDown credit (1 try, 0 -- ninth
+     consecutive run).
+  3. Open, with closers and goal slots: episode identity across three families
+     (Q4 variance, plumbing-freedom; closer: game-selection record + methods state at
+     run start -- families now AU x7, AL x2, Space x1 by stamp order); track affordance
+     ArrowLeft 23/43 vs receipts tried 35 instrument disagreement persists
+     (plumbing-freedom); -50 semantics from #6 (NO-SLOT, attached Q3, still open).
+  4. Aggregate, unmerged: three episode families; receipts constant 49; instruments
+     agree on turns (61=61) under single-flight.
+  5. Status: MUST-REMAIN-TRUE -- starter channel reproduces (16 runs). POSSIBLY-TRUE
+     -- episode rotation among >=3 families. EXCLUDED -- single-episode determinism.
+  6. Rooms: Q4 variance with three-family case table (plumbing-freedom); Q2
+     slow-turn-guaranteed panel design (plumbing-freedom, WATSON 200 outcome -- next
+     by queue order); junction mechanical guard (plumbing-freedom, exported);
+     Q3 rise attribution (library-leverage).
+  Five failures: (1) no closure renamed -- families banked as cases; (2) anchor
+  matched -- tape record only; (3) no inert term -- instrument disagreement named;
+  (4) pricing descriptive, actions counted (61/49), never summed; (5) repetition
+  flagged -- family pattern is the finding. Extended checks clean: tape never read as
+  unified transfer, no prestige.
