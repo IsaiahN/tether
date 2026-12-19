@@ -385,6 +385,36 @@ tape, MODE=specified. Instruments: ledger (COMPLETE this run), receipts, offline
   (67/49), never summed; (5) repetition flagged -- determinism is the finding.
   Extended checks clean: tape never read as unified transfer, no prestige.
 
+BETWEEN-LOOP AUDIT #11 (run work_20261219_021942, HEAD eb3c0e43, banked by the pipeline
+queue-loop tick, 2026-12-19; from the run record only. PATH: legacy PixelAgent scheduled
+tape, MODE=specified. Instruments: ledger (COMPLETE, 72 = offline_track 72), receipts;
+discards as #6):
+  1. Start vs now: vs #10 (66 turns, ArrowUp credited 16): this run 72 turns, ArrowUp
+     credited 17 (flip back), all other per-key aggregates identical (Space 6/2/1,
+     ArrowLeft 7/3/2, ArrowRight 2/1/0, ArrowDown 1/0/0); counter max 53 both. Outcome
+     unchanged in structure.
+  2. Traction held: starter reproduced (Space first press); counter channel reproduced
+     (68 score rows, max 53); scored differentiation reproduced (ArrowUp 10, ArrowLeft
+     2, Space 1). Refused: ArrowDown credit (1 try, 0 -- sixth consecutive run).
+  3. Open, with closers and goal slots: credited-flip oscillation 16<->17 across
+     #9/#10/#11 (Q4 variance, plumbing-freedom; closer per #5: vary timing vs carry,
+     hold other); -50 semantics from #6 (NO-SLOT, attached Q3, still open); ArrowDown
+     n=1 (NO-SLOT, attached Q4); junction mechanical guard still owed
+     (plumbing-freedom -- single-flight honored 3 consecutive runs procedurally:
+     #9, #10, #11 ledgers complete and agreeing).
+  4. Aggregate, unmerged: identical aggregates x6 runs with one credited flip
+     oscillating; instruments agree under single-flight three runs running.
+  5. Status: MUST-REMAIN-TRUE -- deterministic aggregates (6 runs); counter max mode
+     53. POSSIBLY-TRUE -- flip is a timing branch (Q4). EXCLUDED -- monotonic trend;
+     behaviour change this run beyond the flip oscillation.
+  6. Rooms: Q2 MINT-scope internals design (plumbing-freedom, WATSON 194 outcome --
+     next by queue order); junction mechanical guard (plumbing-freedom, exported);
+     Q3 rise attribution (library-leverage); Q4 variance (plumbing-freedom).
+  Five failures: (1) no closure renamed -- flip banked as variance; (2) anchor matched
+  -- tape record only; (3) no inert term -- instruments named; (4) pricing descriptive,
+  actions counted (72/49), never summed; (5) repetition flagged -- determinism is the
+  finding. Extended checks clean: tape never read as unified transfer, no prestige.
+
 BETWEEN-LOOP AUDIT #10 (run work_20261219_004942, HEAD eb3c0e43, banked by the pipeline
 queue-loop tick, 2026-12-19; from the run record only. PATH: legacy PixelAgent scheduled
 tape, MODE=specified. Instruments: ledger (COMPLETE, 66 turns = offline_track 66),
