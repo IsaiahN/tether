@@ -602,3 +602,34 @@ discards as #6):
   (4) pricing descriptive, actions counted (61/49), never summed; (5) repetition
   flagged -- family pattern is the finding. Extended checks clean: tape never read as
   unified transfer, no prestige.
+
+BETWEEN-LOOP AUDIT #17 (run work_20261219_111942, HEAD eb3c0e43, banked by the pipeline
+queue-loop tick, 2026-12-19; from the run record only. PATH: legacy PixelAgent scheduled
+tape, MODE=specified. Instruments: ledger (COMPLETE, 70 = offline_track 70), receipts;
+discards as #6):
+  1. Start vs now: vs #16 (61 turns, counter max 11, ArrowLeft 35/19/3 dominant): this
+     run 70 turns, counter max 53, ArrowUp 33/17/10 dominant again, ArrowLeft 7/3/2 --
+     ArrowUp family restored; outcome reverted to the #6-#12 family structure.
+  2. Traction held: starter reproduced (Space first press); counter channel reproduced
+     (66 score rows, max 53); scored differentiation reproduced (ArrowUp 10, ArrowLeft
+     2, Space 1). Refused: ArrowDown credit (1 try, 0 -- tenth consecutive run).
+  3. Open, with closers and goal slots: episode identity across three families now
+     AU x8 / AL x2 / Space x1 by stamp order (Q4 variance, plumbing-freedom; closer:
+     game-selection record + methods state at run start); track affordance ArrowUp
+     29/50 vs receipts tried 33 instrument disagreement persists (plumbing-freedom);
+     -50 semantics from #6 (NO-SLOT, attached Q3, still open); ArrowDown n=1
+     (NO-SLOT, attached Q4).
+  4. Aggregate, unmerged: family rotation AU->AL->Space->AL->AU across last five
+     runs; receipts constant 49; instruments agree on turns (70=70) under single-flight.
+  5. Status: MUST-REMAIN-TRUE -- starter channel reproduces (17 runs). POSSIBLY-TRUE
+     -- episode rotation among >=3 families. EXCLUDED -- single-episode determinism;
+     behaviour change claims beyond family assignment (unmeasured closer above).
+  6. Rooms: Q4 variance with three-family case table (plumbing-freedom); Q2
+     per-fit scoring-cost design (plumbing-freedom, WATSON 201 outcome -- next by
+     queue order); junction mechanical guard (plumbing-freedom, exported);
+     Q3 rise attribution (library-leverage).
+  Five failures: (1) no closure renamed -- families banked as cases; (2) anchor
+  matched -- tape record only; (3) no inert term -- instrument disagreement named;
+  (4) pricing descriptive, actions counted (70/49), never summed; (5) repetition
+  flagged -- family rotation is the finding. Extended checks clean: tape never read as
+  unified transfer, no prestige.
