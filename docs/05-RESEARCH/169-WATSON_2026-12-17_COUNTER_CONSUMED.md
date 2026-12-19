@@ -475,3 +475,36 @@ receipts, offline_track; discards as #6):
   run; (4) pricing descriptive, actions counted (66/49), never summed; (5) repetition
   flagged -- determinism is the finding. Extended checks clean: tape never read as
   unified transfer, no prestige.
+
+BETWEEN-LOOP AUDIT #13 (run work_20261219_051942, HEAD eb3c0e43, banked by the pipeline
+queue-loop tick, 2026-12-19; appended at file end -- audits #10/#11/#12 above are out of
+chronological order in this doc from anchor appends, content complete. From the run record
+only. PATH: legacy PixelAgent scheduled tape, MODE=specified. Instruments: ledger
+(COMPLETE, 73 = offline_track 73), receipts (49 presses), offline_track carried-methods):
+  1. Start vs now: vs #12 (72 turns, counter max 53, ArrowUp 33/17/10, ArrowLeft 7/3/2):
+     this run 73 turns, counter max 11, ArrowUp 4/1/1, ArrowLeft 33/15/4, Space 9/3/1 --
+     pick distribution inverted and counter ceiling collapsed; outcome widened/changed.
+  2. Traction held: starter reproduced (Space first press, and starter=Space again on
+     final ledger row); credited 20/49 tape-grade; scored positives only 6 (dscore
+     49 rows). Refused: ArrowUp scored dominance from #6-#12 (1 here); counter-max-53
+     mode (11 here).
+  3. Open, with closers and goal slots: episode-identity cause of the inversion --
+     harness game selection vs methods-carry rank flip (Q4 variance, plumbing-freedom;
+     closer: game-selection record + methods file state at run start, vary/hold);
+     track affordance ArrowLeft 23/53 vs receipts tried 33 instrument disagreement
+     (plumbing-freedom); -50 semantics from #6 (NO-SLOT, attached Q3, still open);
+     ArrowDown n=1 (NO-SLOT, attached Q4).
+  4. Aggregate, unmerged: pick inversion AU->AL; ceiling 53->11; receipts constant 49;
+     instruments agree on turns (73=73) under single-flight.
+  5. Status: MUST-REMAIN-TRUE -- starter channel reproduces (13 runs). POSSIBLY-TRUE
+     -- episode rotation explains inversion+ceiling (closer above). EXCLUDED --
+     deterministic-forever aggregates (this run breaks the 7-run pattern); monotonic
+     trend.
+  6. Rooms: Q4 variance with discriminating case (plumbing-freedom); Q2 library-fit
+     walk design (plumbing-freedom, WATSON 196 outcome -- next by queue order);
+     junction mechanical guard (plumbing-freedom, exported); Q3 (library-leverage).
+  Five failures: (1) no closure renamed -- inversion banked as variance case;
+  (2) anchor matched -- tape record only; (3) no inert term -- instruments named per
+  table incl. their disagreement; (4) pricing descriptive, actions counted (73/49),
+  never summed; (5) repetition flagged -- determinism pattern broken, flagged not
+  smoothed. Extended checks clean: tape never read as unified transfer, no prestige.
