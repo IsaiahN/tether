@@ -235,3 +235,40 @@ BETWEEN-LOOP AUDIT #5 (run work_20261218_060000, banked by the pipeline queue lo
   matched -- behaviour record only; (3) no inert term -- receipt fields named; (4) pricing
   descriptive in bits, actions counted (71/49), never summed; (5) repetition flagged --
   channels are stability, the swap is the finding.
+
+BETWEEN-LOOP AUDIT #6 (run work_20261218_184942, HEAD eb3c0e43, banked by the pipeline
+queue-loop tick, 2026-12-18; from the run record only. PATH: legacy PixelAgent scheduled
+tape, MODE=specified. Instruments: receipts/affordance table (discards unified Gamma
+state), dscore (discards rise source -- Q3), offline_track.csv (discards within-run
+sequence; its turn count 70 disagrees with ledger turns 58 -- open face below)):
+  1. Start vs now: previous audited run 060000 was 71 turns, counter max 53, ArrowLeft
+     7/3/2, ArrowRight 2/1/0, ArrowUp credited 16; this run is 58 ledger turns (70 by
+     offline_track), counter max 53, ArrowLeft 7/3/2, ArrowRight 2/1/0 (identical rows),
+     ArrowUp 33/17/10. Outcome unchanged in max and scored structure.
+  2. Traction held: starter reproduced (Space first press; Space 6/2/1); counter channel
+     reproduced (54 score rows, dscore 45 rows with 13 positive); scored differentiation
+     reproduced (ArrowUp 10, ArrowLeft 2, Space 1). Refused: ArrowDown (1 try, 0 credit).
+  3. Open, with closers and goal slots: divergence source timing vs carry drift (Q4,
+     plumbing-freedom; closer per WATSON 169 #5); rise attribution incl. ArrowRight
+     credited-but-never-scored (Q3, library-leverage; previous-interval baseline,
+     synthetic first); final-turn dscore -50 semantics -- counter fell 50 on the last
+     press (NO-SLOT stray: queue attaches or exports); ledger-58 vs offline_track-70
+     turn-count instrument mismatch (plumbing-freedom; closer: name which instrument
+     counts gateway turns vs ledger rows); ArrowDown abandonment after n=1 (NO-SLOT).
+  4. Aggregate, unmerged: ArrowUp pick dominance (33/49 presses, 10 scored in both this
+     and audit #5 readings); final-turn -50; instrument turn-count mismatch; divergence
+     source; rise attribution.
+  5. Status: MUST-REMAIN-TRUE -- starter/counter channels reproduce (10 runs incl.
+     manual); counter max mode 53 across audited runs. POSSIBLY-TRUE -- divergence is a
+     timing branch or carry-drift rank flip. EXCLUDED -- ArrowLeft/ArrowRight scored
+     stability as individual facts (swap history #3-#5); monotonic outcome trend.
+  6. Rooms: Q4 variance (plumbing-freedom, queued); Q3 rise attribution
+     (library-leverage, queued); -50 semantics + ArrowDown abandonment (NO-SLOT strays
+     for the queue to attach or export). Next room by queue order remains Q2: close-step
+     internals profile (plumbing-freedom, WATSON 188 outcome).
+  Five failures: (1) no closure renamed -- identical Arrow rows banked, no reach counted;
+  (2) anchor matched -- tape behaviour only, never unified capability; (3) no inert term
+  -- receipt fields named per instrument; (4) pricing descriptive, actions counted
+  (58/49), never summed; (5) repetition flagged -- reproduced channels are stability,
+  the identical-rows/variance pattern is the finding. Extended checks: no tape read as
+  live transfer, no prestige read as traction, instruments named with discards above.
