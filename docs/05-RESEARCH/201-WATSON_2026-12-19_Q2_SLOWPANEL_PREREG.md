@@ -31,3 +31,19 @@ EXECUTES CHECK: _cl_left calls per fit on synthetic step vs candidates
 retrieved (same-fit population) at implementation.
 REFUTER: as in DECIDES. 30-turn WATSON 180 gate remains the later settle.
 Goal slot: plumbing-freedom (+ library-leverage).
+
+OUTCOME (this commit): REFUTER FIRED on clause (b) — cap inert at K=64.
+Clause (a) passed again (U14 red-first green, full suite + ruff green with
+cap on). Guaranteed panel attempt 1 (NB_TRAIN_S=300, single-flight held):
+work_unified_20261219_112436 — slow turn GUARANTEED and occurred: turn3
+close 312.51s, lookup_unit 4314 calls/209.101s (vs 192.252s baseline —
+not halved, slightly up; game-state variance across pilots declared).
+fit_pool_cut rows in pilot ledger: 0 — the cap never bound because
+per-fit _cl_left counts sit below 64 naturally (best-bound declines most
+candidates before _cl_left, tether.py:19209-19216). The cost is 4314
+distinct fits x tens of _cl_left evals each, not deep pools per fit.
+DECIDES required AND: (a) pass, (b) fail -> refuter. Cap REVERTED
+unadopted; tree clean at HEAD + this record. Next design must cut work
+per distinct fit (candidate scoring cost itself: _cl_left over history,
+or retrieve() ordering quality so fewer candidates are judged), measured
+on this guaranteed panel. Seat-script variant retains timers/counters.
