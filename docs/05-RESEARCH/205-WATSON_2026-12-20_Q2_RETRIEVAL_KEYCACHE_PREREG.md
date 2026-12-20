@@ -33,3 +33,20 @@ EXECUTES CHECK at implementation: key_of calls on a synthetic step vs
 library size x fits population (same-site ratio reported).
 REFUTER: as in DECIDES. No capability claim settled by caching.
 Goal slot: plumbing-freedom (+ library-leverage: same library, cheaper asks).
+
+OUTCOME (this commit): REFUTED on clause (b). Clause (a) passed after one
+real regression was found and repaired: id(term) alone as cache key let the
+GC recycle ids and gave a stale key (test_world2d red: 5 vs 8 names; clean
+tree was green), fixed by holding the term reference and checking identity;
+suite then green and a targeted check showed byte-identical retrieve order
+with hits/misses 2/2 across a library change. Live guaranteed panel
+work_unified_20261219_213629 (NB_TRAIN_S=300, single-flight held): slow turn
+occurred (close 377.95s), lookup_unit 4314 calls/250.244s — ROSE vs 192.252s
+baseline, not halved. The memo cannot explain the cost: each of the 4314
+fits sees a DIFFERENT gap (slot/hist/epoch), and key_of on library terms is
+cheap relative to what dominates lookup_unit. Cache REVERTED unadopted;
+tree clean at HEAD + this record. Next room: instrument the remaining
+library_fit candidate loop by stack sampling at line grain (the judge's
+inline _may_bind/_head_accepts/fits/best-bound path), not by method wrappers
+that have already ruled out every named sub-site. Seat-script variant
+retains wrappers; repo unchanged.
