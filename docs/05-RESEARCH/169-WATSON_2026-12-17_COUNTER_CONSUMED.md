@@ -665,3 +665,40 @@ discards as #6):
   named; (4) pricing descriptive, actions counted (71/49), never summed; (5) repetition
   flagged -- family+flip are the finding. Extended checks clean: tape never read as
   unified transfer, no prestige.
+
+BETWEEN-LOOP AUDIT #19 (run work_20261219_171942, HEAD eb3c0e43, banked by the pipeline
+queue-loop tick, 2026-12-20; from the run record only. PATH: legacy PixelAgent scheduled
+tape, MODE=specified. Instruments: ledger (COMPLETE, 73 = offline_track 73), receipts;
+discards as #6. THREE runs appeared since #18 (141942, 154942, 171942); one-bank rule
+banks the latest here; the two earlier runs' aggregate numbers are named below so
+subsequent ticks can bank them without re-reading the record):
+  1. Start vs now: earlier-unbanked: 141942 70 turns/49 presses/23 credited, score
+     max 53, dscore positives 13, tried Space 6/ArrowLeft 7/ArrowRight 2/ArrowUp
+     33/ArrowDown 1; 154942 72/49/23, same max/positives/tries. This run (171942):
+     73 turns/49 presses/23 credited, score rows 69 max 53, dscore 45 rows/13
+     positive, same per-key tries; ArrowUp credited 17 (was 18 in #18, flip back).
+     Outcome unchanged in structure across all three.
+  2. Traction held: starter reproduced (Space first press in each); counter channel
+     reproduced (max 53 each); scored differentiation reproduced (ArrowUp 10,
+     ArrowLeft 2, Space 1 each). Refused: ArrowDown credit (1 try, 0 -- 12th-14th
+     consecutive runs).
+  3. Open, with closers and goal slots: episode identity with AU now x12 / AL x2 /
+     Space x1 by stamp order (Q4 variance, plumbing-freedom; closer: game-selection
+     record + methods state at run start); track affordance ArrowUp 31/53 vs
+     receipts tried 33 disagreement persists (plumbing-freedom); credited flip
+     18->17 (Q4 variance, same closer); -50 semantics from #6 (NO-SLOT, attached
+     Q3, still open); ArrowDown n=1 (NO-SLOT, attached Q4).
+  4. Aggregate, unmerged: AU family x3 consecutive (141942/154942/171942) after
+     #18's AU x2; receipts constant 49; instruments agree on turns under single-flight.
+  5. Status: MUST-REMAIN-TRUE -- starter channel reproduces (21 runs incl. the three
+     unbanked). POSSIBLY-TRUE -- credited flip is a timing branch (Q4). EXCLUDED --
+     single-episode determinism; behaviour change beyond family+flip assignment.
+  6. Rooms: Q4 variance with AU case table (plumbing-freedom); Q2 per-fit scoring-cost
+     design (plumbing-freedom, WATSON 201 outcome -- next by queue order); junction
+     mechanical guard (plumbing-freedom, exported); Q3 rise attribution
+     (library-leverage).
+  Five failures: (1) no closure renamed -- flips banked as variance, no reach counted;
+  (2) anchor matched -- tape record only; (3) no inert term -- instrument disagreement
+  named; (4) pricing descriptive, actions counted (73/49), never summed; (5) repetition
+  flagged -- family+flip are the finding. Extended checks clean: tape never read as
+  unified transfer, no prestige.
