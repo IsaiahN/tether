@@ -733,3 +733,34 @@ discards as #6):
   descriptive, actions counted (70/49), never summed; (5) repetition flagged --
   AU stability is the finding. Extended checks clean: tape never read as unified
   transfer, no prestige.
+
+BETWEEN-LOOP AUDIT #21 (run work_20261219_201942, HEAD eb3c0e43, banked by the pipeline
+queue-loop tick, 2026-12-20; from the run record only. PATH: legacy PixelAgent scheduled
+tape, MODE=specified. Instruments: ledger (COMPLETE, 71 = offline_track 71), receipts;
+discards as #6):
+  1. Start vs now: vs #20 (70 turns, counter max 53, ArrowUp credited 17): this run
+     71 turns, counter max 53, ArrowUp credited 17 (stable), all other per-key
+     aggregates identical (Space 6/2/1, ArrowLeft 7/3/2, ArrowRight 2/1/0,
+     ArrowDown 1/0/0). Outcome unchanged; AU family fifth consecutive run.
+  2. Traction held: starter reproduced (Space first press); counter channel reproduced
+     (67 score rows, max 53); scored differentiation reproduced (ArrowUp 10, ArrowLeft
+     2, Space 1). Refused: ArrowDown credit (1 try, 0 -- 13th consecutive run).
+  3. Open, with closers and goal slots: episode identity with AU now x14 / AL x2 /
+     Space x1 by stamp order (Q4 variance, plumbing-freedom; closer: game-selection
+     record + methods state at run start); track affordance ArrowUp 30/51 vs receipts
+     tried 33 instrument disagreement persists (plumbing-freedom); -50 semantics from
+     #6 (NO-SLOT, attached Q3, still open); ArrowDown n=1 (NO-SLOT, attached Q4).
+  4. Aggregate, unmerged: AU family x5 consecutive; receipts constant 49; instruments
+     agree on turns (71=71) under single-flight.
+  5. Status: MUST-REMAIN-TRUE -- starter channel reproduces (23 runs incl. unbanked).
+     POSSIBLY-TRUE -- episode rotation among >=3 families. EXCLUDED -- single-episode
+     determinism (already #13); behaviour change beyond family assignment.
+  6. Rooms: Q4 variance with AU case table (plumbing-freedom); Q2 retrieval key-cache
+     implementation (plumbing-freedom, WATSON 205 pre-reg -- next by queue order);
+     junction mechanical guard (plumbing-freedom, exported); Q3 rise attribution
+     (library-leverage).
+  Five failures: (1) no closure renamed -- family banked as case; (2) anchor matched --
+  tape record only; (3) no inert term -- instrument disagreement named; (4) pricing
+  descriptive, actions counted (71/49), never summed; (5) repetition flagged --
+  AU stability is the finding. Extended checks clean: tape never read as unified
+  transfer, no prestige.
