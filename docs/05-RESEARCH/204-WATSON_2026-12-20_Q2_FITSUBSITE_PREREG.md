@@ -29,3 +29,19 @@ closes; existing variant timers/census wrappers print per turn.
 EXECUTES CHECK: wrapper counts per sub-site on a synthetic step vs calls
 made by one fit (same-fit population; ratios reported).
 Goal slot: plumbing-freedom (+ library-leverage).
+
+OUTCOME (this commit): DIFFUSE branch banked — DECIDES failed; all named
+sub-sites are cheap. Guaranteed pilot work_unified_20261219_195129
+(NB_TRAIN_S=300, single-flight held): slow turn occurred (turn3 close
+320.74s, lookup_unit 4314 calls/217.478s). fitsites on that turn:
+_residual_obs 8628 calls/0.194s, _guards 4314/0.065s, _rebindings and
+_bits never fired under their Agent-method wrappers (0 rows — they are
+likely module-level functions or inlined, not Agent methods; wrapper
+placement was wrong for those two, so their cost is UNMEASURED, not zero).
+Named sub-sites total ~0.26s = 0.1% of lookup seconds: none reaches the
+50% clause. clcensus again 4314 calls/0 repeats/0.212s. Next room: sample
+stack frames inside _library_fit/_lookup_unit's candidate loop itself
+(where the ~217s actually sits — inline judge logic, _may_bind/_head_accepts,
+fits(), and candidate scoring), or fix wrapper placement for module-level
+_bits/_rebindings first. Seat-script variant retains timers; repo tree
+unchanged by this measurement.
