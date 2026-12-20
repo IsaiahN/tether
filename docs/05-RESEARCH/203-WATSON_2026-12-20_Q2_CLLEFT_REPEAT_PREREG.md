@@ -31,3 +31,21 @@ a 312.51s close), single-flight, existing timers in variant.
 EXECUTES CHECK: wrapper counts every _cl_left call on a synthetic step vs
 the number of candidates judged that fit (same-site population).
 Goal slot: plumbing-freedom (+ library-leverage).
+
+OUTCOME (this commit): DIFFUSE branch banked — DECIDES clause failed, and
+the census relocated the cost. Guaranteed pilot work_unified_20261219_182230
+(NB_TRAIN_S=300, single-flight held; first attempt 182118 failed at the
+notebook wrapper print, seat-script fix only — no core change): slow turn
+occurred (turn3 close 303.36s, lookup_unit 4314 calls/203.63s). Census on
+that turn: _cl_left calls 4314, distinct keys (cand,slot,histlen) 4314,
+repeats 0, repeat seconds 0, TOTAL _cl_left seconds 0.204 — i.e. ~0.05%
+of lookup seconds. DECIDES required >=50% repeats AND >=50% of _cl_left
+seconds in repeats: both refuted. No per-candidate-left memo warranted.
+Reading: _cl_left is cheap; the 203s inside lookup_unit sits elsewhere in
+_library_fit's judge path — candidate rebindings, guard/residual
+observation, _bits, and best-bound comparisons (tether.py:19209-19224),
+with the earlier pool-cap work showing 4314 distinct fits and ledger
+records ruled out (WATSON 196/201). Next room: per-sub-site timers inside
+_library_fit (_rebindings, _guards/_residual_obs, _bits, _cl_left-check)
+on the same guaranteed panel. Seat-script variant retains census wrapper;
+repo tree unchanged by this measurement.
