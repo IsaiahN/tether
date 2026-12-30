@@ -100,8 +100,6 @@ mechanism behind groupthink and hype cascades as well as the
 automated case. Agreement counts
 only when the errors are independent given the truth, or when both
 are measured against something fixed that neither can talk round.
-A market does not count as that fixed thing, because a market moves
-when its participants push it.
 
 Technical: anchor Y exogenous and frame-invariant; errors
 independent given the parameter; a shared source collapses the

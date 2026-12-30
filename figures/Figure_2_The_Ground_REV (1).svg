@@ -59,7 +59,7 @@
   <text x="960" y="390" font-size="19" fill="#666666" text-anchor="middle">ONE EVIDENCE POOL</text>
   <g stroke="#222222" stroke-width="3.5">
     <line x1="862" y1="562" x2="844" y2="512" marker-end="url(#arr)"/>
-    <line x1="1058" y1="562" x2="1076" y2="512" marker-end="url(#arr)"/>
+    <line x1="1058" y1="562" x2="1076" y2="512" marker-end="url(#arr)"/><line x1="852" y1="512" x2="868" y2="560" marker-end="url(#arr)"/><line x1="1086" y1="512" x2="1070" y2="560" marker-end="url(#arr)"/>
   </g>
   <use href="#person" transform="translate(840,478) scale(1.6)"/>
   <use href="#computer" transform="translate(1080,478) scale(1.6)"/>
@@ -79,11 +79,11 @@
   <text x="1570" y="334" font-size="29" font-weight="bold" fill="#4A3728" text-anchor="middle">a fixed outside fact</text>
   <text x="1570" y="370" font-size="21" fill="#14663f" text-anchor="middle">verifiable, testable truth</text>
   <g stroke="#222222" stroke-width="3.5">
-    <line x1="1418" y1="524" x2="1436" y2="572" marker-end="url(#arr)"/>
-    <line x1="1722" y1="524" x2="1704" y2="572" marker-end="url(#arr)"/>
+    <line x1="1436" y1="572" x2="1418" y2="526" marker-end="url(#arr)"/>
+    <line x1="1704" y1="572" x2="1722" y2="526" marker-end="url(#arr)"/><circle cx="1427" cy="548" r="17" fill="#d64541"/><text x="1427" y="557" font-size="24" fill="#ffffff" font-weight="bold" text-anchor="middle">×</text><circle cx="1713" cy="548" r="17" fill="#14663f"/><text x="1713" y="557" font-size="24" fill="#ffffff" font-weight="bold" text-anchor="middle">✓</text>
   </g>
-  <use href="#computer" transform="translate(1410,480) scale(1.6)"/>
-  <use href="#person" transform="translate(1730,480) scale(1.6)"/>
+  <use href="#person" transform="translate(1410,480) scale(1.6)"/>
+  <use href="#computer" transform="translate(1730,480) scale(1.6)"/>
   <g font-size="24" font-weight="bold" fill="#0E7C86" text-anchor="middle">
     <text x="1410" y="414">A</text><text x="1730" y="414">B</text>
   </g>
@@ -100,7 +100,7 @@
 
   <circle cx="112" cy="272" r="26" fill="#0e7c86"/><text x="112" y="282" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text><circle cx="722" cy="272" r="26" fill="#0e7c86"/><text x="722" y="282" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text><circle cx="1332" cy="272" r="26" fill="#0e7c86"/><text x="1332" y="282" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
   <rect x="80" y="840" width="1760" height="190" rx="16" fill="#4A3728"/>
-  <text x="110" y="882" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>People, a group, a person with a chatbot, or agents checking only each other can drift together and all be wrong. Markets move when pushed, so they do not count.</tspan></text>
+  <text x="110" y="882" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>People, a group, a person with a chatbot, or agents checking only each other can drift together and all be wrong.</tspan></text>
   <text x="110" y="920" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>The same reading can come from different sources, so the test must tell them apart and beat what the room already knows.</tspan></text>
   <text x="110" y="958" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>Anchor Y exogenous and frame-invariant; e_A independent of e_B given theta; shared source S gives N_eff ~ 1 (Kish design effect).</tspan></text>
   <text x="110" y="996" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>Valence: correlation serves conventions, not verdicts; shared-history drift (Bartlett); beat the informed baseline. Collapse is this loop, whoever is in it.</tspan></text>
