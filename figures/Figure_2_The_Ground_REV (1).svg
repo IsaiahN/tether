@@ -58,7 +58,7 @@
   <rect x="740" y="422" width="440" height="224" fill="none" stroke="#888888" stroke-width="2.5" stroke-dasharray="10 8"/>
   <text x="960" y="390" font-size="19" fill="#666666" text-anchor="middle">ONE EVIDENCE POOL</text>
   <g stroke="#222222" stroke-width="3.5">
-    <line x1="856" y1="554" x2="844" y2="518" marker-end="url(#arr)"/><line x1="1074" y1="554" x2="1086" y2="518" marker-end="url(#arr)"/><line x1="840" y1="518" x2="850" y2="548" marker-end="url(#arr)"/><line x1="1096" y1="518" x2="1086" y2="548" marker-end="url(#arr)"/>
+    <line x1="856" y1="562" x2="844" y2="514" marker-start="url(#arr)" marker-end="url(#arr)"/><line x1="1074" y1="562" x2="1086" y2="514" marker-start="url(#arr)" marker-end="url(#arr)"/>
   </g>
   <use href="#person" transform="translate(840,478) scale(1.6)"/>
   <use href="#computer" transform="translate(1080,478) scale(1.6)"/>

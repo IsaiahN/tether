@@ -42,8 +42,8 @@ stripped 319e4d098bfa48d8d2cbd75d6b0b5943285c4f7e95589c4ced2c333b6f5f9614
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original f9cc9c9a8172f8dd483e5bf393faeca612a60b60bce8bd44a0cf09701f4ddb72  
-stripped f9cc9c9a8172f8dd483e5bf393faeca612a60b60bce8bd44a0cf09701f4ddb72
+original 013672f5a9d3200f604cc42230ccf8713984b559e8f1e1616a136959839ee967  
+stripped 013672f5a9d3200f604cc42230ccf8713984b559e8f1e1616a136959839ee967
 
 ```
   1  FIGURE 2 | THE GROUND
