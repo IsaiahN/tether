@@ -8,8 +8,8 @@ with the C2PA provenance block removed (the reviewer's upload).
 
 ## Fig 1 -- Figure_1_The_Agent_REV3.svg
 
-original 3661e8da1ddbd3bd6f24068db6ac25cefbc213c2e74f326e4c792cf28ae2519f  
-stripped 3661e8da1ddbd3bd6f24068db6ac25cefbc213c2e74f326e4c792cf28ae2519f
+original 9e4dffd11b33423512b8a83d5b1276bf8a39490838d703b1f1bba38500a62b19  
+stripped 9e4dffd11b33423512b8a83d5b1276bf8a39490838d703b1f1bba38500a62b19
 
 ```
   1  FIGURE 1 | THE AGENT LOOP
@@ -33,7 +33,7 @@ stripped 3661e8da1ddbd3bd6f24068db6ac25cefbc213c2e74f326e4c792cf28ae2519f
  19  Add a new part
  20  only if description length falls
  21  PLAIN TERMS   Keep each thing's error separate, or one bad thing hides in the average.
- 22  PLAIN TERMS   Only add a new part if it is useful, reachable, new, and makes the whole story shorter.
+ 22  PLAIN TERMS   Only add a new part if useful, reachable, new, and it shortens the whole story: a seed grows in the room it lands in.
  23  TECHNICAL   r_i per slot s, unaggregated; ROUTE sorts transferred/novel/broken/refuted. Internal quantities (coverage, compression) are not evidence.
  24  TECHNICAL   Admission iff support × reachability × novelty, and |f| + left(R,f) below |R| (MDL); sought shape bound as term, not preference.
  25  1 / 14
@@ -42,8 +42,8 @@ stripped 3661e8da1ddbd3bd6f24068db6ac25cefbc213c2e74f326e4c792cf28ae2519f
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original d5c7da33052b1199cf3869633400e307a29447d25d865a2e5eafd6477f7fb2a5  
-stripped d5c7da33052b1199cf3869633400e307a29447d25d865a2e5eafd6477f7fb2a5
+original 12a80aa9ecc5082a3f94552004402a4453a8ed215c34c35896158a73eb610e07  
+stripped 12a80aa9ecc5082a3f94552004402a4453a8ed215c34c35896158a73eb610e07
 
 ```
   1  FIGURE 2 | THE GROUND
@@ -81,15 +81,15 @@ stripped d5c7da33052b1199cf3869633400e307a29447d25d865a2e5eafd6477f7fb2a5
  33  PLAIN TERMS   Two people checking only each other can drift together and both be wrong. Markets move when pushed, so they do not count.
  34  PLAIN TERMS   The same reading can come from different sources, so the test must tell them apart and beat what the room already knows.
  35  TECHNICAL   Anchor Y exogenous and frame-invariant; e_A independent of e_B given theta; shared source S gives N_eff ~ 1 (Kish design effect).
- 36  TECHNICAL   Valence: correlation serves conventions, disqualifies verdicts; drift toward shared history (Bartlett 1932); instruments must discriminate, beat baseline.
+ 36  TECHNICAL   Valence: correlation serves conventions, disqualifies verdicts; drift toward shared history (Bartlett 1932); instruments must discriminate and beat the informed baseline; drift without a ground is model collapse.
  37  2 / 14
  38  tether v4
 ```
 
 ## Fig 3 -- Figure_3_Dependency_Chain_REV.svg
 
-original 037d737b2f14a29ed85cff562bc11fb37ce32c82057babd6ee4efb11b8ee08a1  
-stripped 037d737b2f14a29ed85cff562bc11fb37ce32c82057babd6ee4efb11b8ee08a1
+original 44440f7f6dbce74b5cb0252ae4e88bb86243208d68a02ae109b33310357e1caa  
+stripped 44440f7f6dbce74b5cb0252ae4e88bb86243208d68a02ae109b33310357e1caa
 
 ```
   1  FIGURE 3 | THE DEPENDENCY CHAIN
@@ -121,7 +121,7 @@ stripped 037d737b2f14a29ed85cff562bc11fb37ce32c82057babd6ee4efb11b8ee08a1
  27  reached: measurable
  28  not reached: unassessable
  29  PLAIN TERMS   Fix the first missing step before improving the later ones. Work above a break cannot rescue the break.
- 30  PLAIN TERMS   A step that never receives its input cannot be tested. Find where the chain stops: measured or assumed, not guessed.
+ 30  PLAIN TERMS   A step that never receives its input cannot be tested. Find where the chain stops: measured or assumed, not guessed. The missing middle is where failures hide.
  31  TECHNICAL   If link k unreached, inputs to k+1..5 undefined; only a_{k-1} testable. Break locus is interpretive, not chain-intrinsic.
  32  TECHNICAL   Vocabulary: affordances (Gibson 1979); core knowledge (Spelke and Kinzler 2007). Middle links lack instruments, so failures persist undetected.
  33  3 / 14
@@ -161,8 +161,8 @@ stripped ecf250ba4139a9d82a2c0a34bd1a4c9752d94a723679c70122935227ef4ab30f
 
 ## Fig 5 -- Figure_5_The_Mint_Pipeline_REV.svg
 
-original fee47d3b62c068e40198d5232d463b44353db4483bf5e7e211d011456d078975  
-stripped fee47d3b62c068e40198d5232d463b44353db4483bf5e7e211d011456d078975
+original 3769cc2840c09e130119f0151d89d10704081fc86f75c8e847696d3ccb3d0934  
+stripped 3769cc2840c09e130119f0151d89d10704081fc86f75c8e847696d3ccb3d0934
 
 ```
   1  tether v4
@@ -196,7 +196,7 @@ stripped fee47d3b62c068e40198d5232d463b44353db4483bf5e7e211d011456d078975
  29  machinery firing is not the milestone
  30  PLAIN TERMS   only add a new idea if it explains a lot for how short it is.
  31  If it cannot be built from what you have, or you already have it, do not add it. A wrong idea shows by errors that never improve.
- 32  TECHNICAL   Guards are multiplicative: support (pre-search), reachability (in-search), novelty (post-search); any zero factor is inert.
+ 32  TECHNICAL   Guards multiply: support (pre-search), reachability (in-search), novelty (post-search); any zero is inert. Compression is not neutral: codes charge atoms plus bonds.
  33  Admission iff cost(term) + leftover below cost(gap) (MDL, Rissanen 1978); refuted kind pays the same bargain in reverse.
  34  Settled is necessary for composing over a term, not sufficient: library growth is not reach growth.
  35  Wrong term is enumerable by persistent non-trending residual; sought shape must be a bound term, not a preference.
@@ -205,8 +205,8 @@ stripped fee47d3b62c068e40198d5232d463b44353db4483bf5e7e211d011456d078975
 
 ## Fig 6 -- Figure_6_Closure_Reachability_REV.svg
 
-original 4d037fd822c2d9c46cd3df8890a43fc2b1df831bd7939d2362fbe53acc76225a  
-stripped 4d037fd822c2d9c46cd3df8890a43fc2b1df831bd7939d2362fbe53acc76225a
+original 6ba8c99dd6fb4a4d500d4638891b193a45a1ecf7ef97cb013c5936ba1f3f4338  
+stripped 6ba8c99dd6fb4a4d500d4638891b193a45a1ecf7ef97cb013c5936ba1f3f4338
 
 ```
   1  tether v4
@@ -226,7 +226,7 @@ stripped 4d037fd822c2d9c46cd3df8890a43fc2b1df831bd7939d2362fbe53acc76225a
  15  OUTWARD: cast the gap in effect terms, find the frame
  16  PLAIN TERMS   you cannot make a truly new building block by mixing old ones. You have to bring one in from outside.
  17  Sharpening your own tools and asking a neighbor are different jobs. Do not use one answer as the other.
- 18  TECHNICAL   Mint composes within closure(Gamma), adds no atom; IMPORT (provenance gate + shadow test) alone expands atoms and reach.
+ 18  TECHNICAL   Mint composes within closure(Gamma), adds no atom; IMPORT (provenance gate) alone expands atoms and reach. Inside, this is an inverse problem: many sources, one output.
  19  Novel = novel relative to atoms, not to the world. Record is monotone; reach is derived and falls on refutation.
  20  Inward: instrument adequacy (extend a worse instrument already returning signal). Outward: effect-term description to a differing frame.
  21  Fixed-reach search adds coverage only under independent searchers (N_eff decides); wrong atom priced above primitive derivation.
@@ -280,8 +280,8 @@ stripped 71646f18edfd2856158ad30f3b8f6cda24dd4c93b965f265a29fc944f7d67a18
 
 ## Fig 8 -- Figure_8_The_Union_Surplus.svg
 
-original 669c1aa625f93645803db3ae7d28be920cb100380dde187d13b293dabcc8c16f  
-stripped 669c1aa625f93645803db3ae7d28be920cb100380dde187d13b293dabcc8c16f
+original 012299a46fc149db1854ee7fcb96f344e8e653d18f1a3ddf082c28ad82dd2002  
+stripped 012299a46fc149db1854ee7fcb96f344e8e653d18f1a3ddf082c28ad82dd2002
 
 ```
   1  tether v4
@@ -312,7 +312,7 @@ stripped 669c1aa625f93645803db3ae7d28be920cb100380dde187d13b293dabcc8c16f
  26  2. the atom crosses back
  27  low overlap: B does not draw on A's evidence
  28  PLAIN TERMS   two people with the same books add nothing by meeting.
- 29  Two people with different books still need one specific problem to work on together. Not finding something may just mean hard to reach.
+ 29  Two people with different books still need one specific problem to work on together. A frame cannot certify itself from inside its own books.
  30  TECHNICAL   Closure composition is idempotent; self-certification bounded (Godel 1931, Tarski 1936, Chaitin 1974). Failed search proves no absence.
  31  Underivable-in-principle (import) differs from unreachable-at-budget (more search); remedies differ, wrong imports priced highest.
  32  Surplus requires differing closures plus described residual R: describe R in effect terms, locate predicting frame, import atom.
@@ -322,8 +322,8 @@ stripped 669c1aa625f93645803db3ae7d28be920cb100380dde187d13b293dabcc8c16f
 
 ## Fig 9 -- Figure_9_Leave_Arrive_Search.svg
 
-original c1e6b685dbb1565e2d9ff7e265c5a6a79405e696a96830d723221f5af0af4c59  
-stripped c1e6b685dbb1565e2d9ff7e265c5a6a79405e696a96830d723221f5af0af4c59
+original dd3859a4f797d09542d9cd863853963178dbb6cb6d41c89177ad6f6cf36559d4  
+stripped dd3859a4f797d09542d9cd863853963178dbb6cb6d41c89177ad6f6cf36559d4
 
 ```
   1  tether v4
@@ -344,7 +344,7 @@ stripped c1e6b685dbb1565e2d9ff7e265c5a6a79405e696a96830d723221f5af0af4c59
  16  every cut reversible
  17  The verdict tells you to leave. The lookup tells you where to go. Elimination is what you do after you arrive.
  18  Narrowing gets you close; the ground decides. A wrong cut removes the answer and speeds up.
- 19  PLAIN TERMS   first check the answer is not already in the room. Then look up who might hold it.
+ 19  PLAIN TERMS   first check the answer is not already in the room. Then look up who might hold it: a better question reaches further, so state the sought shape first.
  20  Only then narrow down the candidates. Describe what you need before looking, or every answer looks like a match.
  21  TECHNICAL   Protocol: verdict (phi-star in closure? witness required), lookup (R by arity, symmetry, scale; one-pass effect matching).
  22  Narrowing: ground elimination, cuts reversible. Filters for the budget; witnesses for the verdict.
@@ -355,8 +355,8 @@ stripped c1e6b685dbb1565e2d9ff7e265c5a6a79405e696a96830d723221f5af0af4c59
 
 ## Fig 10 -- Figure_10_The_Ground_Maintainer.svg
 
-original b52ef6826f7e2a4a161a55ca889ef76f3e2f2c1417b94c6c72b4764c715956b2  
-stripped b52ef6826f7e2a4a161a55ca889ef76f3e2f2c1417b94c6c72b4764c715956b2
+original 15ded66fef27cdb5a5155d6bc646900a0b4288267637d0330fefefb7b330fb44  
+stripped 15ded66fef27cdb5a5155d6bc646900a0b4288267637d0330fefefb7b330fb44
 
 ```
   1  tether v4
@@ -386,7 +386,7 @@ stripped b52ef6826f7e2a4a161a55ca889ef76f3e2f2c1417b94c6c72b4764c715956b2
  25  the frame did not have to make
  26  AUTHOR WHAT HAS NO TRUTH VALUE, AND NOTHING THAT DOES
  27  conventions, never verdicts · never a player, never a proxy
- 28  PLAIN TERMS   the keeper can set the labels and keep the test honest, but must never decide who is right.
+ 28  PLAIN TERMS   the keeper can set the labels and keep the test honest, but must never decide who is right. Attention is not a verdict.
  29  Pick the group by lot or open rules, and write down why each ruling was made, so mistakes can be found later.
  30  TECHNICAL   Offices: seam (conventions make defects statable, never grounded); channel (ground invariant, channel decays).
  31  Crossing: carry unauthored atoms (provenance + shadow test). Verifier cannot reconstruct the claim (zero-knowledge).
@@ -433,8 +433,8 @@ stripped ef33c4111fdff472b5f9814cd2f00cacc03f662c375b3a992c1c70854d21c133
 
 ## Fig 12 -- Figure_12_The_Bond.svg
 
-original b6a1ad79e06f1f354bf3bdff57e1a753527fee22f34eff7701186dbfb81c3207  
-stripped b6a1ad79e06f1f354bf3bdff57e1a753527fee22f34eff7701186dbfb81c3207
+original 07758dc3564694ddb808ad36867720ad80f1f9ed3f3ae361d3cd02e840b0242e  
+stripped 07758dc3564694ddb808ad36867720ad80f1f9ed3f3ae361d3cd02e840b0242e
 
 ```
   1  tether v4
@@ -471,7 +471,7 @@ stripped b6a1ad79e06f1f354bf3bdff57e1a753527fee22f34eff7701186dbfb81c3207
  32  a plan is a sequence · a goal is a comparison · progress is a subtraction
  33  PLAIN TERMS   the same parts put together in a different order can be a different thing.
  34  A recipe that only lists ingredients is only half recorded. Short to state is not the same as cheap to test.
- 35  TECHNICAL   Bond = typed binary relation (7); negation is unary, joins nothing. Symmetric bonds collapse k! spellings to one term.
+ 35  TECHNICAL   Bond = typed binary relation (7); negation unary. Symmetric bonds collapse k! spellings to one term. Same under one instrument = observational equivalence.
  36  Price |f| = (k+1)log2(|atoms|+1) + (k-1)log2(|bonds|): arrangement charged for choice recorded (MDL on relation).
  37  Isomerism (Liebig/Wohler 1824-26; Berzelius 1830): same composition, different substance. Settled molecules become atoms.
  38  Bits price description, actions price testing (never summed). Flat form cannot write isomer, catalyst, cycle, functional group.
@@ -480,8 +480,8 @@ stripped b6a1ad79e06f1f354bf3bdff57e1a753527fee22f34eff7701186dbfb81c3207
 
 ## Fig 13 -- Figure_13_The_Minimum_Viable_Set.svg
 
-original 16dc025baec303d161cfb2dcbf6a81c640785e9db64f20548cfb21e35e018135  
-stripped 16dc025baec303d161cfb2dcbf6a81c640785e9db64f20548cfb21e35e018135
+original 9793ee51dc5b9fc41c1ea7c8b5c9b6c38d3dba4a5c5f64643b2b3c01cf17f0be  
+stripped 9793ee51dc5b9fc41c1ea7c8b5c9b6c38d3dba4a5c5f64643b2b3c01cf17f0be
 
 ```
   1  tether v4
@@ -506,7 +506,7 @@ stripped 16dc025baec303d161cfb2dcbf6a81c640785e9db64f20548cfb21e35e018135
  20  lockstep: state, structure, state, structure… composition never stays within one kind
  21  REMOVE ONE AND SOMETHING STOPS  ·  spectrum → zeroth law · energy → second · gradient → second, third
  22  continuum was the seventh candidate and was removed: a spectrum without gaps is produced by the members, not a member
- 23  PLAIN TERMS   six basic ingredients, in two teams that only work when paired across teams.
+ 23  PLAIN TERMS   six basic ingredients, in two teams that only work when paired across teams. Every measurement assumes these six first.
  24  Take any one away and some basic law stops working. You can mix them endlessly, but mixing never invents a seventh ingredient.
  25  TECHNICAL   States {space, time, energy} cross structures {spectrum, gradient, network} only; each member indivisible and load-bearing.
  26  Minimality: thermodynamics remove-one table; continuum is member-produced, excluded. Gradient adds spendable direction.

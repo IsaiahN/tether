@@ -68,7 +68,7 @@
 
   <rect x="80" y="712" width="1760" height="268" rx="16" fill="#4A3728"/>
   <text x="110" y="762" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>Fix the first missing step before improving the later ones. Work above a break cannot rescue the break.</tspan></text>
-  <text x="110" y="806" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>A step that never receives its input cannot be tested. Find where the chain stops: measured or assumed, not guessed.</tspan></text>
+  <text x="110" y="806" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>A step that never receives its input cannot be tested. Find where the chain stops: measured or assumed, not guessed. The missing middle is where failures hide.</tspan></text>
   <text x="110" y="850" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>If link k unreached, inputs to k+1..5 undefined; only a_{k-1} testable. Break locus is interpretive, not chain-intrinsic.</tspan></text>
   <text x="110" y="894" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>Vocabulary: affordances (Gibson 1979); core knowledge (Spelke and Kinzler 2007). Middle links lack instruments, so failures persist undetected.</tspan></text>
   <text x="1840" y="1052" font-size="19" fill="#7e93ad" text-anchor="end">3 / 14</text>
