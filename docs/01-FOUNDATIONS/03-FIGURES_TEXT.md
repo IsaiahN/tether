@@ -38,12 +38,12 @@ stripped 6158569f9c538c139c8b260d38461b69dd4d127336d3746451f624feddb863aa
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original 23a8bf1871e1d9de148ae656ca274520548453f306f91ec5393d042eeda38899  
-stripped 23a8bf1871e1d9de148ae656ca274520548453f306f91ec5393d042eeda38899
+original b66444e745e73c750ac10c54960d9d67a1252ea401f439dfa2130c775fe91d49  
+stripped b66444e745e73c750ac10c54960d9d67a1252ea401f439dfa2130c775fe91d49
 
 ```
   1  FIGURE 2 | THE GROUND
-  2  Agreement needs a fact neither side can move
+  2  Agreement needs a fact neither side can persuade
   3  Two designs manufacture agreement. One earns it. The difference is in the arrows.
   4  Everyone updates
   5  on everyone
@@ -73,7 +73,7 @@ stripped 23a8bf1871e1d9de148ae656ca274520548453f306f91ec5393d042eeda38899
  29  (the anchor: does not update on A or B)
  30  Each is measured against it separately.
  31  Agreement now means something.
- 32  No arrow back: neither side can move it.
+ 32  No arrow back: neither side can persuade it.
  33  Anchor (exogenous ground truth): a sealed test set, timed experiment, physical measurement, or pre-registered outcome. Markets excluded: reflexive.
  34  Independence: errors independent given the true state; a shared source makes N_eff ≈ 1, not 2 (design effect).
  35  Correlation serves conventions (shared meaning) but disqualifies verdicts about the world. Drift runs toward shared history.

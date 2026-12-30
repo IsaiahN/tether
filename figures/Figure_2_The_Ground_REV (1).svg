@@ -12,7 +12,7 @@
   <rect y="1068" width="1920" height="12" fill="url(#bar)"/>
 
   <text x="80" y="78" font-size="24" font-weight="bold" letter-spacing="6" fill="#2dd4bf">FIGURE 2 | THE GROUND</text>
-  <text x="80" y="152" font-size="58" font-weight="bold" fill="#ffffff">Agreement needs a fact neither side can move</text>
+  <text x="80" y="152" font-size="58" font-weight="bold" fill="#ffffff">Agreement needs a fact neither side can persuade</text>
   <text x="80" y="202" font-size="29" fill="#b8c6db">Two designs manufacture agreement. One earns it. The difference is in the arrows.</text>
 
   <!-- Card 1 -->
@@ -73,7 +73,7 @@
   <text x="1570" y="618" font-size="18" fill="#0d4d2e" text-anchor="middle">(the anchor: does not update on A or B)</text>
   <text x="1570" y="694" font-size="22" fill="#333333" text-anchor="middle">Each is measured against it separately.</text>
   <text x="1570" y="732" font-size="21" fill="#14663f" text-anchor="middle">Agreement now means something.</text>
-  <text x="1570" y="766" font-size="21" fill="#14663f" text-anchor="middle">No arrow back: neither side can move it.</text>
+  <text x="1570" y="766" font-size="21" fill="#14663f" text-anchor="middle">No arrow back: neither side can persuade it.</text>
 
   <rect x="80" y="840" width="1760" height="170" rx="16" fill="#1b3654"/>
   <text x="110" y="884" font-size="22" fill="#d7e3f2">Anchor (exogenous ground truth): a sealed test set, timed experiment, physical measurement, or pre-registered outcome. Markets excluded: reflexive.</text>
