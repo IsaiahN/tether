@@ -556,223 +556,278 @@ stripped 12f83d7c1a778d39586532339c8d06d78e2b86cbcb272ba2c5110a2b3fdd0012
 
 ## Operators table -- Figure - Operators Table.svg
 
-original 216ebaffa67b687886f3ca90dc861ea8a758983af3d6ba55f9dfb0a8ffa9278a  
-stripped 6f85de980941e7e6667d85177e8edb9a4a354edba8a2a6c592307c2d439cef44
+original 68e688621da0e5fe8f64fb83297f931b0889b01eb7f95b300cc5ad5dc5e6a500  
+stripped 68e688621da0e5fe8f64fb83297f931b0889b01eb7f95b300cc5ad5dc5e6a500
 
 ```
-  1  THE FORMULA
-  2  Operators: The Nine
-  3  What joins two operands or acts on one, how to tell which holds, and what each is needed for. Set out in full in Figure 12.
-  4  The bond carries information the operands do not, so a term that names only its ingredients has recorded half of itself. Which one holds is
-  5  not recoverable from the operands, and eight yes-or-no tests separate the nine named here.
-  6  OP.
-  7  NAME
-  8  MEANS
-  9  SYM.
- 10  THE TEST THAT IDENTIFIES IT
- 11  +
- 12  conjunction
- 13  both hold at once
- 14  yes
- 15  swap the operands. Does the meaning change? No.
- 16  the only bond in a flat formula, which is why a formula records ingredients and not arrangement
- 17  ∥
- 18  disjunction ₁
- 19  either suffices; not both required
- 20  yes
- 21  remove one. Does it still work? Yes.
- 22  not concurrency and not parallel composition [now ∥₂]: two alternatives, one suffices
- 23  ∥₂
- 24  parallel composition
- 25  two run side-by-side, each doing its own work
- 26  yes
- 27  are they co-executing, neither waiting on the other? Yes.
- 28  the corpus-refused reading [Operators row: not concurrency, which is +]: named by D5-D, refused by the corpus’s own use; the author may amend the row to admit it as a bond
- 29  ≡
- 30  identity [definitional]
- 31  two names, one referent
- 32  yes
- 33  substitute one for the other. Is anything lost? No.
- 34  a definitional identity is not a recipe at all - the glyph’s second job is now ≡₂’s
- 35  ≡₂
- 36  propositional equivalence
- 37  proven to be the same, by derivation
- 38  yes
- 39  derive each from the other. Do both derivations exist? Yes.
- 40  split from identity by D5-D: definitional collapse and derivational equivalence are different epistemic states - the first is given, the second is earned
- 41  →
- 42  sequence
- 43  A then B; B needs A to have happened
- 44  no
- 45  swap them. Does it become a different thing? Yes.
- 46  the only bond a flat chain can express, so every term today is a sequence whether or not it should be
- 47  ⇒
- 48  production
- 49  A produces B; B did not exist before
- 50  no
- 51  is there a B before A fires? No.
- 52  different from sequence: the second operand is not waiting, it is absent until the first fires
- 53  −
- 54  subtraction
- 55  A with B removed or absent
- 56  no
- 57  is the second operand’s absence the point? Yes.
- 58  progress is a subtraction, which is why a vocabulary without it cannot say how far along it is
- 59  ⋛
- 60  comparison
- 61  a threshold relation between two quantities
- 62  no
- 63  is it about which is larger, rather than both being present? Yes.
- 64  a goal is a comparison, which is why a vocabulary without it cannot state one
- 65  ¬
- 66  negation
- 67  this does not hold
- 68  —
- 69  is the point that it is false, rather than absent? Yes.
- 70  a refutation is a negation, which is why a vocabulary without it can only accumulate
- 71  Symmetry decides whether an arrangement is a new thing.
- 72  Under a symmetric bond, k operands have k! spellings and one term, so a code that charges for the sequence overcharges by log₂(k!) while
- 73  the bond term undercharges. Both wrong, in opposite directions, and only one is usually noticed. Under an ordered bond, different orders
- 74  are different terms, and charging for the sequence is correct.
- 75  A bond costs what it could have been.
- 76  The price of an arrangement is the choice it records, so it is logarithmic in the number of bonds available:
- 77  |φ|  =  (k+1) · log₂(|atoms|+1)  +  (k−1) · log₂(|bonds|)
- 78  With one bond type the second term is zero, and it rises as the vocabulary of bonds grows, and only then. A bond that costs nothing is a
- 79  bond that carries nothing, which is the flat case.
- 80  Eight tests separate the nine named here. Whether there are more is a question no test derived from these can answer. A relation that fails all seven is not an operator you are
- 81  missing; it is a claim that has not been made yet.
- 82  AMENDMENT · negation is the one operator here that acts on a single operand.
- 83  Eight of the nine are bonds: they join two operands, and both the symmetry column and the tests are questions about how two things join. Negation joins nothing,
- 84  so its symmetry entry is empty rather than no, and its test asks about the operand it has rather than about an arrangement.
- 85  Subtraction is the nearest bond and is not it. − is A with B removed or absent, which is the absence of an operand. Negation is the refusal of a claim. A vocabulary with
- 86  − and without ¬ can say what is missing from an arrangement and cannot say that an arrangement is wrong, so it can only ever accumulate.
- 87  And ≡ has no complement. The symmetric bonds are + ∥₁ ∥₂ ≡₁ ≡₂, and the split bonds inherit their parents’ symmetry. An equivalence whose negation could not be written
- 88  was the same gap seen from inside the table, and ¬ closes it.
- 89  AMENDMENT · D5-D · the two second senses are now bonds of their own. The open item above is resolved by the user’s call.
- 90  The merged glyphs were compressions: one carried definitional collapse and propositional equivalence; another carried OR and side-by-side composition. The grammar maximizes expression and
- 91  composition is more important than minimality/compression when it comes to core theorems. The Mint’s MDL bargain governs what enters the record - the two faces never sum.
- 92  |bonds| = 8 [the EQUIV split joins the set; the PARALLEL split does not - the corpus’s own Operators row names the side-by-side reading to refuse it; the author may amend that row in a later pass to admit it];
- 93  the price formula above re-prices accordingly. The layer-1 core is rebuilt on this table [TetherCore.lean, the D5-D re-derivation].
+  1  tether v4
+  2  THE FORMULA  ·  TABLES
+  3  Operators: The Nine
+  4  What joins two operands or acts on one, how to tell which holds, and what each is needed for. Set out in full in Figure 12.
+  5  The bond carries information the operands do not, so a term that names only its ingredients has recorded half of itself.
+  6  Which one holds is not recoverable from the operands, and eight yes-or-no tests separate the nine named here.
+  7  OP.
+  8  NAME
+  9  MEANS
+ 10  SYM.
+ 11  THE TEST THAT IDENTIFIES IT
+ 12  +
+ 13  conjunction
+ 14  the only bond in a flat formula, which
+ 15  is why a formula records ingredients
+ 16  and not arrangement
+ 17  both hold at once
+ 18  yes
+ 19  swap the operands. Does the meaning
+ 20  change? No.
+ 21  ∥
+ 22  disjunction ₁
+ 23  not concurrency and not parallel
+ 24  composition [now ∥₂]: two
+ 25  alternatives, one suffices
+ 26  either suffices; not both
+ 27  required
+ 28  yes
+ 29  remove one. Does it still work? Yes.
+ 30  ∥₂
+ 31  parallel composition
+ 32  the corpus-refused reading [Operators
+ 33  row: not concurrency, which is +]:
+ 34  named by D5-D, refused by the corpus’s
+ 35  own use; the author may amend the row
+ 36  to admit it as a bond
+ 37  two run side-by-side, each doing
+ 38  its own work
+ 39  yes
+ 40  are they co-executing, neither
+ 41  waiting on the other? Yes.
+ 42  ≡
+ 43  identity [definitional]
+ 44  a definitional identity is not a
+ 45  recipe at all - the glyph’s second job
+ 46  is now ≡₂’s
+ 47  two names, one referent
+ 48  yes
+ 49  substitute one for the other. Is
+ 50  anything lost? No.
+ 51  ≡₂
+ 52  propositional equivalence
+ 53  split from identity by D5-D:
+ 54  definitional collapse and derivational
+ 55  equivalence are different epistemic
+ 56  states - the first is given, the
+ 57  second is earned
+ 58  proven to be the same, by
+ 59  derivation
+ 60  yes
+ 61  derive each from the other. Do both
+ 62  derivations exist? Yes.
+ 63  →
+ 64  sequence
+ 65  the only bond a flat chain can
+ 66  express, so every term today is a
+ 67  sequence whether or not it should be
+ 68  A then B; B needs A to have
+ 69  happened
+ 70  no
+ 71  swap them. Does it become a
+ 72  different thing? Yes.
+ 73  ⇒
+ 74  production
+ 75  different from sequence: the second
+ 76  operand is not waiting, it is absent
+ 77  until the first fires
+ 78  A produces B; B did not exist
+ 79  before
+ 80  no
+ 81  is there a B before A fires? No.
+ 82  −
+ 83  subtraction
+ 84  progress is a subtraction, which is
+ 85  why a vocabulary without it cannot say
+ 86  how far along it is
+ 87  A with B removed or absent
+ 88  no
+ 89  is the second operand’s absence the
+ 90  point? Yes.
+ 91  ⋛
+ 92  comparison
+ 93  a goal is a comparison, which is why a
+ 94  vocabulary without it cannot state one
+ 95  a threshold relation between two
+ 96  quantities
+ 97  no
+ 98  is it about which is larger, rather
+ 99  than both being present? Yes.
+100  ¬
+101  negation
+102  a refutation is a negation, which is
+103  why a vocabulary without it can only
+104  accumulate
+105  this does not hold
+106  —
+107  is the point that it is false,
+108  rather than absent? Yes.
+109  Symmetry decides whether an arrangement is a new thing.
+110  Under a symmetric bond, k operands have k! spellings and one term, so a code that charges for the sequence overcharges by log₂(k!)
+111  while the bond term undercharges. Both wrong, in opposite directions, and only one is usually noticed. Under an ordered bond,
+112  different orders are different terms, and charging for the sequence is correct.
+113  A bond costs what it could have been.
+114  The price of an arrangement is the choice it records, so it is logarithmic in the number of bonds available:
+115  |φ|  =  (k+1) · log₂(|atoms|+1)  +  (k−1) · log₂(|bonds|)
+116  With one bond type the second term is zero, and it rises as the vocabulary of bonds grows, and only then. A bond that costs
+117  nothing is a bond that carries nothing, which is the flat case. Eight tests separate the nine named here. Whether there are more
+118  is a question no test derived from these can answer. A relation that fails all seven is not an operator you are missing; it is a
+119  claim that has not been made yet.
+120  AMENDMENT · negation is the one operator here that acts on a single operand.
+121  Eight of the nine are bonds: they join two operands, and both the symmetry column and the tests are questions about how two
+122  things join. Negation joins nothing, so its symmetry entry is empty rather than no, and its test asks about the operand it has
+123  rather than about an arrangement. Subtraction is the nearest bond and is not it. − is A with B removed or absent, which is the
+124  absence of an operand. Negation is the refusal of a claim. A vocabulary with − and without ¬ can say what is missing from an
+125  arrangement and cannot say that an arrangement is wrong, so it can only ever accumulate. And ≡ has no complement. The symmetric
+126  bonds are + ∥₁ ∥₂ ≡₁ ≡₂, and the split bonds inherit their parents’ symmetry. An equivalence whose negation could not be written
+127  was the same gap seen from inside the table, and ¬ closes it.
+128  AMENDMENT · D5-D · the two second senses are now bonds of their own. The open item above is resolved by the user’s call.
+129  The merged glyphs were compressions: one carried definitional collapse and propositional equivalence; another carried OR and
+130  side-by-side composition. The grammar maximizes expression and composition is more important than minimality/compression when it
+131  comes to core theorems. The Mint’s MDL bargain governs what enters the record - the two faces never sum. |bonds| = 8 [the EQUIV
+132  split joins the set; the PARALLEL split does not - the corpus’s own Operators row names the side-by-side reading to refuse it;
+133  the author may amend that row in a later pass to admit it]; the price formula above re-prices accordingly. The layer-1 core is
+134  rebuilt on this table [TetherCore.lean, the D5-D re-derivation].
+135  PLAIN TERMS   Each row is one way to join things. The green yes/no pill tells you if swapping the parts changes the meaning.
+136  TECHNICAL   Eight bonds plus negation; symmetric bonds are +, ∥₁, ∥₂, ≡₁, ≡₂. Price: |φ| = (k+1)·log₂(|atoms|+1) + (k−1)·log₂(|bonds|).
 ```
 
 ## Symbols table -- Figure - Symbols Table.svg
 
-original a297d4c11c553ce8e3d9a066987586a5990bda85c6350895febbaca920fdbed7  
-stripped 76c4d52fb4d5ccd6732888aec356f0ea4ac14886fec7d5b8c5dff40cfee27f67
+original 05f9d74d391de597262f1e116ace1b2b0f13031f35d02e4a2129587e92ffe0fd  
+stripped 05f9d74d391de597262f1e116ace1b2b0f13031f35d02e4a2129587e92ffe0fd
 
 ```
-  1  THE FORMULA
-  2  Symbols and Definitions
-  3  Every symbol that appears in the loop. Read this first if the notation is unfamiliar.
-  4  SYMBOL
-  5  NAME
-  6  WHAT IT IS
-  7  Γ
-  8  the library
-  9  Everything the system can currently express: its primitives, and everything it can build by
- 10  combining them. Read gamma.
- 11  atoms(Γ)
- 12  the primitives
- 13  The terms in the library that were not built from anything else. The floor of what it can say.
- 14  closure(Γ)
- 15  the reach
- 16  Everything expressible by combining the primitives, at any depth. What the system could say if
- 17  it searched forever.
- 18  b
- 19  the belief
- 20  What the system takes to be the case before it acts. Formed from its own history and from what
- 21  it inherited, mixed by w. Not the observation.
- 22  w
- 23  the weighting
- 24  How far the belief leans on private history versus inherited prior. w_A + w_B = 1, and w is
- 25  learnable from the outcomes of past weightings. Two frames with identical architecture diverge
- 26  because their histories and their w diverge.
- 27  a
- 28  the action
- 29  What it does.
- 30  o′
- 31  the observation
- 32  What actually happened. Read o-prime.
- 33  Γ(b,a)
- 34  the prediction
- 35  What the library says should happen, given belief b and action a.
- 36  R
- 37  the residual
- 38  The gap between prediction and observation. The central quantity: everything the system does is
- 39  driven by it. It is the aim, not only the error signal, and it is always a slice: what cannot be
- 40  perceived yet is residual and simply cannot be read.
- 41  s
- 42  the slot
- 43  One object, region or entity being tracked. R is measured per slot, never as a single global
- 44  number.
- 45  R⁺_s
- 46  the live mass
- 47  The part of the residual on slot s that is positive: something happened there the prediction
- 48  missed.
- 49  φ
- 50  a candidate term
- 51  A new predicate the system is considering adding to the library. Read phi.
- 52  |φ|
- 53  its cost
- 54  How much it costs to state φ, under a declared code. Also written cost(φ). Charges the atoms and
- 55  the bonds between them.
- 56  |R|φ|
- 57  the leftover
- 58  How much residual remains once φ explains what it can. Also written left(R,φ). May be greater
- 59  than zero.
- 60  bond
- 61  the joint
- 62  The typed relation between two operands. Seven of them, and which one holds is not recoverable
- 63  from the operands, so a term naming only its ingredients has recorded half of itself.
- 64  molecule
- 65  a bonded arrangement
- 66  Any composition of atoms and the bonds between them. A chain is the degenerate case: one bond
- 67  type, no branching.
- 68  T_A
- 69  going up
- 70  Abstraction. Detail is thrown away, which is what makes the result reusable. Written α in
- 71  abstract interpretation.
- 72  T_E
- 73  coming back
- 74  Concretisation. Putting an abstract result back into a specific situation. Written γ.
- 75  R_T
- 76  the round trip
- 77  The gap between what was sent up and what came back down: gap(x, (T_E ∘ T_A)(x)). Measures what
- 78  the coarser description cannot hold.
- 79  F
- 80  the frame transform
- 81  The map between allocentric and egocentric at one scale. Distinct from T_A and T_E, which run
- 82  between scales. Cannot be run without a pose.
- 83  space
- 84  a state
- 85  Near, far, between, contained. One of the six the loop assumes throughout.
- 86  time
- 87  a state
- 88  The ordered succession of differences.
- 89  energy
- 90  a state
- 91  Conserved, finite, and directionless on its own.
- 92  spectrum
- 93  a structure
- 94  Ordering, so that more and less can be said.
- 95  gradient
- 96  a structure
- 97  A difference that can be spent. Not merely a distribution: what makes it a gradient is
- 98  directedness.
- 99  network
-100  a structure
-101  That entities relate at all, and that influence travels between them.
-102  the ground
-103  the anchor
-104  Whatever settles the question and does not change its answer because of what any frame thinks.
-105  It is not a frame and has no vantage to update from. Not in the library; the loop cannot modify
-106  it.
-107  the habitat
-108  the field of contact
-109  Everything in contact with the residual: actors, conditions, relations. Enumerated, never
-110  composed.
-111  A frame is any bounded system with a library: an agent, a person, a discipline, a model. It is a theory with a signature rather than a coordinate
-112  system, so frames differ in what they can express and not in how they label it, and there is no known transform between two of them.
-113  A seat is a position in a checking arrangement, defined by what it can and cannot see rather than by who occupies it.
-114  The six terms under the rule are the substrate the loop assumes throughout: three states, three structures, indivisible and minimal. Set out in Figure 13.
+  1  tether v4
+  2  THE FORMULA  ·  TABLES
+  3  Symbols and Definitions
+  4  Every symbol that appears in the loop. Read this first if the notation is unfamiliar.
+  5  SYMBOL
+  6  NAME
+  7  WHAT IT IS
+  8  Γ
+  9  the library
+ 10  Everything the system can currently express: its primitives, and everything it
+ 11  can build by combining them. Read gamma.
+ 12  atoms(Γ)
+ 13  the primitives
+ 14  The terms in the library that were not built from anything else. The floor of
+ 15  what it can say.
+ 16  closure(Γ)
+ 17  the reach
+ 18  Everything expressible by combining the primitives, at any depth. What the
+ 19  system could say if it searched forever.
+ 20  b
+ 21  the belief
+ 22  What the system takes to be the case before it acts. Formed from its own
+ 23  history and from what it inherited, mixed by w. Not the observation.
+ 24  w
+ 25  the weighting
+ 26  How far the belief leans on private history versus inherited prior. w_A + w_B
+ 27  = 1, and w is learnable from the outcomes of past weightings. Two frames with
+ 28  identical architecture diverge because their histories and their w diverge.
+ 29  a
+ 30  the action
+ 31  What it does.
+ 32  o′
+ 33  the observation
+ 34  What actually happened. Read o-prime.
+ 35  Γ(b,a)
+ 36  the prediction
+ 37  What the library says should happen, given belief b and action a.
+ 38  R
+ 39  the residual
+ 40  The gap between prediction and observation. The central quantity: everything
+ 41  the system does is driven by it. It is the aim, not only the error signal, and
+ 42  it is always a slice: what cannot be perceived yet is residual and simply
+ 43  cannot be read.
+ 44  s
+ 45  the slot
+ 46  One object, region or entity being tracked. R is measured per slot, never as a
+ 47  single global number.
+ 48  R⁺_s
+ 49  the live mass
+ 50  The part of the residual on slot s that is positive: something happened there
+ 51  the prediction missed.
+ 52  φ
+ 53  a candidate term
+ 54  A new predicate the system is considering adding to the library. Read phi.
+ 55  |φ|
+ 56  its cost
+ 57  How much it costs to state φ, under a declared code. Also written cost(φ).
+ 58  Charges the atoms and the bonds between them.
+ 59  |R|φ|
+ 60  the leftover
+ 61  How much residual remains once φ explains what it can. Also written left(R,φ).
+ 62  May be greater than zero.
+ 63  bond
+ 64  the joint
+ 65  The typed relation between two operands. Seven of them, and which one holds is
+ 66  not recoverable from the operands, so a term naming only its ingredients has
+ 67  recorded half of itself.
+ 68  molecule
+ 69  a bonded arrangement
+ 70  Any composition of atoms and the bonds between them. A chain is the degenerate
+ 71  case: one bond type, no branching.
+ 72  T_A
+ 73  going up
+ 74  Abstraction. Detail is thrown away, which is what makes the result reusable.
+ 75  Written α in abstract interpretation.
+ 76  T_E
+ 77  coming back
+ 78  Concretisation. Putting an abstract result back into a specific situation.
+ 79  Written γ.
+ 80  R_T
+ 81  the round trip
+ 82  The gap between what was sent up and what came back down: gap(x, (T_E ∘
+ 83  T_A)(x)). Measures what the coarser description cannot hold.
+ 84  F
+ 85  the frame transform
+ 86  The map between allocentric and egocentric at one scale. Distinct from T_A and
+ 87  T_E, which run between scales. Cannot be run without a pose.
+ 88  space
+ 89  a state
+ 90  Near, far, between, contained. One of the six the loop assumes throughout.
+ 91  time
+ 92  a state
+ 93  The ordered succession of differences.
+ 94  energy
+ 95  a state
+ 96  Conserved, finite, and directionless on its own.
+ 97  spectrum
+ 98  a structure
+ 99  Ordering, so that more and less can be said.
+100  gradient
+101  a structure
+102  A difference that can be spent. Not merely a distribution: what makes it a
+103  gradient is directedness.
+104  network
+105  a structure
+106  That entities relate at all, and that influence travels between them.
+107  the ground
+108  the anchor
+109  Whatever settles the question and does not change its answer because of what
+110  any frame thinks. It is not a frame and has no vantage to update from. Not in
+111  the library; the loop cannot modify it.
+112  the habitat
+113  the field of contact
+114  Everything in contact with the residual: actors, conditions, relations.
+115  Enumerated, never composed.
+116  frame
+117  A frame is any bounded system with a library: an agent, a person, a discipline, a model. It is a theory with a signature
+118  rather than a coordinate system, so frames differ in what they can express and not in how they label it, and there is no
+119  known transform between two of them.
+120  seat
+121  A seat is a position in a checking arrangement, defined by what it can and cannot see rather than by who occupies it.
+122  the six
+123  The six terms under the rule are the substrate the loop assumes throughout: three states, three structures,
+124  indivisible and minimal. Set out in Figure 13.
+125  PLAIN TERMS   Read the symbol column first. Each row says what the mark means in plain words.
+126  TECHNICAL   Γ library, atoms(Γ) primitives, closure(Γ) reach; R residual per slot s; |φ| cost, |R|φ| leftover under a declared code.
 ```

@@ -32,6 +32,8 @@ The agent is the instantiation, not the claim.
 
 The fourteen figures illustrate the definitions in the code, with Figure 14 carried as provisional. Where a figure and the code disagree, the code wins and the figure is wrong. They live in the [`figures/`](https://github.com/IsaiahN/tether/tree/general-agent/figures) folder of this repository and in the Zenodo record.
 
+The figures come in two layers. The V4 slides are the presentation layer: a compressed, plain-first visual summary of the rules. The original long texts they were drawn from are the archival layer, kept verbatim in [`figures/FIGURES_TEXT_ARCHIVE_pre-V4.md`](https://github.com/IsaiahN/tether/blob/general-agent/figures/FIGURES_TEXT_ARCHIVE_pre-V4.md) (source commit `9d5e269d`), so nothing depends on git history alone. A coverage audit found all 132 named rules from the archive present in the slides; the compression is in examples, proofs-in-prose and citations, not in the rules. Where a slide and the archive disagree on a rule, the archive and the code outrank the slide.
+
 1. [The Agent: how structure grows](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_1_The_Agent_REV3.svg)
 2. [The Ground and the Alignment Problem](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_2_The_Ground_REV%20(1).svg)
 3. [The Dependency Chain: status per link](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_3_Dependency_Chain_REV.svg)
