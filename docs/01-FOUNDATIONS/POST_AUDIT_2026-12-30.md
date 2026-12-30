@@ -196,6 +196,16 @@ S20 case-lens judgments per section.
   amendments preserved). `FIGURES_TEXT` regenerated, check passes.
   Synced to tether-lean. New table PNGs also swapped into the Arrival
   post on Substack and Medium (published).
+- Tables uploaded to the repos at the author's approval: tether
+  `general-agent` at `cb0abebf`, tether-lean `main` at `702c14d`
+  (includes the archive file, two-layer README wording, and the
+  post-audit presence in tether).
+- Arrival text pass on both platforms: the 13 phrase-level body bolds
+  demoted to plain per S22 Lesson 6 (simulated, unreachable, too big,
+  proof of provenance, against RLVR, and similar); sentence-level,
+  heading and citation bold kept. 113 to 100 bold spans on Substack,
+  99 on Medium. Law hedges and any fuller rewrite remain the author's
+  edit pass per S10, not done here.
 
 ## Remaining, in order
 
