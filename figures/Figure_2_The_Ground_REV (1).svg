@@ -1,98 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1380" viewBox="0 0 1800 1380" font-family="'Times New Roman', Times, serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Arial, Helvetica, sans-serif">
   <defs>
     <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#222222"/>
     </marker>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#ff6b6b"/>
+    </linearGradient>
   </defs>
-  <rect width="1800" height="1380" fill="#ffffff"/>
-  <text x="60" y="60" font-size="27" letter-spacing="5" fill="#777777">FIGURE 2</text>
-  <text x="60" y="114" font-size="45" font-weight="bold" fill="#111111">The ground: when agreement can be trusted</text>
-  <text x="60" y="158" font-size="27" fill="#444444">Agreement is informative only under conditional independence or against an exogenous anchor.</text>
-  <line x1="60" y1="186" x2="1740" y2="186" stroke="#111111" stroke-width="3"/>
+  <rect width="1920" height="1080" fill="#10243e"/>
+  <circle cx="1820" cy="40" r="240" fill="#ff6b6b" opacity="0.12"/>
+  <rect y="1068" width="1920" height="12" fill="url(#bar)"/>
 
-  <g text-anchor="middle">
-    <text x="310" y="246" font-size="28" font-weight="bold" fill="#111111">1. Everyone updates on everyone</text>
-    <text x="310" y="280" font-size="23" fill="#a33327">(self-referential drift)</text>
-    <text x="910" y="246" font-size="28" font-weight="bold" fill="#111111">2. Separate, fed by one shared source</text>
-    <text x="910" y="280" font-size="23" fill="#a33327">(common cause: correlated errors)</text>
-    <text x="1510" y="246" font-size="24" font-weight="bold" fill="#111111">3. Checked against a fixed fact</text>
-    <text x="1510" y="280" font-size="23" fill="#14663f">(exogenous ground truth)</text>
-  </g>
+  <text x="80" y="78" font-size="24" font-weight="bold" letter-spacing="6" fill="#2dd4bf">FIGURE 2 | THE GROUND</text>
+  <text x="80" y="152" font-size="58" font-weight="bold" fill="#ffffff">Agreement needs a fact neither side can move</text>
+  <text x="80" y="202" font-size="29" fill="#b8c6db">Two designs manufacture agreement. One earns it. The difference is in the arrows.</text>
 
-  <!-- Panel 1: mutual updates, triangle -->
-  <rect x="40" y="212" width="540" height="470" rx="14" fill="none" stroke="#999999" stroke-width="3"/>
-  <g stroke="#222222" stroke-width="3">
-    <line x1="250" y1="368" x2="370" y2="368" marker-start="url(#arr)" marker-end="url(#arr)"/>
-    <line x1="238" y1="398" x2="282" y2="442" marker-start="url(#arr)" marker-end="url(#arr)"/>
-    <line x1="382" y1="398" x2="338" y2="442" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <!-- Card 1 -->
+  <rect x="80" y="240" width="540" height="570" rx="24" fill="#ffffff"/>
+  <text x="350" y="298" font-size="29" font-weight="bold" fill="#10243e" text-anchor="middle">Everyone updates</text>
+  <text x="350" y="334" font-size="29" font-weight="bold" fill="#10243e" text-anchor="middle">on everyone</text>
+  <text x="350" y="370" font-size="21" fill="#a33327" text-anchor="middle">self-referential drift</text>
+  <g stroke="#222222" stroke-width="3.5">
+    <line x1="292" y1="458" x2="408" y2="458" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <line x1="278" y1="492" x2="322" y2="538" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <line x1="422" y1="492" x2="378" y2="538" marker-start="url(#arr)" marker-end="url(#arr)"/>
   </g>
   <g font-size="27" text-anchor="middle" fill="#23237a" stroke="#3b3bb5" stroke-width="3">
-    <circle cx="212" cy="368" r="38" fill="#eef0ff"/><text x="212" y="378" stroke="none">A</text>
-    <circle cx="408" cy="368" r="38" fill="#eef0ff"/><text x="408" y="378" stroke="none">B</text>
-    <circle cx="310" cy="482" r="38" fill="#eef0ff"/><text x="310" y="492" stroke="none">C</text>
+    <circle cx="250" cy="458" r="42" fill="#eef0ff"/><text x="250" y="468" stroke="none">A</text>
+    <circle cx="450" cy="458" r="42" fill="#eef0ff"/><text x="450" y="468" stroke="none">B</text>
+    <circle cx="350" cy="582" r="42" fill="#eef0ff"/><text x="350" y="592" stroke="none">C</text>
   </g>
-  <g font-size="23" fill="#333333" text-anchor="middle">
-    <text x="310" y="584">No outside measurement.</text>
-    <text x="310" y="616">They converge on whoever influenced them most.</text>
-    <text x="310" y="652" font-size="21" fill="#a33327">as in model collapse (training on model output)</text>
-  </g>
+  <text x="350" y="694" font-size="22" fill="#333333" text-anchor="middle">No outside measurement.</text>
+  <text x="350" y="728" font-size="22" fill="#333333" text-anchor="middle">They converge on whoever influenced them most.</text>
+  <text x="350" y="768" font-size="21" fill="#a33327" text-anchor="middle">Model collapse is this loop, automated.</text>
 
-  <!-- Panel 2: one shared source feeding A and B -->
-  <rect x="620" y="212" width="580" height="470" rx="14" fill="none" stroke="#999999" stroke-width="3"/>
-  <rect x="690" y="322" width="440" height="232" fill="none" stroke="#888888" stroke-width="2.5" stroke-dasharray="10 8"/>
-  <text x="910" y="310" font-size="21" fill="#666666" text-anchor="middle">ONE EVIDENCE POOL</text>
-  <g stroke="#222222" stroke-width="3">
-    <line x1="832" y1="492" x2="814" y2="408" marker-end="url(#arr)"/>
-    <line x1="988" y1="492" x2="1006" y2="408" marker-end="url(#arr)"/>
+  <!-- Card 2 -->
+  <rect x="690" y="240" width="540" height="570" rx="24" fill="#ffffff"/>
+  <text x="960" y="298" font-size="29" font-weight="bold" fill="#10243e" text-anchor="middle">Separate, fed by</text>
+  <text x="960" y="334" font-size="29" font-weight="bold" fill="#10243e" text-anchor="middle">one shared source</text>
+  <text x="960" y="370" font-size="21" fill="#a33327" text-anchor="middle">common cause: correlated errors</text>
+  <rect x="740" y="402" width="440" height="216" fill="none" stroke="#888888" stroke-width="2.5" stroke-dasharray="10 8"/>
+  <text x="960" y="390" font-size="19" fill="#666666" text-anchor="middle">ONE EVIDENCE POOL</text>
+  <g stroke="#222222" stroke-width="3.5">
+    <line x1="862" y1="562" x2="844" y2="502" marker-end="url(#arr)"/>
+    <line x1="1058" y1="562" x2="1076" y2="502" marker-end="url(#arr)"/>
   </g>
   <g font-size="27" text-anchor="middle" fill="#23237a" stroke="#3b3bb5" stroke-width="3">
-    <circle cx="800" cy="368" r="38" fill="#eef0ff"/><text x="800" y="378" stroke="none">A</text>
-    <circle cx="1020" cy="368" r="38" fill="#eef0ff"/><text x="1020" y="378" stroke="none">B</text>
+    <circle cx="840" cy="458" r="42" fill="#eef0ff"/><text x="840" y="468" stroke="none">A</text>
+    <circle cx="1080" cy="458" r="42" fill="#eef0ff"/><text x="1080" y="468" stroke="none">B</text>
   </g>
-  <rect x="720" y="492" width="380" height="62" rx="10" fill="#f7f3e3" stroke="#8a7a2e" stroke-width="3"/>
-  <text x="910" y="520" font-size="23" fill="#5c4d12" text-anchor="middle">one shared source</text>
-  <text x="910" y="546" font-size="19" fill="#5c4d12" text-anchor="middle">(same data, report, or sensor)</text>
-  <g font-size="23" fill="#333333" text-anchor="middle">
-    <text x="910" y="600">They never talk, and still agree.</text>
-    <text x="910" y="636" fill="#a33327">Agreement tells you about the source, not the world.</text>
-    <text x="910" y="666" fill="#a33327">Effective sample size (Neff) is closer to 1 than to 2.</text>
-  </g>
+  <rect x="770" y="562" width="380" height="56" rx="12" fill="#f7f3e3" stroke="#8a7a2e" stroke-width="3"/>
+  <text x="960" y="597" font-size="23" fill="#5c4d12" text-anchor="middle">one shared source</text>
+  <text x="960" y="694" font-size="22" fill="#333333" text-anchor="middle">They never talk, and still agree.</text>
+  <text x="960" y="732" font-size="21" fill="#a33327" text-anchor="middle">Agreement measures the source, not the world.</text>
+  <text x="960" y="766" font-size="21" fill="#a33327" text-anchor="middle">N_eff is closer to 1 than to 2.</text>
 
-  <!-- Panel 3: both measured against a fixed anchor -->
-  <rect x="1240" y="212" width="520" height="470" rx="14" fill="none" stroke="#999999" stroke-width="3"/>
-  <g stroke="#222222" stroke-width="3">
-    <line x1="1408" y1="410" x2="1428" y2="488" marker-end="url(#arr)"/>
-    <line x1="1604" y1="410" x2="1584" y2="488" marker-end="url(#arr)"/>
+  <!-- Card 3 -->
+  <rect x="1300" y="240" width="540" height="570" rx="24" fill="#ffffff"/>
+  <text x="1570" y="298" font-size="29" font-weight="bold" fill="#10243e" text-anchor="middle">Checked against</text>
+  <text x="1570" y="334" font-size="29" font-weight="bold" fill="#10243e" text-anchor="middle">a fixed outside fact</text>
+  <text x="1570" y="370" font-size="21" fill="#14663f" text-anchor="middle">exogenous ground truth</text>
+  <g stroke="#222222" stroke-width="3.5">
+    <line x1="1418" y1="504" x2="1438" y2="562" marker-end="url(#arr)"/>
+    <line x1="1722" y1="504" x2="1702" y2="562" marker-end="url(#arr)"/>
   </g>
   <g font-size="27" text-anchor="middle" fill="#23237a" stroke="#3b3bb5" stroke-width="3">
-    <circle cx="1400" cy="368" r="38" fill="#eef0ff"/><text x="1400" y="378" stroke="none">A</text>
-    <circle cx="1612" cy="368" r="38" fill="#eef0ff"/><text x="1612" y="378" stroke="none">B</text>
+    <circle cx="1410" cy="458" r="42" fill="#eef0ff"/><text x="1410" y="468" stroke="none">A</text>
+    <circle cx="1730" cy="458" r="42" fill="#eef0ff"/><text x="1730" y="468" stroke="none">B</text>
   </g>
-  <rect x="1312" y="492" width="388" height="62" rx="10" fill="#e9f6ef" stroke="#14663f" stroke-width="3"/>
-  <text x="1506" y="520" font-size="23" fill="#0d4d2e" text-anchor="middle">fixed outside measurement</text>
-  <text x="1506" y="546" font-size="19" fill="#0d4d2e" text-anchor="middle">(the anchor: it does not update on A or B)</text>
-  <g font-size="23" fill="#333333" text-anchor="middle">
-    <text x="1506" y="600">Each is measured against it separately.</text>
-    <text x="1506" y="636" fill="#14663f">Agreement now means something: two separate</text>
-    <text x="1506" y="666" fill="#14663f">checks against the same fixed outside fact.</text>
-  </g>
+  <rect x="1362" y="562" width="416" height="68" rx="12" fill="#e9f6ef" stroke="#14663f" stroke-width="3"/>
+  <text x="1570" y="592" font-size="23" fill="#0d4d2e" text-anchor="middle">fixed outside measurement</text>
+  <text x="1570" y="618" font-size="18" fill="#0d4d2e" text-anchor="middle">(the anchor: does not update on A or B)</text>
+  <text x="1570" y="694" font-size="22" fill="#333333" text-anchor="middle">Each is measured against it separately.</text>
+  <text x="1570" y="732" font-size="21" fill="#14663f" text-anchor="middle">Agreement now means something.</text>
+  <text x="1570" y="766" font-size="21" fill="#14663f" text-anchor="middle">No arrow back: neither side can move it.</text>
 
-  <rect x="40" y="714" width="1720" height="372" rx="14" fill="#f4f4f2" stroke="#bbbbbb" stroke-width="2"/>
-  <text x="76" y="762" font-size="27" font-weight="bold" fill="#111111">Definitions</text>
-  <text x="110" y="806" font-size="24" fill="#222222">Anchor (exogenous ground truth): a variable Y external to the compared frames whose</text>
-  <text x="110" y="838" font-size="24" fill="#222222">value is not altered by their outputs. Examples: a sealed test set, a timed experiment,</text>
-  <text x="110" y="870" font-size="24" fill="#222222">a physical measurement, a pre-registered patient outcome. Market prices are excluded:</text>
-  <text x="110" y="902" font-size="24" fill="#222222">they are functions of participant actions (reflexive).</text>
-  <text x="110" y="948" font-size="24" fill="#222222">Independence: errors e_A and e_B are independent conditional on the true state theta,</text>
-  <text x="110" y="980" font-size="24" fill="#222222">written e_A independent of e_B given theta. A shared source S (same data, report, or</text>
-  <text x="110" y="1012" font-size="24" fill="#222222">sensor) induces S -&gt; A and S -&gt; B; agreement then estimates S, and the effective</text>
-  <text x="110" y="1044" font-size="24" fill="#222222">sample size N_eff remains close to 1 rather than 2.</text>
-  <text x="110" y="1074" font-size="24" fill="#222222">Valence: correlation serves conventions (shared meaning) but disqualifies verdicts about the world.</text>
-  <text x="76" y="1136" font-size="25" fill="#222222">Design rule: purchase independence in proportion to the cost of error. In survey statistics the</text>
-  <text x="76" y="1170" font-size="25" fill="#222222">same correction appears as the design effect for correlated observations; panel 2 is that</text>
-  <text x="76" y="1204" font-size="25" fill="#222222">correction read as a design constraint. If the anchor updates on the frames, panel 3</text>
-  <text x="76" y="1238" font-size="25" fill="#222222">reduces to panel 1 and the resulting drift is coherent, hence undetected.</text>
-  <text x="76" y="1286" font-size="24" fill="#222222">Legitimacy: an anchor is admissible when the queried quantity is defined by it (human judgment,</text>
-  <text x="76" y="1318" font-size="24" fill="#222222">for perceived quality). For quantities it does not measure (code correctness), it is an instrument.</text>
-  <text x="76" y="1356" font-size="24" fill="#222222">Under panels 1 and 2, drift is directional: errors compound toward the frames' shared history (Bartlett, 1932).</text>
+  <rect x="80" y="840" width="1760" height="170" rx="16" fill="#1b3654"/>
+  <text x="110" y="884" font-size="22" fill="#d7e3f2">Anchor (exogenous ground truth): a sealed test set, timed experiment, physical measurement, or pre-registered outcome. Markets excluded: reflexive.</text>
+  <text x="110" y="924" font-size="22" fill="#d7e3f2">Independence: errors independent given the true state; a shared source makes N_eff ≈ 1, not 2 (design effect).</text>
+  <text x="110" y="964" font-size="22" fill="#d7e3f2">Correlation serves conventions (shared meaning) but disqualifies verdicts about the world. Drift runs toward shared history.</text>
+  <text x="80" y="1052" font-size="19" fill="#7e93ad">TETHER FIGURES | PRESENTATION REDESIGN</text>
+  <text x="1840" y="1052" font-size="19" fill="#7e93ad" text-anchor="end">2 / 3</text>
 </svg>

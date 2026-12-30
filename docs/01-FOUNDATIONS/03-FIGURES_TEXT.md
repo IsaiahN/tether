@@ -8,132 +8,119 @@ with the C2PA provenance block removed (the reviewer's upload).
 
 ## Fig 1 -- Figure_1_The_Agent_REV3.svg
 
-original 0cb14a2affc70d27fd660682f83283a82c8a88e6602a21c7d61493f0c09eadc5  
-stripped 0cb14a2affc70d27fd660682f83283a82c8a88e6602a21c7d61493f0c09eadc5
+original 6158569f9c538c139c8b260d38461b69dd4d127336d3746451f624feddb863aa  
+stripped 6158569f9c538c139c8b260d38461b69dd4d127336d3746451f624feddb863aa
 
 ```
-  1  FIGURE 1
-  2  The agent: how new parts get added
-  3  Per-step loop with per-object residuals. A new program is admitted only
-  4  when it reduces the total description length of the library plus the data.
-  5  Library of reusable parts
-  6  small typed programs the agent composes (a DSL)
-  7  Act, observe, compare
-  8  perceive, plan, act, predict
-  9  (one POMDP step: act, then learn from what comes back)
- 10  Prediction error, per object (the residual)
- 11  expected against observed, kept separate per object
- 12  one object can still be wrong while the average error is near zero
+  1  FIGURE 1 | THE AGENT LOOP
+  2  New parts are added only when they pay
+  3  Per-object prediction errors drive the loop; the library grows only when total description length falls.
+  4  OUTSIDE
+  5  CHECK
+  6  measured outcome
+  7  Library
+  8  reusable typed programs (DSL)
+  9  Act and observe
+ 10  perceive · plan · act · predict
+ 11  Prediction error
+ 12  expected vs observed, per object
  13  Sort the error
- 14  is an existing part broken, or is this situation genuinely new?
- 15  Add a new part only if it pays
- 16  checks: used somewhere already? reachable? not a duplicate?
- 17  the total description gets shorter (minimum description length)
- 18  Outside check
- 19  measured outcome the
- 20  agent cannot change
- 21  added part joins
- 22  the library
- 23  (for example a checker
- 24  reward, RLVR)
- 25  The residual r_i = observed_i - predicted_i is recorded separately for each tracked
- 26  object i and is not aggregated. Aggregation can conceal a nonzero residual when the
- 27  mean error is near zero. A candidate program is admitted only if it is supported by
- 28  at least one object, reachable from the current library, and not already represented,
- 29  and only if the total description length decreases (minimum description length).
- 30  Quantities produced internally (coverage, compression, accumulated score) do not enter
- 31  the update; the sole external input is the measured outcome.
- 32  The sought shape must itself be written as a term; held only as a preference, it accrues no residual and no check can reach it.
+ 14  broken part, or new situation?
+ 15  Add a new part
+ 16  only if description length falls
+ 17  residual r_i, never aggregated
+ 18  Residual r_i = observed_i − predicted_i is recorded per tracked object; aggregation can conceal a nonzero residual when the mean error is near zero.
+ 19  Admission requires support, reachability, and novelty per object, plus a shorter total description (minimum description length).
+ 20  The sought shape must itself be a term: held only as a preference, it accrues no residual and no check can reach it.
+ 21  TETHER FIGURES | PRESENTATION REDESIGN
+ 22  1 / 3
 ```
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original 09e5aa6620f3bc560581233cf7b1864b61c43fea21725684394f275c727c13e3  
-stripped 09e5aa6620f3bc560581233cf7b1864b61c43fea21725684394f275c727c13e3
+original 23a8bf1871e1d9de148ae656ca274520548453f306f91ec5393d042eeda38899  
+stripped 23a8bf1871e1d9de148ae656ca274520548453f306f91ec5393d042eeda38899
 
 ```
-  1  FIGURE 2
-  2  The ground: when agreement can be trusted
-  3  Agreement is informative only under conditional independence or against an exogenous anchor.
-  4  1. Everyone updates on everyone
-  5  (self-referential drift)
-  6  2. Separate, fed by one shared source
-  7  (common cause: correlated errors)
-  8  3. Checked against a fixed fact
-  9  (exogenous ground truth)
- 10  A
- 11  B
- 12  C
- 13  No outside measurement.
- 14  They converge on whoever influenced them most.
- 15  as in model collapse (training on model output)
+  1  FIGURE 2 | THE GROUND
+  2  Agreement needs a fact neither side can move
+  3  Two designs manufacture agreement. One earns it. The difference is in the arrows.
+  4  Everyone updates
+  5  on everyone
+  6  self-referential drift
+  7  A
+  8  B
+  9  C
+ 10  No outside measurement.
+ 11  They converge on whoever influenced them most.
+ 12  Model collapse is this loop, automated.
+ 13  Separate, fed by
+ 14  one shared source
+ 15  common cause: correlated errors
  16  ONE EVIDENCE POOL
  17  A
  18  B
  19  one shared source
- 20  (same data, report, or sensor)
- 21  They never talk, and still agree.
- 22  Agreement tells you about the source, not the world.
- 23  Effective sample size (Neff) is closer to 1 than to 2.
- 24  A
- 25  B
- 26  fixed outside measurement
- 27  (the anchor: it does not update on A or B)
- 28  Each is measured against it separately.
- 29  Agreement now means something: two separate
- 30  checks against the same fixed outside fact.
- 31  Definitions
- 32  Anchor (exogenous ground truth): a variable Y external to the compared frames whose
- 33  value is not altered by their outputs. Examples: a sealed test set, a timed experiment,
- 34  a physical measurement, a pre-registered patient outcome. Market prices are excluded:
- 35  they are functions of participant actions (reflexive).
- 36  Independence: errors e_A and e_B are independent conditional on the true state theta,
- 37  written e_A independent of e_B given theta. A shared source S (same data, report, or
- 38  sensor) induces S -> A and S -> B; agreement then estimates S, and the effective
- 39  sample size N_eff remains close to 1 rather than 2.
- 40  Valence: correlation serves conventions (shared meaning) but disqualifies verdicts about the world.
- 41  Design rule: purchase independence in proportion to the cost of error. In survey statistics the
- 42  same correction appears as the design effect for correlated observations; panel 2 is that
- 43  correction read as a design constraint. If the anchor updates on the frames, panel 3
- 44  reduces to panel 1 and the resulting drift is coherent, hence undetected.
- 45  Legitimacy: an anchor is admissible when the queried quantity is defined by it (human judgment,
- 46  for perceived quality). For quantities it does not measure (code correctness), it is an instrument.
- 47  Under panels 1 and 2, drift is directional: errors compound toward the frames' shared history (Bartlett, 1932).
+ 20  They never talk, and still agree.
+ 21  Agreement measures the source, not the world.
+ 22  N_eff is closer to 1 than to 2.
+ 23  Checked against
+ 24  a fixed outside fact
+ 25  exogenous ground truth
+ 26  A
+ 27  B
+ 28  fixed outside measurement
+ 29  (the anchor: does not update on A or B)
+ 30  Each is measured against it separately.
+ 31  Agreement now means something.
+ 32  No arrow back: neither side can move it.
+ 33  Anchor (exogenous ground truth): a sealed test set, timed experiment, physical measurement, or pre-registered outcome. Markets excluded: reflexive.
+ 34  Independence: errors independent given the true state; a shared source makes N_eff ≈ 1, not 2 (design effect).
+ 35  Correlation serves conventions (shared meaning) but disqualifies verdicts about the world. Drift runs toward shared history.
+ 36  TETHER FIGURES | PRESENTATION REDESIGN
+ 37  2 / 3
 ```
 
 ## Fig 3 -- Figure_3_Dependency_Chain_REV.svg
 
-original 01fd31145d8f4b67e0936c8ca0cfd2b1885febadb133a680c25c304c1a3b7c6c  
-stripped 01fd31145d8f4b67e0936c8ca0cfd2b1885febadb133a680c25c304c1a3b7c6c
+original d692f379290ba77f7c7cf0221a42820a8e4065bbfb8d0bbaf8fb68f10d2f8756  
+stripped d692f379290ba77f7c7cf0221a42820a8e4065bbfb8d0bbaf8fb68f10d2f8756
 
 ```
-  1  FIGURE 3
-  2  The dependency chain: find the break first
-  3  Each step consumes what the step above produces. Work above a break
-  4  cannot rescue the break.
-  5  1. Perception
-  6  can tell what is in front of it, and tell it apart from what was there before
-  7  2. Vocabulary (what the search can reach)
-  8  has terms for what things afford: what can be moved, opened, joined, blocked
-  9  3. The objective (what the search is for)
- 10  can say what would count as progress here, in its own terms
- 11  4. Planning
- 12  a route to that objective, chosen with incomplete information
- 13  5. Learn and carry
- 14  name what worked, verify it, and carry it to the next problem
- 15  input never arrives below here
- 16  (where a given chain breaks is a reading, not a property of the chain)
- 17  reached: its state can be measured
- 18  not reached: cannot be assessed yet
- 19  Formal statement
- 20  Let a_i denote the output of link i. If link k is not reached, links k+1 through 5
- 21  receive no defined input. Their behaviour is therefore not assessable from measurements
- 22  taken at or below the break; only link k-1, the last reached link, admits a test.
- 23  Why the middle links fail first
- 24  Perception and planning have direct tests. Vocabulary and objective ordinarily lack
- 25  instruments, so failures there persist undetected and attract the least effort.
- 26  Diagnostic rule: identify the first unreached link, and whether its status was measured or assumed, before evaluating the system.
- 27  Vocabulary link: affordances (Gibson, 1979); prior core knowledge (Spelke and Kinzler, 2007).
+  1  FIGURE 3 | THE DEPENDENCY CHAIN
+  2  Find the break first
+  3  A chain is only as strong as its first missing link. Each step consumes what the step above produces.
+  4  1
+  5  Perception
+  6  tells what is in front of it
+  7  from what was there before
+  8  2
+  9  Vocabulary
+ 10  terms for what things afford:
+ 11  movable, openable,
+ 12  joinable, blocked
+ 13  3
+ 14  Objective
+ 15  states what counts as progress,
+ 16  in its own terms
+ 17  4
+ 18  Planning
+ 19  a route to the objective,
+ 20  under incomplete information
+ 21  5
+ 22  Learn and carry
+ 23  name what worked, verify it,
+ 24  carry it to the next problem
+ 25  input never arrives below here
+ 26  (break position is a reading, not a property of the chain)
+ 27  reached: measurable
+ 28  not reached: unassessable
+ 29  Formal statement: if link k is not reached, links k+1 to 5 receive no defined input; only link k−1 admits a test.
+ 30  Middle links fail first: perception and planning have direct tests; vocabulary and objective ordinarily do not.
+ 31  Diagnostic rule: locate the first unreached link, and whether it was measured or assumed, before evaluating the system.
+ 32  Vocabulary: affordances (Gibson, 1979); core knowledge (Spelke & Kinzler, 2007). A measurement below the break is uninterpretable, not merely noisy.
+ 33  TETHER FIGURES | PRESENTATION REDESIGN
+ 34  3 / 3
 ```
 
 ## Fig 4 -- Figure_4_The_Membrane.svg

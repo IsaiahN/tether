@@ -1,67 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1550" viewBox="0 0 1600 1550" font-family="'Times New Roman', Times, serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Arial, Helvetica, sans-serif">
   <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#222222"/>
-    </marker>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#ff6b6b"/>
+    </linearGradient>
   </defs>
-  <rect width="1600" height="1550" fill="#ffffff"/>
-  <text x="70" y="66" font-size="27" letter-spacing="5" fill="#777777">FIGURE 3</text>
-  <text x="70" y="122" font-size="46" font-weight="bold" fill="#111111">The dependency chain: find the break first</text>
-  <text x="70" y="168" font-size="27" fill="#444444">Each step consumes what the step above produces. Work above a break</text>
-  <text x="70" y="202" font-size="27" fill="#444444">cannot rescue the break.</text>
-  <line x1="70" y1="232" x2="1530" y2="232" stroke="#111111" stroke-width="3"/>
+  <rect width="1920" height="1080" fill="#10243e"/>
+  <circle cx="120" cy="60" r="240" fill="#2dd4bf" opacity="0.10"/>
+  <rect y="1068" width="1920" height="12" fill="url(#bar)"/>
 
+  <text x="80" y="78" font-size="24" font-weight="bold" letter-spacing="6" fill="#2dd4bf">FIGURE 3 | THE DEPENDENCY CHAIN</text>
+  <text x="80" y="160" font-size="72" font-weight="bold" fill="#ffffff">Find the break first</text>
+  <text x="80" y="210" font-size="29" fill="#b8c6db">A chain is only as strong as its first missing link. Each step consumes what the step above produces.</text>
+
+  <!-- reached links -->
   <g text-anchor="middle">
-    <rect x="330" y="262" width="940" height="108" rx="14" fill="#fdf0ec" stroke="#a33327" stroke-width="3"/>
-    <text x="800" y="308" font-size="31" font-weight="bold" fill="#111111">1. Perception</text>
-    <text x="800" y="346" font-size="24" fill="#333333">can tell what is in front of it, and tell it apart from what was there before</text>
+    <rect x="90" y="320" width="308" height="240" rx="20" fill="#ffffff"/>
+    <rect x="90" y="320" width="308" height="18" rx="9" fill="#ff6b6b"/>
+    <text x="244" y="412" font-size="54" font-weight="bold" fill="#ff6b6b">1</text>
+    <text x="244" y="460" font-size="29" font-weight="bold" fill="#10243e">Perception</text>
+    <text x="244" y="498" font-size="20" fill="#44566e">tells what is in front of it</text>
+    <text x="244" y="526" font-size="20" fill="#44566e">from what was there before</text>
 
-    <rect x="330" y="402" width="940" height="108" rx="14" fill="#fdf0ec" stroke="#a33327" stroke-width="3"/>
-    <text x="800" y="448" font-size="31" font-weight="bold" fill="#111111">2. Vocabulary (what the search can reach)</text>
-    <text x="800" y="486" font-size="24" fill="#333333">has terms for what things afford: what can be moved, opened, joined, blocked</text>
+    <rect x="414" y="320" width="308" height="240" rx="20" fill="#ffffff"/>
+    <rect x="414" y="320" width="308" height="18" rx="9" fill="#ff6b6b"/>
+    <text x="568" y="412" font-size="54" font-weight="bold" fill="#ff6b6b">2</text>
+    <text x="568" y="456" font-size="29" font-weight="bold" fill="#10243e">Vocabulary</text>
+    <text x="568" y="492" font-size="20" fill="#44566e">terms for what things afford:</text>
+    <text x="568" y="520" font-size="20" fill="#44566e">movable, openable,</text>
+    <text x="568" y="548" font-size="20" fill="#44566e">joinable, blocked</text>
 
-    <rect x="330" y="542" width="940" height="108" rx="14" fill="#fdf0ec" stroke="#a33327" stroke-width="3"/>
-    <text x="800" y="588" font-size="31" font-weight="bold" fill="#111111">3. The objective (what the search is for)</text>
-    <text x="800" y="626" font-size="24" fill="#333333">can say what would count as progress here, in its own terms</text>
+    <rect x="738" y="320" width="308" height="240" rx="20" fill="#ffffff"/>
+    <rect x="738" y="320" width="308" height="18" rx="9" fill="#ff6b6b"/>
+    <text x="892" y="412" font-size="54" font-weight="bold" fill="#ff6b6b">3</text>
+    <text x="892" y="460" font-size="29" font-weight="bold" fill="#10243e">Objective</text>
+    <text x="892" y="498" font-size="20" fill="#44566e">states what counts as progress,</text>
+    <text x="892" y="526" font-size="20" fill="#44566e">in its own terms</text>
 
-    <rect x="330" y="790" width="940" height="108" rx="14" fill="#f4f4f2" stroke="#999999" stroke-width="3" stroke-dasharray="12 8"/>
-    <text x="800" y="836" font-size="31" font-weight="bold" fill="#111111">4. Planning</text>
-    <text x="800" y="874" font-size="24" fill="#333333">a route to that objective, chosen with incomplete information</text>
+    <!-- unreached links -->
+    <rect x="1158" y="320" width="308" height="240" rx="20" fill="none" stroke="#7e93ad" stroke-width="3" stroke-dasharray="12 9"/>
+    <text x="1312" y="412" font-size="54" font-weight="bold" fill="#7e93ad">4</text>
+    <text x="1312" y="460" font-size="29" font-weight="bold" fill="#b8c6db">Planning</text>
+    <text x="1312" y="498" font-size="20" fill="#b8c6db">a route to the objective,</text>
+    <text x="1312" y="526" font-size="20" fill="#b8c6db">under incomplete information</text>
 
-    <rect x="330" y="930" width="940" height="108" rx="14" fill="#f4f4f2" stroke="#999999" stroke-width="3" stroke-dasharray="12 8"/>
-    <text x="800" y="976" font-size="31" font-weight="bold" fill="#111111">5. Learn and carry</text>
-    <text x="800" y="1014" font-size="24" fill="#333333">name what worked, verify it, and carry it to the next problem</text>
+    <rect x="1482" y="320" width="308" height="240" rx="20" fill="none" stroke="#7e93ad" stroke-width="3" stroke-dasharray="12 9"/>
+    <text x="1636" y="412" font-size="54" font-weight="bold" fill="#7e93ad">5</text>
+    <text x="1636" y="460" font-size="29" font-weight="bold" fill="#b8c6db">Learn and carry</text>
+    <text x="1636" y="498" font-size="20" fill="#b8c6db">name what worked, verify it,</text>
+    <text x="1636" y="526" font-size="20" fill="#b8c6db">carry it to the next problem</text>
   </g>
 
-  <g stroke="#222222" stroke-width="3" fill="none">
-    <line x1="800" y1="370" x2="800" y2="398" marker-end="url(#arr)"/>
-    <line x1="800" y1="510" x2="800" y2="538" marker-end="url(#arr)"/>
-    <line x1="800" y1="898" x2="800" y2="926" marker-end="url(#arr)"/>
+  <!-- the break -->
+  <line x1="1102" y1="330" x2="1102" y2="398" stroke="#ff6b6b" stroke-width="4" stroke-dasharray="9 8"/>
+  <line x1="1102" y1="470" x2="1102" y2="550" stroke="#ff6b6b" stroke-width="4" stroke-dasharray="9 8"/>
+  <g stroke="#ff6b6b" stroke-width="8" stroke-linecap="round">
+    <line x1="1078" y1="414" x2="1126" y2="462"/>
+    <line x1="1126" y1="414" x2="1078" y2="462"/>
   </g>
-  <g stroke="#a33327" stroke-width="3" stroke-dasharray="8 7">
-    <line x1="800" y1="650" x2="800" y2="696"/>
-    <line x1="800" y1="744" x2="800" y2="786"/>
-  </g>
-  <g stroke="#a33327" stroke-width="5" stroke-linecap="round">
-    <line x1="784" y1="706" x2="816" y2="738"/>
-    <line x1="816" y1="706" x2="784" y2="738"/>
-  </g>
-  <text x="840" y="718" font-size="24" fill="#a33327">input never arrives below here</text>
-  <text x="840" y="750" font-size="22" fill="#666666">(where a given chain breaks is a reading, not a property of the chain)</text>
+  <text x="1102" y="606" font-size="26" font-weight="bold" fill="#ff6b6b" text-anchor="middle">input never arrives below here</text>
+  <text x="1102" y="642" font-size="21" fill="#b8c6db" text-anchor="middle">(break position is a reading, not a property of the chain)</text>
 
-  <rect x="330" y="1078" width="34" height="24" rx="4" fill="#fdf0ec" stroke="#a33327" stroke-width="3"/>
-  <text x="378" y="1098" font-size="24" fill="#222222">reached: its state can be measured</text>
-  <rect x="800" y="1078" width="34" height="24" rx="4" fill="#f4f4f2" stroke="#999999" stroke-width="3" stroke-dasharray="7 5"/>
-  <text x="848" y="1098" font-size="24" fill="#222222">not reached: cannot be assessed yet</text>
+  <rect x="90" y="612" width="30" height="22" rx="4" fill="#ffffff"/>
+  <text x="132" y="631" font-size="21" fill="#d7e3f2">reached: measurable</text>
+  <rect x="90" y="648" width="30" height="22" rx="4" fill="none" stroke="#7e93ad" stroke-width="3" stroke-dasharray="7 5"/>
+  <text x="132" y="667" font-size="21" fill="#d7e3f2">not reached: unassessable</text>
 
-  <line x1="70" y1="1140" x2="1530" y2="1140" stroke="#bbbbbb" stroke-width="2"/>
-  <text x="70" y="1192" font-size="28" font-weight="bold" fill="#111111">Formal statement</text>
-  <text x="70" y="1230" font-size="25" fill="#222222">Let a_i denote the output of link i. If link k is not reached, links k+1 through 5</text>
-  <text x="70" y="1264" font-size="25" fill="#222222">receive no defined input. Their behaviour is therefore not assessable from measurements</text>
-  <text x="70" y="1298" font-size="25" fill="#222222">taken at or below the break; only link k-1, the last reached link, admits a test.</text>
-  <text x="70" y="1348" font-size="28" font-weight="bold" fill="#111111">Why the middle links fail first</text>
-  <text x="70" y="1386" font-size="25" fill="#222222">Perception and planning have direct tests. Vocabulary and objective ordinarily lack</text>
-  <text x="70" y="1420" font-size="25" fill="#222222">instruments, so failures there persist undetected and attract the least effort.</text>
-  <text x="70" y="1472" font-size="25" fill="#111111">Diagnostic rule: identify the first unreached link, and whether its status was measured or assumed, before evaluating the system.</text>
-  <text x="70" y="1512" font-size="24" fill="#444444">Vocabulary link: affordances (Gibson, 1979); prior core knowledge (Spelke and Kinzler, 2007).</text>
+  <rect x="80" y="712" width="1760" height="268" rx="16" fill="#1b3654"/>
+  <text x="110" y="762" font-size="24" fill="#d7e3f2">Formal statement: if link k is not reached, links k+1 to 5 receive no defined input; only link k−1 admits a test.</text>
+  <text x="110" y="806" font-size="24" fill="#d7e3f2">Middle links fail first: perception and planning have direct tests; vocabulary and objective ordinarily do not.</text>
+  <text x="110" y="850" font-size="24" fill="#d7e3f2">Diagnostic rule: locate the first unreached link, and whether it was measured or assumed, before evaluating the system.</text>
+  <text x="110" y="900" font-size="22" fill="#7e93ad">Vocabulary: affordances (Gibson, 1979); core knowledge (Spelke &amp; Kinzler, 2007). A measurement below the break is uninterpretable, not merely noisy.</text>
+
+  <text x="80" y="1052" font-size="19" fill="#7e93ad">TETHER FIGURES | PRESENTATION REDESIGN</text>
+  <text x="1840" y="1052" font-size="19" fill="#7e93ad" text-anchor="end">3 / 3</text>
 </svg>
