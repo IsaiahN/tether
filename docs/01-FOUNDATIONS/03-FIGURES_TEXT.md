@@ -8,38 +8,41 @@ with the C2PA provenance block removed (the reviewer's upload).
 
 ## Fig 1 -- Figure_1_The_Agent_REV3.svg
 
-original 6158569f9c538c139c8b260d38461b69dd4d127336d3746451f624feddb863aa  
-stripped 6158569f9c538c139c8b260d38461b69dd4d127336d3746451f624feddb863aa
+original dc445d03a3f88ff783ff712db57b9d4b727e5f9b42aad769bdb02f87f5e17b7d  
+stripped dc445d03a3f88ff783ff712db57b9d4b727e5f9b42aad769bdb02f87f5e17b7d
 
 ```
   1  FIGURE 1 | THE AGENT LOOP
   2  New parts are added only when they pay
   3  Per-object prediction errors drive the loop; the library grows only when total description length falls.
-  4  OUTSIDE
-  5  CHECK
-  6  measured outcome
-  7  Library
-  8  reusable typed programs (DSL)
-  9  Act and observe
- 10  perceive · plan · act · predict
- 11  Prediction error
- 12  expected vs observed, per object
- 13  Sort the error
- 14  broken part, or new situation?
- 15  Add a new part
- 16  only if description length falls
- 17  residual r_i, never aggregated
- 18  Residual r_i = observed_i − predicted_i is recorded per tracked object; aggregation can conceal a nonzero residual when the mean error is near zero.
- 19  Admission requires support, reachability, and novelty per object, plus a shorter total description (minimum description length).
- 20  The sought shape must itself be a term: held only as a preference, it accrues no residual and no check can reach it.
- 21  TETHER FIGURES | PRESENTATION REDESIGN
- 22  1 / 3
+  4  OUTSIDE CHECK
+  5  measured outcome
+  6  Library
+  7  reusable typed programs (DSL)
+  8  Act and observe
+  9  perceive · plan · act · predict
+ 10  Prediction error
+ 11  expected vs observed, per object
+ 12  Sort the error
+ 13  broken, new, or refuted?
+ 14  Add a new part
+ 15  only if description length falls
+ 16  residual r_i, never aggregated
+ 17  The sought shape must itself be a term;
+ 18  as a preference it accrues no residual.
+ 19  joins the library: building gets
+ 20  cheaper, finding does not
+ 21  Residual r_i = observed_i − predicted_i, recorded per tracked object and never aggregated; a nonzero residual can hide inside a near-zero mean.
+ 22  Errors are sorted before action: transferred, novel, broken (rebinding or mechanism), or refuted. A refutation owes a refusal, not an explanation.
+ 23  Admission requires support, reachability, and novelty per object, plus a shorter total description (minimum description length).
+ 24  TETHER FIGURES | INFOGRAPHIC REDESIGN
+ 25  1 / 3
 ```
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original b66444e745e73c750ac10c54960d9d67a1252ea401f439dfa2130c775fe91d49  
-stripped b66444e745e73c750ac10c54960d9d67a1252ea401f439dfa2130c775fe91d49
+original 55f52e61b0e4b1093debd5fdcc27ac9ba7c72e6663cb022b740b4f937edafcdd  
+stripped 55f52e61b0e4b1093debd5fdcc27ac9ba7c72e6663cb022b740b4f937edafcdd
 
 ```
   1  FIGURE 2 | THE GROUND
@@ -77,14 +80,15 @@ stripped b66444e745e73c750ac10c54960d9d67a1252ea401f439dfa2130c775fe91d49
  33  Anchor (exogenous ground truth): a sealed test set, timed experiment, physical measurement, or pre-registered outcome. Markets excluded: reflexive.
  34  Independence: errors independent given the true state; a shared source makes N_eff ≈ 1, not 2 (design effect).
  35  Correlation serves conventions (shared meaning) but disqualifies verdicts about the world. Drift runs toward shared history.
- 36  TETHER FIGURES | PRESENTATION REDESIGN
- 37  2 / 3
+ 36  Metamerism: distinct sources can yield identical readings; an instrument must discriminate sources and beat the informed baseline.
+ 37  TETHER FIGURES | INFOGRAPHIC REDESIGN
+ 38  2 / 3
 ```
 
 ## Fig 3 -- Figure_3_Dependency_Chain_REV.svg
 
-original d692f379290ba77f7c7cf0221a42820a8e4065bbfb8d0bbaf8fb68f10d2f8756  
-stripped d692f379290ba77f7c7cf0221a42820a8e4065bbfb8d0bbaf8fb68f10d2f8756
+original e28573efde25ba8f2777dd1d9362ca4cc90cc21c31b5ead38d56218407eba908  
+stripped e28573efde25ba8f2777dd1d9362ca4cc90cc21c31b5ead38d56218407eba908
 
 ```
   1  FIGURE 3 | THE DEPENDENCY CHAIN
@@ -119,7 +123,7 @@ stripped d692f379290ba77f7c7cf0221a42820a8e4065bbfb8d0bbaf8fb68f10d2f8756
  30  Middle links fail first: perception and planning have direct tests; vocabulary and objective ordinarily do not.
  31  Diagnostic rule: locate the first unreached link, and whether it was measured or assumed, before evaluating the system.
  32  Vocabulary: affordances (Gibson, 1979); core knowledge (Spelke & Kinzler, 2007). A measurement below the break is uninterpretable, not merely noisy.
- 33  TETHER FIGURES | PRESENTATION REDESIGN
+ 33  TETHER FIGURES | INFOGRAPHIC REDESIGN
  34  3 / 3
 ```
 
