@@ -42,12 +42,12 @@ stripped 9e4dffd11b33423512b8a83d5b1276bf8a39490838d703b1f1bba38500a62b19
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original 5d94f4a33234f193df9ee7131d6255a84d2301672e949ed2b73cd3db6d9a8447  
-stripped 5d94f4a33234f193df9ee7131d6255a84d2301672e949ed2b73cd3db6d9a8447
+original 9064ec515084d1a50b90835db414da694e989a73da6680cac547cd8e28c3eb75  
+stripped 9064ec515084d1a50b90835db414da694e989a73da6680cac547cd8e28c3eb75
 
 ```
   1  FIGURE 2 | THE GROUND
-  2  Agreement needs a fact neither side can persuade
+  2  Agreement needs an anchor neither side can persuade
   3  Several points of view: what decides what is true? Anchors do.
   4  Everyone updates
   5  on everyone
