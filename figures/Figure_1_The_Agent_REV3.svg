@@ -32,9 +32,9 @@
 
   <!-- centre hub at the canvas centre (960, 580) -->
   <circle cx="960" cy="580" r="118" fill="#0e7c86" stroke="#4A3728" stroke-width="6"/>
-  <path d="M902 572 l36 36 l74 -80" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="960" y="648" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">OUTSIDE CHECK</text>
-  <text x="960" y="672" font-size="18" fill="#cdeef0" text-anchor="middle">measured outcome</text>
+  <g transform="translate(960,538)" stroke="#ffffff" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="-42" y="-60" width="84" height="104" rx="12"/><rect x="-18" y="-72" width="36" height="18" rx="8" fill="#ffffff" stroke="none"/><path d="M-28 -26 l8 8 l14 -16"/><path d="M-4 -24 h32"/><path d="M-28 0 l8 8 l14 -16"/><path d="M-4 2 h32"/><path d="M-28 26 l8 8 l14 -16"/><path d="M-4 28 h32"/></g>
+  <text x="960" y="630" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">OUTSIDE CHECK</text>
+  <text x="960" y="654" font-size="16" fill="#cdeef0" text-anchor="middle">measured outcome</text>
 
   <!-- nodes on the ellipse: Library top, Act right, Error lower-right, Sort lower-left, Add left -->
   <g text-anchor="middle">
@@ -77,9 +77,9 @@
   </g>
 
   <rect x="120" y="896" width="1680" height="148" rx="16" fill="#4A3728"/>
-  <text x="150" y="936" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>Keep each thing's error separate, or one bad thing hides in the average.</tspan></text>
+  <text x="150" y="936" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>Keep each thing's error separate, or one bad thing hides in the average. Keep a dated paper trail too: content can be generated instantly, elapsed time cannot be faked.</tspan></text>
   <text x="150" y="968" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>Only add a new part if useful, reachable, new, and it shortens the whole story: a seed grows in the room it lands in.</tspan></text>
-  <text x="150" y="1000" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>r_i per slot s, unaggregated; ROUTE sorts transferred/novel/broken/refuted. Internal quantities (coverage, compression) are not evidence.</tspan></text>
+  <text x="150" y="1000" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>r_i per slot, unaggregated; ROUTE sorts transferred/novel/broken/refuted. Evidence: dated append-only record (provenance), not scores.</tspan></text>
   <text x="150" y="1032" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>Admission iff support × reachability × novelty, and |f| + left(R,f) below |R| (MDL); sought shape bound as term, not preference.</tspan></text>
   <text x="1800" y="1062" font-size="19" fill="#7e93ad" text-anchor="end">1 / 14</text>
   <text x="1840" y="52" font-size="16" fill="#4A3728" text-anchor="end" letter-spacing="2">tether v4</text>

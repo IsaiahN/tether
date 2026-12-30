@@ -78,7 +78,13 @@ earns admission only under consequence, when contact with the world
 pays or refuses it, not because it compresses the training shelf
 neatly. Internal scores (coverage, compression, attention) are not
 evidence, a point the *Recursive Self-Improvement Trap* makes about
-prestige never counting as action budget.
+prestige never counting as action budget. **Underscored**: the
+dated, append-only record is the evidence (provenance: what was
+tried, in what order, and what the outside check said). Content
+can be generated instantly, even by generative tools; elapsed
+time and witnessed order cannot be manufactured after the fact,
+which is what lets a paper trail tell real work from fabricated
+work.
 
 ## Fig 2: The Ground
 
@@ -121,7 +127,12 @@ call model collapse.
 ## Fig 3: The Dependency Chain
 
 Plain: work on a chain only counts where every earlier step actually
-receives its input. Fix the first missing step before polishing the
+receives its input. The numbers are the order, and each step states
+its value concretely: perception is real contact with what is
+there, vocabulary gives parts names so differences can be worked
+on, the objective makes progress checkable, planning picks a
+route instead of wandering, and learning carries verified wins to
+the next problem. Fix the first missing step before polishing the
 later ones, because nothing above a break can rescue the break, and
 a step that never receives its input cannot be tested at all. Say
 plainly where the chain stops: measured, or assumed.
@@ -176,9 +187,13 @@ arrangement information those few words record.
 
 Plain: you cannot make a genuinely new building block by mixing the
 ones you have, at any depth. A new block arrives only by import,
-with its provenance checked. Reachability falls when a refusal
-removes standing, and search inside the closure can estimate the
-reach but never extend it.
+with its papers: where it came from, when, and who witnessed it.
+That paper trail is what tells a real import from a fabricated one:
+generative tools can manufacture content instantly, but elapsed
+time and a witnessed, ordered history cannot be manufactured after
+the fact. Reachability falls when a refusal removes standing, and
+search inside the closure can estimate the reach but never extend
+it.
 
 Technical: minting composes within closure(Γ) and adds no atom;
 import, through a provenance gate and a shadow test, alone expands
@@ -195,8 +210,33 @@ no amount of recombination recovers which source it was.
 
 ## Fig 7: The Room Chain
 
+Headline: how you make progress from decision to decision, reducing
+the residual (the unknowns still carried) at each handoff.
+
 Plain: if every new room is just the last room again, the chain is
-going in circles. Agreement inside one room is variation, not a
+going in circles. Rooms are refreshed before they go stale and
+kept matched to the question being asked: independence decays
+with use, so a checking room calibrated against too long must be
+rotated for a fresh one, and a room whose sameness is fixed at
+origin can only be replaced. When the correlation is near one, the room is
+spent in the collapse sense: negotiation between near-identical
+frames, differences averaged out to nothing like a flat gradient.
+The remedy is variety, fresh perspectives, data and frames for
+clarity, kept balanced so redundant views cannot stack the vote:
+two against one, or many against few, can feel persuasive on
+their own, but only the ground actually decides. A room also
+becomes less trustworthy and less useful the longer its parties
+work together and build shared points of view: their differences
+are what keep them honest, but because updating runs both ways,
+time together erodes exactly those differences. There is no final room: a room satisfies
+the core search goal when the answer is in closure, while the
+library as a whole is never complete. Truth here is the full
+reality no single view pictures; each room is a partial slice,
+and even the collective slices miss kinds of data about the
+same experience. The grounded chain is the checked one: every
+room verifies against the ground and leaves a dated receipt,
+a provenance chain in the timeline that cannot be rewritten;
+the mirror chain, by contrast, is stale from the start. Agreement inside one room is variation, not a
 verdict; the verdict happens between rooms, where selection happens,
 and progress is scored per handoff.
 
@@ -213,7 +253,7 @@ different rooms and a real selection between them.
 
 ## Fig 8: The Union Surplus
 
-Plain: two people with the same books add nothing by meeting.
+Plain: two frames with the same sources add nothing by meeting.
 Recombining what a closure already contains can never certify the
 closure itself, and failing to find something inside it proves
 nothing about whether it is there.
@@ -235,7 +275,7 @@ trace that does not exist can never be closed from inside.
 ## Fig 9: Leave, Arrive, Search
 
 Plain: before searching anywhere, check whether the answer is
-already in the room. If not, look up who might hold it, matching on
+already in the room. If not, look up what frame might hold it, matching on
 shape: how many parts it takes, whether order matters, and at what
 scale it lives.
 
@@ -264,7 +304,26 @@ invariant and the channel decays.
 From the posts: **Underscored** from *How a Society of Agents*: the
 shared store needs a named maintainer, and a member that stalls or
 crashes is a channel failure, handled by routing around the channel,
-never by lowering the test. **Underscored** from *The Last Mile*:
+never by lowering the test. The maintainer is the outside source
+that keeps the anchor working for the frames in Fig 2, and the
+anonymity runs both ways: the frames cannot identify or reach the
+maintainer, and the maintainer sees no names or prestige, so
+reputation cannot cloud judgement and the anchor stays
+unpersuadable. Prestige is not action; mistaking one for the other
+corrupts many systems and is a persistent problem in social
+systems. The balance: the maintainer(s) are in a different room, with a
+different problem and the same weaknesses as the frames (drift,
+prestige capture, stale calibration), so objectivity and
+distance are needed on that side too, and refresh applies there
+as well. The seat map adds two duties the panels presuppose: the
+maintainer never looks inside the frames (its blindness to the
+interiors is the zero-knowledge condition that keeps its rulings
+independent), and it decides what evidence gets collected at all,
+by lot or open rules, with rulings written down so mistakes can
+be found later. The same fit rule governs staying in a role: whoever can
+best answer the room's current question fills it, and cedes or
+shifts when the room's nature changes, even if they were the
+right presence several rooms back. **Underscored** from *The Last Mile*:
 keeping the test fair means designing it so the room's own informed
 baseline is beaten honestly, with stakes declared in advance. The
 *Recursive Self-Improvement Trap* states the same office from the
@@ -274,8 +333,8 @@ be spent as the second.
 
 ## Fig 11: The Habitat
 
-Plain: what a helper can do depends on the place it lands, not only
-on the helper. Capability is a property of agent and habitat
+Plain: what an agent or system can do depends on the place it lands, not only
+on the agent itself. Capability is a property of agent and habitat
 together. Isolation is never removal of the habitat; it is
 substitution of one habitat for another, deliberate and named.
 
