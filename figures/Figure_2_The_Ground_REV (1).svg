@@ -58,8 +58,7 @@
   <rect x="740" y="422" width="440" height="224" fill="none" stroke="#888888" stroke-width="2.5" stroke-dasharray="10 8"/>
   <text x="960" y="390" font-size="19" fill="#666666" text-anchor="middle">ONE EVIDENCE POOL</text>
   <g stroke="#222222" stroke-width="3.5">
-    <line x1="862" y1="562" x2="844" y2="512" marker-end="url(#arr)"/>
-    <line x1="1058" y1="562" x2="1076" y2="512" marker-end="url(#arr)"/><line x1="852" y1="512" x2="868" y2="560" marker-end="url(#arr)"/><line x1="1086" y1="512" x2="1070" y2="560" marker-end="url(#arr)"/>
+    <line x1="856" y1="554" x2="844" y2="518" marker-end="url(#arr)"/><line x1="1074" y1="554" x2="1086" y2="518" marker-end="url(#arr)"/><line x1="840" y1="518" x2="850" y2="548" marker-end="url(#arr)"/><line x1="1096" y1="518" x2="1086" y2="548" marker-end="url(#arr)"/>
   </g>
   <use href="#person" transform="translate(840,478) scale(1.6)"/>
   <use href="#computer" transform="translate(1080,478) scale(1.6)"/>
@@ -80,7 +79,7 @@
   <text x="1570" y="370" font-size="21" fill="#14663f" text-anchor="middle">verifiable, testable truth</text>
   <g stroke="#222222" stroke-width="3.5">
     <line x1="1436" y1="572" x2="1418" y2="526" marker-end="url(#arr)"/>
-    <line x1="1704" y1="572" x2="1722" y2="526" marker-end="url(#arr)"/><circle cx="1427" cy="548" r="17" fill="#d64541"/><text x="1427" y="557" font-size="24" fill="#ffffff" font-weight="bold" text-anchor="middle">×</text><circle cx="1713" cy="548" r="17" fill="#14663f"/><text x="1713" y="557" font-size="24" fill="#ffffff" font-weight="bold" text-anchor="middle">✓</text>
+    <line x1="1704" y1="572" x2="1722" y2="526" marker-end="url(#arr)"/>
   </g>
   <use href="#person" transform="translate(1410,480) scale(1.6)"/>
   <use href="#computer" transform="translate(1730,480) scale(1.6)"/>
@@ -93,7 +92,7 @@
     <path d="M1400 599 v28 M1386 610 h28 M1388 618 a12 12 0 0 0 24 0"/>
   </g>
   <text x="1426" y="604" font-size="23" fill="#0d4d2e">fixed outside measurement</text>
-  <text x="1426" y="630" font-size="18" fill="#0d4d2e">(the anchor: does not update on A or B)</text>
+  <text x="1426" y="630" font-size="18" fill="#0d4d2e">(the anchor: does not update on A or B)</text><circle cx="1456" cy="444" r="12" fill="#ff6b6b"/><path d="M1451 439 L1461 449 M1461 439 L1451 449" stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="1786" cy="444" r="12" fill="#0e7c86"/><path d="M1780 444 l4 5 l9 -11" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
   <text x="1570" y="694" font-size="22" fill="#333333" text-anchor="middle">Each is measured against it separately.</text>
   <text x="1570" y="732" font-size="21" fill="#14663f" text-anchor="middle">Agreement now means something.</text>
   <text x="1570" y="766" font-size="21" fill="#14663f" text-anchor="middle">No arrow back: neither side can persuade it.</text>

@@ -42,8 +42,8 @@ stripped 319e4d098bfa48d8d2cbd75d6b0b5943285c4f7e95589c4ced2c333b6f5f9614
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original 9ccde7d9c8c08f210237f29af8b334e30517541f88cfbfb922252ad628a80bb5  
-stripped 9ccde7d9c8c08f210237f29af8b334e30517541f88cfbfb922252ad628a80bb5
+original f9cc9c9a8172f8dd483e5bf393faeca612a60b60bce8bd44a0cf09701f4ddb72  
+stripped f9cc9c9a8172f8dd483e5bf393faeca612a60b60bce8bd44a0cf09701f4ddb72
 
 ```
   1  FIGURE 2 | THE GROUND
@@ -74,24 +74,22 @@ stripped 9ccde7d9c8c08f210237f29af8b334e30517541f88cfbfb922252ad628a80bb5
  26  Checked against
  27  a fixed outside fact
  28  verifiable, testable truth
- 29  ×
- 30  ✓
- 31  A
- 32  B
- 33  fixed outside measurement
- 34  (the anchor: does not update on A or B)
- 35  Each is measured against it separately.
- 36  Agreement now means something.
- 37  No arrow back: neither side can persuade it.
- 38  1
- 39  2
- 40  3
- 41  PLAIN TERMS   People, a group, a person with a chatbot, or agents checking only each other can drift together and all be wrong.
- 42  PLAIN TERMS   The same reading can come from different sources, so the test must tell them apart and beat what the room already knows.
- 43  TECHNICAL   Anchor Y exogenous and frame-invariant; e_A independent of e_B given theta; shared source S gives N_eff ~ 1 (Kish design effect).
- 44  TECHNICAL   Valence: correlation serves conventions, not verdicts; shared-history drift (Bartlett); beat the informed baseline. Collapse is this loop, whoever is in it.
- 45  2 / 14
- 46  tether v4
+ 29  A
+ 30  B
+ 31  fixed outside measurement
+ 32  (the anchor: does not update on A or B)
+ 33  Each is measured against it separately.
+ 34  Agreement now means something.
+ 35  No arrow back: neither side can persuade it.
+ 36  1
+ 37  2
+ 38  3
+ 39  PLAIN TERMS   People, a group, a person with a chatbot, or agents checking only each other can drift together and all be wrong.
+ 40  PLAIN TERMS   The same reading can come from different sources, so the test must tell them apart and beat what the room already knows.
+ 41  TECHNICAL   Anchor Y exogenous and frame-invariant; e_A independent of e_B given theta; shared source S gives N_eff ~ 1 (Kish design effect).
+ 42  TECHNICAL   Valence: correlation serves conventions, not verdicts; shared-history drift (Bartlett); beat the informed baseline. Collapse is this loop, whoever is in it.
+ 43  2 / 14
+ 44  tether v4
 ```
 
 ## Fig 3 -- Figure_3_Dependency_Chain_REV.svg
