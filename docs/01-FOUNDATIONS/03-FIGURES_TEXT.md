@@ -8,8 +8,8 @@ with the C2PA provenance block removed (the reviewer's upload).
 
 ## Fig 1 -- Figure_1_The_Agent_REV3.svg
 
-original 43958569f74b48d1244025c3bc07d363194979493a8363b255ce393888d86d3f  
-stripped 43958569f74b48d1244025c3bc07d363194979493a8363b255ce393888d86d3f
+original 298a29f8e662ba00a111919cd83c9a7861d4cd880614a98fc5b23afaae3cdd01  
+stripped 298a29f8e662ba00a111919cd83c9a7861d4cd880614a98fc5b23afaae3cdd01
 
 ```
   1  FIGURE 1 | THE AGENT LOOP
@@ -35,14 +35,14 @@ stripped 43958569f74b48d1244025c3bc07d363194979493a8363b255ce393888d86d3f
  21  Residual r_i = observed_i − predicted_i, per tracked object, never aggregated; a nonzero residual can hide inside a near-zero mean.
  22  Errors are sorted before action: transferred, novel, broken (rebinding or mechanism), or refuted. A refutation owes a refusal, not an explanation.
  23  Admission requires support, reachability, and novelty per object, plus a shorter total description (minimum description length).
- 24  TETHER FIGURES | INFOGRAPHIC REDESIGN
+ 24  TETHER FIGURES | V4
  25  1 / 3
 ```
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original 55f52e61b0e4b1093debd5fdcc27ac9ba7c72e6663cb022b740b4f937edafcdd  
-stripped 55f52e61b0e4b1093debd5fdcc27ac9ba7c72e6663cb022b740b4f937edafcdd
+original 784cfe59fc417cf714bb2a7800afd1dd637aafd27c87c8d14531d7998a8401fb  
+stripped 784cfe59fc417cf714bb2a7800afd1dd637aafd27c87c8d14531d7998a8401fb
 
 ```
   1  FIGURE 2 | THE GROUND
@@ -81,14 +81,14 @@ stripped 55f52e61b0e4b1093debd5fdcc27ac9ba7c72e6663cb022b740b4f937edafcdd
  34  Independence: errors independent given the true state; a shared source makes N_eff ≈ 1, not 2 (design effect).
  35  Correlation serves conventions (shared meaning) but disqualifies verdicts about the world. Drift runs toward shared history.
  36  Metamerism: distinct sources can yield identical readings; an instrument must discriminate sources and beat the informed baseline.
- 37  TETHER FIGURES | INFOGRAPHIC REDESIGN
+ 37  TETHER FIGURES | V4
  38  2 / 3
 ```
 
 ## Fig 3 -- Figure_3_Dependency_Chain_REV.svg
 
-original e28573efde25ba8f2777dd1d9362ca4cc90cc21c31b5ead38d56218407eba908  
-stripped e28573efde25ba8f2777dd1d9362ca4cc90cc21c31b5ead38d56218407eba908
+original f13c2fba19a39545af138a705c822b8a00762fc814d489b64be3127dbeac4321  
+stripped f13c2fba19a39545af138a705c822b8a00762fc814d489b64be3127dbeac4321
 
 ```
   1  FIGURE 3 | THE DEPENDENCY CHAIN
@@ -123,7 +123,7 @@ stripped e28573efde25ba8f2777dd1d9362ca4cc90cc21c31b5ead38d56218407eba908
  30  Middle links fail first: perception and planning have direct tests; vocabulary and objective ordinarily do not.
  31  Diagnostic rule: locate the first unreached link, and whether it was measured or assumed, before evaluating the system.
  32  Vocabulary: affordances (Gibson, 1979); core knowledge (Spelke & Kinzler, 2007). A measurement below the break is uninterpretable, not merely noisy.
- 33  TETHER FIGURES | INFOGRAPHIC REDESIGN
+ 33  TETHER FIGURES | V4
  34  3 / 3
 ```
 

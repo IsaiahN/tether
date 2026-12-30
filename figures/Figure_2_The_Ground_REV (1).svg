@@ -91,6 +91,6 @@
   <text x="110" y="920" font-size="21" fill="#d7e3f2">Independence: errors independent given the true state; a shared source makes N_eff ≈ 1, not 2 (design effect).</text>
   <text x="110" y="958" font-size="21" fill="#d7e3f2">Correlation serves conventions (shared meaning) but disqualifies verdicts about the world. Drift runs toward shared history.</text>
   <text x="110" y="996" font-size="21" fill="#d7e3f2">Metamerism: distinct sources can yield identical readings; an instrument must discriminate sources and beat the informed baseline.</text>
-  <text x="80" y="1060" font-size="19" fill="#7e93ad">TETHER FIGURES | INFOGRAPHIC REDESIGN</text>
+  <text x="80" y="1060" font-size="19" fill="#7e93ad">TETHER FIGURES | V4</text>
   <text x="1840" y="1060" font-size="19" fill="#7e93ad" text-anchor="end">2 / 3</text>
 </svg>
