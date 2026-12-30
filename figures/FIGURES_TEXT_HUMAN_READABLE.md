@@ -83,7 +83,15 @@ prestige never counting as action budget.
 ## Fig 2: The Ground
 
 Plain: two checkers who only ever check each other can drift
-together and both be wrong in the same direction. Agreement counts
+together and both be wrong in the same direction. The actors in the
+panels are deliberately mixed kinds, a person, a computer, and a
+book, because a frame can be any of them: a person reasoning in a
+circle or with a chatbot that only agrees back, a group, agents
+training on their own output, or a body of work that is one recorded
+point of view (usually opinion mixed with anecdote and some data)
+citing only itself. This loop, lived at human speed, is the
+mechanism behind groupthink and hype cascades as well as the
+automated case. Agreement counts
 only when the errors are independent given the truth, or when both
 are measured against something fixed that neither can talk round.
 A market does not count as that fixed thing, because a market moves

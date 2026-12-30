@@ -10,6 +10,16 @@
       <circle cx="0" cy="-16" r="13" fill="#4A3728"/>
       <path d="M-18 26 C-18 2 -9 -6 0 -6 C9 -6 18 2 18 26 Z" fill="#4A3728"/>
     </g>
+    <g id="computer">
+      <rect x="-26" y="-26" width="52" height="38" rx="6" fill="#4A3728"/>
+      <rect x="-19" y="-19" width="38" height="24" rx="3" fill="#fff9ef"/>
+      <path d="M0 12 v8 M-14 24 h28" stroke="#4A3728" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="book">
+      <rect x="-22" y="-26" width="44" height="52" rx="5" fill="#4A3728"/>
+      <rect x="-15" y="-19" width="30" height="38" rx="2" fill="#fff9ef"/>
+      <path d="M-9 -8 h18 M-9 1 h18 M-9 10 h12" stroke="#8a7a5c" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    </g>
   </defs>
   <rect width="1920" height="1080" fill="#fff9ef"/>
   <circle cx="1830" cy="40" r="230" fill="#ff6b6b" opacity="0.12"/>
@@ -30,14 +40,15 @@
     <line x1="426" y1="498" x2="380" y2="544" marker-start="url(#arr)" marker-end="url(#arr)"/>
   </g>
   <use href="#person" transform="translate(250,470) scale(1.6)"/>
-  <use href="#person" transform="translate(450,470) scale(1.6)"/>
-  <use href="#person" transform="translate(350,585) scale(1.6)"/>
+  <use href="#computer" transform="translate(450,470) scale(1.6)"/>
+  <use href="#book" transform="translate(350,585) scale(1.6)"/>
   <g font-size="24" font-weight="bold" fill="#0E7C86" text-anchor="middle">
     <text x="250" y="404">A</text><text x="450" y="404">B</text><text x="350" y="519">C</text>
   </g>
+  <text x="350" y="658" font-size="18" fill="#6b5a4a" text-anchor="middle">person, computer, or book: any of them can be a frame</text>
   <text x="350" y="694" font-size="22" fill="#333333" text-anchor="middle">No outside measurement.</text>
   <text x="350" y="728" font-size="22" fill="#333333" text-anchor="middle">They converge on whoever influenced them most.</text>
-  <text x="350" y="768" font-size="21" fill="#a33327" text-anchor="middle">Model collapse is this loop, automated.</text>
+  <text x="350" y="768" font-size="21" fill="#a33327" text-anchor="middle">Collapse is this loop: person, work, or model.</text>
 
   <!-- Card 2 -->
   <rect x="690" y="240" width="540" height="570" rx="24" fill="#ffffff" stroke="#4A3728" stroke-width="4"/>
@@ -51,12 +62,13 @@
     <line x1="1058" y1="562" x2="1076" y2="512" marker-end="url(#arr)"/>
   </g>
   <use href="#person" transform="translate(840,478) scale(1.6)"/>
-  <use href="#person" transform="translate(1080,478) scale(1.6)"/>
+  <use href="#computer" transform="translate(1080,478) scale(1.6)"/>
   <g font-size="24" font-weight="bold" fill="#0E7C86" text-anchor="middle">
     <text x="840" y="412">A</text><text x="1080" y="412">B</text>
   </g>
   <rect x="770" y="562" width="380" height="56" rx="12" fill="#f7f3e3" stroke="#8a7a2e" stroke-width="3"/>
-  <text x="960" y="597" font-size="23" fill="#5c4d12" text-anchor="middle">one shared source</text>
+  <use href="#book" transform="translate(812,590) scale(0.85)"/>
+  <text x="975" y="597" font-size="23" fill="#5c4d12" text-anchor="middle">one shared source</text>
   <text x="960" y="694" font-size="22" fill="#333333" text-anchor="middle">They never talk, and still agree.</text>
   <text x="960" y="732" font-size="21" fill="#a33327" text-anchor="middle">Agreement measures the source, not the world.</text>
   <text x="960" y="766" font-size="21" fill="#a33327" text-anchor="middle">N_eff is closer to 1 than to 2.</text>
@@ -70,7 +82,7 @@
     <line x1="1418" y1="524" x2="1436" y2="572" marker-end="url(#arr)"/>
     <line x1="1722" y1="524" x2="1704" y2="572" marker-end="url(#arr)"/>
   </g>
-  <use href="#person" transform="translate(1410,480) scale(1.6)"/>
+  <use href="#computer" transform="translate(1410,480) scale(1.6)"/>
   <use href="#person" transform="translate(1730,480) scale(1.6)"/>
   <g font-size="24" font-weight="bold" fill="#0E7C86" text-anchor="middle">
     <text x="1410" y="414">A</text><text x="1730" y="414">B</text>
@@ -87,7 +99,7 @@
   <text x="1570" y="766" font-size="21" fill="#14663f" text-anchor="middle">No arrow back: neither side can persuade it.</text>
 
   <rect x="80" y="840" width="1760" height="190" rx="16" fill="#4A3728"/>
-  <text x="110" y="882" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>Two people checking only each other can drift together and both be wrong. Markets move when pushed, so they do not count.</tspan></text>
+  <text x="110" y="882" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>People, a group, a person with a chatbot, or agents checking only each other can drift together and all be wrong. Markets move when pushed, so they do not count.</tspan></text>
   <text x="110" y="920" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>The same reading can come from different sources, so the test must tell them apart and beat what the room already knows.</tspan></text>
   <text x="110" y="958" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>Anchor Y exogenous and frame-invariant; e_A independent of e_B given theta; shared source S gives N_eff ~ 1 (Kish design effect).</tspan></text>
   <text x="110" y="996" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>Valence: correlation serves conventions, not verdicts; shared-history drift (Bartlett); beat the informed baseline. Groundless drift is collapse (person, work, agents alike).</tspan></text>
