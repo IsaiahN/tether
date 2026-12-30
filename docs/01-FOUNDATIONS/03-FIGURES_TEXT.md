@@ -42,13 +42,13 @@ stripped 9e4dffd11b33423512b8a83d5b1276bf8a39490838d703b1f1bba38500a62b19
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original a8457172b0b041b79e4e5b3fc7e425efdd8fbdae56e736b5f9fb6429c32cb7c0  
-stripped a8457172b0b041b79e4e5b3fc7e425efdd8fbdae56e736b5f9fb6429c32cb7c0
+original 36735a661604c0951fd55e248db2c386240f91308e9e5bfde092d2ffa7884785  
+stripped 36735a661604c0951fd55e248db2c386240f91308e9e5bfde092d2ffa7884785
 
 ```
   1  FIGURE 2 | THE GROUND
   2  Agreement needs a fact neither side can persuade
-  3  Two designs manufacture agreement. One earns it. The difference is in the arrows.
+  3  Several points of view: what decides what is true?
   4  Everyone updates
   5  on everyone
   6  self-referential drift
