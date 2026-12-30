@@ -8,8 +8,8 @@ with the C2PA provenance block removed (the reviewer's upload).
 
 ## Fig 1 -- Figure_1_The_Agent_REV3.svg
 
-original 298a29f8e662ba00a111919cd83c9a7861d4cd880614a98fc5b23afaae3cdd01  
-stripped 298a29f8e662ba00a111919cd83c9a7861d4cd880614a98fc5b23afaae3cdd01
+original 305b4424c7e3c61f7d6281c8bbe28aff49addfee6242fe06ad9acee27a419b6a  
+stripped 305b4424c7e3c61f7d6281c8bbe28aff49addfee6242fe06ad9acee27a419b6a
 
 ```
   1  FIGURE 1 | THE AGENT LOOP
@@ -36,13 +36,13 @@ stripped 298a29f8e662ba00a111919cd83c9a7861d4cd880614a98fc5b23afaae3cdd01
  22  Errors are sorted before action: transferred, novel, broken (rebinding or mechanism), or refuted. A refutation owes a refusal, not an explanation.
  23  Admission requires support, reachability, and novelty per object, plus a shorter total description (minimum description length).
  24  TETHER FIGURES | V4
- 25  1 / 3
+ 25  1 / 14
 ```
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original 784cfe59fc417cf714bb2a7800afd1dd637aafd27c87c8d14531d7998a8401fb  
-stripped 784cfe59fc417cf714bb2a7800afd1dd637aafd27c87c8d14531d7998a8401fb
+original 300b63fac07a8d952fc2bc49bc7d87e30b0b21a6c541d6efc5f392cc33c7a942  
+stripped 300b63fac07a8d952fc2bc49bc7d87e30b0b21a6c541d6efc5f392cc33c7a942
 
 ```
   1  FIGURE 2 | THE GROUND
@@ -82,13 +82,13 @@ stripped 784cfe59fc417cf714bb2a7800afd1dd637aafd27c87c8d14531d7998a8401fb
  35  Correlation serves conventions (shared meaning) but disqualifies verdicts about the world. Drift runs toward shared history.
  36  Metamerism: distinct sources can yield identical readings; an instrument must discriminate sources and beat the informed baseline.
  37  TETHER FIGURES | V4
- 38  2 / 3
+ 38  2 / 14
 ```
 
 ## Fig 3 -- Figure_3_Dependency_Chain_REV.svg
 
-original f13c2fba19a39545af138a705c822b8a00762fc814d489b64be3127dbeac4321  
-stripped f13c2fba19a39545af138a705c822b8a00762fc814d489b64be3127dbeac4321
+original eaa865514065285a3b2039cc6d0dc9b903eb7822baf0d6e19b25793d955201ed  
+stripped eaa865514065285a3b2039cc6d0dc9b903eb7822baf0d6e19b25793d955201ed
 
 ```
   1  FIGURE 3 | THE DEPENDENCY CHAIN
@@ -124,1093 +124,410 @@ stripped f13c2fba19a39545af138a705c822b8a00762fc814d489b64be3127dbeac4321
  31  Diagnostic rule: locate the first unreached link, and whether it was measured or assumed, before evaluating the system.
  32  Vocabulary: affordances (Gibson, 1979); core knowledge (Spelke & Kinzler, 2007). A measurement below the break is uninterpretable, not merely noisy.
  33  TETHER FIGURES | V4
- 34  3 / 3
+ 34  3 / 14
 ```
 
 ## Fig 4 -- Figure_4_The_Membrane.svg
 
-original 92d860808af93b291783a19abbdb0699dc0ba8e199bedce8385f2fc11f2794f8  
-stripped 92d860808af93b291783a19abbdb0699dc0ba8e199bedce8385f2fc11f2794f8
+original f60af0c360e1df5a72a7f2e4dd405978d403f7470fb6053f6426d2596acdccda  
+stripped f60af0c360e1df5a72a7f2e4dd405978d403f7470fb6053f6426d2596acdccda
 
 ```
-  1  FIGURE 4
-  2  The Membrane Between Scales
-  3  The same machine at two sizes, and the rule about what may pass between them.
-  4  the population
-  5  many agents, a shared library, and something that ranks what they produce
-  6  the membrane
-  7  carry up
-  8  a method that can be reapplied
-  9  verified, and compressed to its essentials
- 10  send down
- 11  a head start, never a recording
- 12  it makes the next agent’s search cheaper
- 13  the round trip
- 14  carry it up, bring it
- 15  back down, compare
- 16  one agent
- 17  the step-by-step loop, and the thing that names what it found
- 18  Two words this figure uses
- 19  The kernel is the part that does not change with size: the same loop and the same rule for naming what worked, whether one agent is running
- 20  it or a thousand. Only the actors, the currency and the anchor change.
- 21  The membrane is the boundary between the sizes, and the rule about what may cross it. Not a wall: a filter with a direction.
- 22  Only methods cross up. Only head starts come down.
- 23  upward: a method that can be reapplied. Never the recording of a particular success.
- 24  downward: something that makes the next search cheaper. Never a replay of what worked once.
- 25  A recording carried upward looks like knowledge and is a description of one occasion. Replayed downward, it produces a system that repeats a past success
- 26  and cannot produce a new one.
- 27  The transform between scales loses information, and that is the point.
- 28  Going up throws away detail; that is what makes the result reapplicable. But it means the trip is not reversible, and something carried up and brought
- 29  back down will not match what was sent.
- 30  So take the round trip and measure the gap. Without it you are navigating by dead reckoning: confident about a position nobody checked.
- 31  The gap is not an error to eliminate. It is the measurement of what the coarser description cannot hold, and it is the only honest report of how much was
- 32  given up.
- 33  Which is why there is no top and no infinite regress.
- 34  The level a method lands on remakes it. A seed carries no small tree: it carries what will grow one, and the conditions it lands in decide what it
- 35  becomes.
- 36  The round trip is a rediscovery of the abstraction-and-concretisation cycle in abstract interpretation, Cousot and Cousot, 1977. What is not borrowed is using the size of the gap to decide
- 37  when a new term is worth minting.
+  1  FIGURE 4 | THE MEMBRANE
+  2  Only methods cross up. Only head starts come down.
+  3  The same loop at two sizes; the boundary decides what may pass between them.
+  4  THE POPULATION
+  5  many agents · one shared library · something ranks output
+  6  ONE AGENT
+  7  the step-by-step loop
+  8  MEMBRANE: a filter with a direction, not a wall
+  9  METHODS UP (verified)
+ 10  HEAD STARTS DOWN
+ 11  ROUND TRIP
+ 12  carry up, bring back,
+ 13  then compare
+ 14  gap = what the coarser
+ 15  description cannot hold
+ 16  Kernel: the part that does not change with size (same loop, same naming rule). Only actors, currency, and anchor change.
+ 17  Upward: a re-applicable method, detail discarded. Downward: a cheaper search, never a replay of one success.
+ 18  The transform is lossy by design (abstraction and concretisation, Cousot and Cousot 1977); measure the round-trip gap R_T.
+ 19  The level a method lands on remakes it: a seed carries no small tree, only what will grow one in the conditions it lands in.
+ 20  TETHER FIGURES | V4
+ 21  4 / 14
 ```
 
 ## Fig 5 -- Figure_5_The_Mint_Pipeline_REV.svg
 
-original 068e5573cf415efdaed681391d165f6b461d9a01e8764fd2538b8d8b4fd4bfb4  
-stripped 25a7cfb501448862a34d41cbf5fe8d2c98500f30db44319c0f10904df4f1413d
+original 761f738af209c186cb809f740647f55b8b5a5746ff1dd9a82763714d2e2bea74  
+stripped 761f738af209c186cb809f740647f55b8b5a5746ff1dd9a82763714d2e2bea74
 
 ```
-  1  FIGURE 5
-  2  The Mint Pipeline
+  1  FIGURE 5 | THE MINT PIPELINE
+  2  A new term must pay for the confusion it removes
   3  What licenses a new term, and what forces the system to make do with the ones it has.
-  4  the prediction gap
-  5  fires on every action
-  6  the score
-  7  only when something scores
-  8  the round trip
-  9  the loss across scales
- 10  sort the gap into four kinds
- 11  held: the model was right, nothing owed
- 12  new: extend perception, aim the probe here
- 13  mis-attached: refit what you have, do not invent
- 14  mechanism broken: a new term is owed
- 15  the curiosity drive
- 16  fires when nothing is scoring
- 17  aimed at the new bin
- 18  seeks the gap that is large and compressible
- 19  the three guards, all of which must pass
- 20  is there anything to explain?
- 21  the gap has real mass somewhere
- 22  can we even build this term?
- 23  it composes from what we already have
- 24  is it actually new?
- 25  it is not already in the library
- 26  and then: does the new term cost less to state than the confusion it removes?
- 27  park it
- 28  keep the gap, look for an import
- 29  nothing new here
- 30  the machinery worked; the answer was already known
- 31  admit the term
- 32  then check it against the ground, then carry it up
- 33  The three guards are a product, not a checklist.
- 34  They are drawn in the diagram in the order each becomes checkable, not in order of importance:
- 35  is there anything to explain, before the search starts
- 36  1.
- 37  can the term be built from what we have, during the search
- 38  2.
- 39  is it actually new, after a candidate exists
- 40  3.
- 41  Any one of them at zero stops the mint entirely. Which is why a system that is minting nothing may have nothing wrong with its minting.
- 42  The acceptance test is a bargain, not a threshold.
- 43  A new term is worth having when stating it, plus what remains unexplained after it, costs less than what was unexplained before. A term that explains everything by saying nothing
- 44  fails this, and so does a term that explains one occasion perfectly.
- 45  This is minimum description length, Rissanen 1978, which is itself a composition of Kolmogorov complexity and Shannon coding put to work on model selection.
- 46  When nothing is scoring, the drive manufactures a gradient.
- 47  So a system that starts with nothing can still be shaped, by seeking the gap that is large and compressible, which is the same quantity the acceptance test scores.
- 48  Its own output is never a measure of success. A system can be enthusiastically curious and produce nothing.
- 49  Machinery firing is not the milestone. A running system can mint and still return nothing new, which is exactly what the third guard exists to record.
- 50  AMENDMENT · the gap has a fifth kind, and the pipeline has no branch for it.
- 51  The four kinds sort a gap by what is missing. None of them sorts a gap by what is wrong. A residual whose content is that a regularity
- 52  the system holds is false owes a term, and the term it owes refuses another rather than explaining a gap.
- 53  refuted: a term we hold is wrong; a term is owed that says so
- 54  A term that refuses another pays the same bargain. Stating the refusal, plus what remains unexplained after it, costs less than what was
- 55  unexplained before. What it removes is not a term but a term’s standing to be composed over. Nothing leaves the library. What falls is the reach.
- 56  Same mint operator, same three guards, same bargain. Only the direction of the residual differs. Requires an operator for negation, which the seven bonds do not contain.
- 57  WHICH TERM IS THE WRONG ONE, AND WHY THE ANSWER IS PARTLY OUTSIDE THIS PIPELINE.
- 58  The candidates are ENUMERABLE rather than intuited: every term currently bound and generating a prediction is a candidate for being the wrong one. And they rank by a
- 59  quantity already recorded — a term whose residual PERSISTS AND DOES NOT TREND DOWN is the one to point the refusal at, which is the same shrinking test the selector
- 60  already runs, read with the opposite sign. The selector asks which residual is improving; this asks which one keeps being wrong and is not.
- 61  BUT THE TERM MOST WORTH REFUSING MAY NOT BE IN THE LIBRARY AT ALL.
- 62  A frame searching for an answer of a particular shape holds that shape as a PREFERENCE rather than as a term. It is not bound, it predicts nothing, and it accrues no
- 63  residual, so nothing here can see it. Every check above runs on the MECHANISM and none runs on the DIRECTION OF THE QUESTION — so a frame can refuse the right kind
- 64  of thing and still aim the refusal at the outcome it did not want rather than at the belief it holds.
- 65  The remedy is a discipline rather than a branch: make the sought-for shape an ORDINARY TERM. Write down what an answer would look like, bind it, and let it accrue a
- 66  residual like anything else. Then the preference is refusable by the same test as everything else. Committing a prediction before a run is this, already working.
- 67  How to read these. The enumeration and the ranking follow from what the pipeline already records. The direction claim is a LIMIT rather than a step: a frame cannot certify its own completeness, so what is
- 68  mechanisable is narrower than the question — enumerate the bound terms, rank by persistent-and-flat residual, and check the direction of the question separately, because this figure cannot see it.
- 69  AMENDMENT · settling is necessary for a term to be composed over, and it is not sufficient.
- 70  A term is settled when the ground pays for it. A term is usable when something can compose over it. Those are two conditions and this figure names one.
- 71  Whether a settled term can be composed over is a fact about how it composes, not about what it paid. So a system can hold terms it purchased and cannot use,
- 72  and a library that grows is not a reach that grows. Figure 12 states the necessity — nothing composes over what was never admitted as a part — and not the insufficiency.
- 73  How to read these. The fifth kind is a gap in this figure and follows from what the four kinds sort by. The sufficiency claim is structural: it says what settling does and does not buy.
+  4  GAP
+  5  prediction error fires
+  6  every action
+  7  SORT
+  8  into kinds:
+  9  held · new · mis-attached
+ 10  mechanism broken: mint
+ 11  GUARDS
+ 12  support × reachability
+ 13  × novelty (a product)
+ 14  BARGAIN
+ 15  cost(term) + leftover
+ 16  below cost(gap)?
+ 17  ADMIT / PARK
+ 18  admit, then settle
+ 19  or park and import
+ 20  REFUTED (fifth kind)
+ 21  a held term is false: mint a refusal
+ 22  same guards, same bargain, opposite direction
+ 23  CURIOSITY DRIVE
+ 24  when nothing is scoring: seek the gap that
+ 25  is large and compressible (Schmidhuber)
+ 26  PARK IT
+ 27  keep the gap, look for an import;
+ 28  machinery firing is not the milestone
+ 29  Guards are a product, not a checklist: any factor at zero makes the mint inert, whatever the others say.
+ 30  Acceptance is a bargain (minimum description length, Rissanen 1978): statement plus leftover costs less than the gap did.
+ 31  Settled is necessary for composing over a term, not sufficient: a growing library is not a growing reach.
+ 32  Which term is wrong is enumerable: rank bound terms by residual that persists and does not trend down; the sought shape must be a term, not a preference.
+ 33  TETHER FIGURES | V4
+ 34  5 / 14
 ```
 
 ## Fig 6 -- Figure_6_Closure_Reachability_REV.svg
 
-original f2a4c06c44b515c66a397cfb0a1704eda4adde55e554537dcac6702c50bc5405  
-stripped f8a3834d9e88afe7966379e56288632bd5f6f0ac00646870d2fe82f0b1332bbb
+original 7903ce9a6ca9bc35fe60c0e04c72f2e95d5a7cec0da80a1bc2cce2b6845ecc3c  
+stripped 7903ce9a6ca9bc35fe60c0e04c72f2e95d5a7cec0da80a1bc2cce2b6845ecc3c
 
 ```
-  1  FIGURE 6
-  2  Closure and Reachability: What Moves the Wall
-  3  Why composition cannot escape its own library, and what can.
-  4  φ*
-  5  closure(Γ)
+  1  FIGURE 6 | CLOSURE AND REACHABILITY
+  2  Composition cannot escape its own library. Imports can.
+  3  Minting rearranges atoms; only an import adds one and moves the wall.
+  4  closure(Γ)
+  5  everything composable
   6  atoms(Γ)
-  7  mint moves only in here
-  8  not composable: REACHABILITY fails
-  9  external source
- 10  nature · corpus · peer frame
- 11  IMPORT
- 12  source gate: provenance
- 13  shadow test: explains a gap
- 14  the only operator that moves the wall
- 15  closure(Γ): expanded
- 16  φ*
- 17  atoms(Γ) + one
- 18  the imported primitive
- 19  mint can now reach φ*
- 20  closure expands; φ* now reachable
- 21  MINT composes inside the closure and can never add an atom.
- 22  NOVEL means novel relative to atoms, not to the world. IMPORT adds an atom, and the added atom is what expands the closure.
- 23  No frame escapes its own closure. The bound moves only on contact with a frame whose closure differs.
- 24  Import from a live peer is debited against that frame’s independence. A wrong atom costs more than starting from primitives.
- 25  An import adds no atom to the world.
- 26  The world does not gain primitives; a frame gains access. Composition explores what the operators reach; instruments extend what can be represented at all.
- 27  Which is why some unreachability is depth and some is genuine absence, and from inside the frame the two look the same.
- 28  Which makes reachability two questions, not one. The instruments are opposed.
- 29  inward: is our representation adequate to hold it? The instrument extends access. Fails by refining forever on an axis that cannot carry it. Sharpen in our own terms.
- 30  outward: does another frame already hold it? The description travels. Fails by being sharpened into terms only we can read. Cast it in effect terms.
- 31  Neither answer tells you much about the other. Run them as two tracks, and never read one against the other.
- 32  An instrument is not built from a description. It is improved from a worse instrument already returning something.
- 33  Nobody specified a telescope from an account of Mars. A wandering point in the sky was already a reading, and every sharper instrument was built on the residual the last one produced.
- 34  The question is not whether a sensor could exist. It is whether anything, at any resolution, is already returning something that fails to resolve. Where nothing is, there is no edge to
- 35  extend from, and the search for a proto-instrument is a search for one that is already there.
- 36  What this rule does not say
- 37  It tells a question that nothing could ever answer apart from one that is merely hard. It is not a rule about theory.
- 38  theory routinely precedes its instrument, and is welcome to. Neptune was calculated before it was seen, and the prediction is what told anyone where to point
- 39  instruments do not have to improve by small steps. A jump in resolution is fine
- 40  What is unavailable is a sensor for something that has never registered anywhere, at any resolution. That is the whole of it.
- 41  AMENDMENT · the wall moves outward on import. It also moves inward, and this figure is silent on that.
- 42  What is recorded only grows. What is reachable is derived, and it can fall. A refutation adds a term that refuses; it removes nothing, and the reach falls because
- 43  something was added rather than because anything was deleted. So the closure and the reach are two quantities: one monotone, one not.
- 44  Which is what makes the fall safe to compute. A term is reachable if it is derivable under everything currently held, so what happens to terms built on a refuted one
- 45  follows from derivation rather than being stipulated. And a term cannot cycle in and out, because the refusal never leaves the record: it becomes reachable again only
- 46  if something new is minted, which is growth. A store that deleted instead would have neither property, and could not tell never-held from held-and-given-up.
- 47  Open. If a term and its refusal are both settled, the record holds a contradiction. Whether that is two scopes, an error in the ground, or a world that changed is not yet decidable here.
- 48  AMENDMENT · reachability is two questions in this figure. There is a third, and it moves nothing.
- 49  more search at the same reach: is it in here and unfound? The closure does not change. Same atoms, same wall, more of the space actually visited.
- 50  Fails by spending budget on a region already swept. Distribute the search, and keep the searchers independent.
- 51  Figure 8 separates underivable-in-principle from unreachable-at-this-budget. The two instruments above both answer the first. Nothing here answers the second, and importing
- 52  against a budget limit adds an atom that was not needed — which this figure already prices above starting from primitives.
- 53  And it inherits Figure 8’s condition directly: searchers drawing on the same evidence are one searcher wearing many names. Independence decides whether more of them buy more
- 54  search or only more spelling, which makes it the parameter rather than a caveat.
- 55  How to read these. Both are additions rather than corrections: this figure is silent on the inward direction and on the third question, not wrong about either.
+  7  mint moves only inside: φ* unreachable
+  8  EXTERNAL SOURCE
+  9  nature · corpus · peer frame
+ 10  IMPORT: the only wall-mover
+ 11  closure(Γ) expanded
+ 12  atoms(Γ) + one primitive
+ 13  INWARD: sharpen the instrument in our own terms
+ 14  OUTWARD: cast the gap in effect terms, find the frame
+ 15  Novel means novel relative to atoms, not to the world. No frame escapes its closure; the bound moves only on contact with a differing frame.
+ 16  The record only grows; reach is derived and can fall on refutation. A wrong atom costs more than starting from primitives.
+ 17  Reachability is two opposed questions (instrument adequacy vs. another frame holding it), plus search at fixed reach; never read one against the other.
+ 18  More search at the same reach helps only if searchers are independent; otherwise it buys spelling, not coverage (N_eff decides).
+ 19  TETHER FIGURES | V4
+ 20  6 / 14
 ```
 
 ## Fig 7 -- Figure_7_The_Room_Chain_REV.svg
 
-original 6ace78d1667acadcf9ca0c2ed55efc83c621845108c89ab766a78ccb787dfd86  
-stripped 6ace78d1667acadcf9ca0c2ed55efc83c621845108c89ab766a78ccb787dfd86
+original 49bd0c8e9a68671fac3725619e84e979cbf080b072c8ab4c56207038fce76bac  
+stripped 49bd0c8e9a68671fac3725619e84e979cbf080b072c8ab4c56207038fce76bac
 
 ```
-  1  FIGURE 7
-  2  The Room Chain
-  3  Handing a question along, and what makes the handoff progress rather than motion.
-  4  collapse 3: the mirror chain
-  5  grounded: selection between rooms
-  6  the limit: no last room
-  7  room t
+  1  FIGURE 7 | THE ROOM CHAIN
+  2  Progress per handoff is R = h² × S
+  3  Handing a question along: what makes the handoff progress rather than motion.
+  4  MIRROR CHAIN (ρ ≈ 1)
+  5  room t
+  6  ρ ≈ 1
+  7  room t+1
   8  ρ ≈ 1
-  9  room t+1
+  9  room t+2
  10  ρ ≈ 1
- 11  room t+2
- 12  same closure, handed along;
- 13  agreement compounds, evidence does not
- 14  blending: novelty swamped to the mean
- 15  room t
- 16  R_t
- 17  h²
- 18  ground
- 19  room t+1
- 20  R_t+1
- 21  h²
- 22  ground
- 23  room t+2
- 24  low ρ between rooms; the next room is picked
- 25  against the residual the last one surfaced
- 26  progress per handoff: R = h² × S
- 27  reality
- 28  gap > 0
- 29  what the chain can reach
- 30  every room closes some of the gap;
- 31  no finite number of them ever arrives
- 32  → one long room: motion, no progress
- 33  → variation inside, selection between
- 34  → the truth is where the schedule is heading
- 35  A room’s agreement is variation, not a verdict. Selection between rooms is where the ground votes.
- 36  A chain of mirrors is one long room. The next room must differ from the last, and match the residual it surfaced.
- 37  Progress per handoff has two factors. Zero either and the chain runs in place:
- 38  the bracket’s fidelity across the handoff
- 39  the ground’s pressure on the room
- 40  The room is summoned by the residual rather than composed.
- 41  And the pool it is drawn from must be unauthored. See Figures 10 and 11.
- 42  The chain approaches the truth only as the world runs out of ways to refuse it. Which means the next room you book is the direction you travel, and booking a room like the last one is how a chain stops travelling at all.
+ 11  same closure handed along: agreement compounds,
+ 12  evidence does not. One long room: motion, no progress.
+ 13  GROUNDED CHAIN (low ρ)
+ 14  room t
+ 15  R_t
+ 16  ground: h² × S
+ 17  room t+1
+ 18  R_t
+ 19  ground: h² × S
+ 20  room t+2
+ 21  R_t
+ 22  ground: h² × S
+ 23  R = h² × S
+ 24  progress per handoff
+ 25  variation inside, selection between: the next room is picked
+ 26  against the residual the last one surfaced.
+ 27  The chain approaches the truth only as the world runs out of ways to refuse it. Booking a room like the last one stops the travel.
+ 28  REALITY: gap > 0 remains
+ 29  each room closes some of the gap; no finite number of rooms arrives
+ 30  Within a room, agreement is variation, not a verdict. Selection between rooms is where the ground votes.
+ 31  Zero either factor (fidelity across the handoff, or ground pressure) and the chain runs in place.
+ 32  The next room must differ from the last and match the residual it surfaced; reality (gap > 0) is the limit no finite chain arrives at.
+ 33  TETHER FIGURES | V4
+ 34  7 / 14
 ```
 
 ## Fig 8 -- Figure_8_The_Union_Surplus.svg
 
-original 0b69e831ab421ad527f30e597f6ae3bab46835aec2641027e7bbcb0545b43e1b  
-stripped 97744ea332b9d45556abba7f3fe4211d1b39f450d639e3e96d6bc5621a4bb8fa
+original a993563760996deb447366774416a56a6e96fd8dac288ff6083a99d61dc7bd78  
+stripped a993563760996deb447366774416a56a6e96fd8dac288ff6083a99d61dc7bd78
 
 ```
-  1  FIGURE 8
-  2  The Union Surplus: Where Imports Live
-  3  Why two frames together reach what neither reaches alone.
-  4  collapse 4: the blend
-  5  → vocabulary, never an atom
-  6  collapse 5: the undirected union
-  7  → interdisciplinarity, no mint
-  8  grounded: triangulation
-  9  → the wall moves
+  1  FIGURE 8 | THE UNION SURPLUS
+  2  Two frames together reach what neither reaches alone
+  3  Where imports live: composition across a boundary neither side can cross alone.
+  4  The blend
+  5  vocabulary, never an atom
+  6  The undirected union
+  7  interdisciplinarity, no mint
+  8  Triangulation
+  9  the wall moves
  10  A
  11  B
- 12  high overlap
- 13  same atoms, different names
- 14  their union adds nothing
- 15  two names for one frame
- 16  A
- 17  B
- 18  ?
- 19  closures differ, so a surplus exists
- 20  but no residual is described
- 21  nothing was aimed; the union is mute
- 22  A
- 23  B
- 24  R
- 25  R
- 26  2: the atom crosses back
- 27  1: describe R, then find the frame
- 28  that already predicts its shape
- 29  low overlap: B does not draw on A’s evidence
- 30  underivable, and searchable
- 31  Why A cannot derive the atom on its own
- 32  Closure is idempotent. Composing inside a closed set never leaves it, so no search, however long, adds an atom. This one is definitional: it is what closure means.
- 33  1.
- 34  A frame cannot reach its own metaframe. Godel’s second theorem: a consistent system cannot prove its own consistency. Tarski: truth for a language is not definable
- 35  within that language.
- 36  2.
- 37  A frame cannot certify its own limit. Chaitin: beyond a fixed constant, no system proves that any object exceeds its own complexity.
- 38  3.
- 39  So a search that finds nothing is never a proof of absence.
- 40  Scope. These prove the metaframe is underivable. They do not prove any particular atom is far away. Underivable-in-principle and unreachable-at-this-budget are
- 41  different facts, and they issue different instructions. Underivable: go outside. Unreachable-at-budget: the term is
- 42  already in the closure and was not found, so the remedy is more search, not another atom. Importing against a budget limit adds an atom
- 43  that was not needed, and Figure 6 prices a wrong atom above starting from primitives.
- 44  Godel 1931; Tarski 1936; Chaitin 1974.
- 45  Two frames together reach what neither reaches alone.
- 46  Composition crosses the boundary between them, and that surplus is where imports live.
- 47  Independence is one quantity read twice.
- 48  How much two frames draw on the same evidence decides both whether their agreement means anything and whether their union has any surplus. Two frames that overlap almost
- 49  completely are one frame wearing two names.
- 50  But shared atoms are not the signature. Two frames can hold the same atom by convergence, reaching it separately, which is corroboration at maximum independence.
- 51  Convergent derivation and adopted import look identical in the contents. Only the record of where each came from separates them, and the surplus lives only where the closures
- 52  differ.
- 53  Residual first, frame second.
- 54  The atom cannot be derived from inside A. But the union is searchable from contact, so underivable is not unknowable.
- 55  Figure 6 says only import moves the wall. Figure 8 says why nothing else can, where the atom comes from, and in which direction it is found.
- 56  How to read the claims here. Rules 1 to 3 are proved theorems. The triangulation claim fits four cases already known and has not been tested forward: Wiles and Frey, Montgomery and Dyson, Bekenstein and
- 57  holography, the relativization barriers in complexity theory.
+ 12  high overlap: same atoms,
+ 13  different names; union adds nothing
+ 14  one frame wearing two names
+ 15  A
+ 16  B
+ 17  ?
+ 18  closures differ, so a surplus exists,
+ 19  but no residual is described
+ 20  nothing was aimed; the union is mute
+ 21  A
+ 22  B
+ 23  R
+ 24  1. describe R, find the frame that predicts it
+ 25  2. the atom crosses back
+ 26  low overlap: B does not draw on A's evidence
+ 27  Closure is idempotent: composing inside a closed set never leaves it (Gödel 1931; Tarski 1936; Chaitin 1974 bound self-certification).
+ 28  Underivable-in-principle and unreachable-at-budget are different facts with different remedies; a failed search proves no absence.
+ 29  Convergent derivation and adopted import look identical in contents; only provenance separates them. Residual first, frame second.
+ 30  Scope: the theorems prove the metaframe underivable, not any particular atom distant; against a budget limit, import adds an unneeded atom.
+ 31  TETHER FIGURES | V4
+ 32  8 / 14
 ```
 
 ## Fig 9 -- Figure_9_Leave_Arrive_Search.svg
 
-original 791b29a96d94dd72e278be5da59e8798cebd9964c7d31edf6697cba6aa95070b  
-stripped 791b29a96d94dd72e278be5da59e8798cebd9964c7d31edf6697cba6aa95070b
+original f59770a04be01baa2709253b140c04f616a476934eea6393d31f27e797c3bea1  
+stripped f59770a04be01baa2709253b140c04f616a476934eea6393d31f27e797c3bea1
 
 ```
-  1  FIGURE 9
-  2  When Composition Stops Working
+  1  FIGURE 9 | WHEN COMPOSITION STOPS WORKING
+  2  Leave, look up, then narrow: in that order
   3  How you know to leave, where to go, and what it costs to arrive.
-  4  First: is there a fact here? Disagreements that do not shrink with effort, where each rule keeps working well on a different subset,
-  5  are not one hard question but several well-formed ones. Split it rather than search.
-  6  1 · the verdict: is φ* in here at all?
-  7  2 · the lookup: which frame holds it?
-  8  3 · the narrowing: which one is it?
-  9  closure(Γ)
- 10  φ
- 11  φ*
- 12  REACHABILITY fails
- 13  the witness
- 14  a frame whose
- 15  closure differs
- 16  the edge can only be named from beyond it
- 17  φ found: one composition that pays, proved inside
- 18  φ* out of reach: nothing inside can prove that
- 19  the witness is always imported
- 20  → "it is not in here" cannot be proved from inside
- 21  R, described
- 22  arity · symmetry · scale
- 23  the frame whose
- 24  closure predicts it
- 25  one lookup
- 26  R's own predicates name the habitat that holds φ*
- 27  describe it before you go looking, or
- 28  any frame you pick will seem to fit
- 29  matching is a one-pass check, not a search
- 30  your words are borrowed too, so describe the effect
- 31  rather than the cause
- 32  → you get a kind of thing, never the answer itself
- 33  closure(Γ)
- 34  candidates
- 35  kept
- 36  + φ*
- 37  ground
- 38  elimination compounds here, and only here
- 39  cheap because the new atom shrank the space
- 40  a wrong cut removes the answer and speeds up
- 41  so keep every cut ranked and reversible
- 42  → narrowing gets you close, the ground decides
- 43  The verdict tells you to leave. The lookup tells you where to go. Elimination is what you do after you arrive.
- 44  Only a sealed room can be searched to the end, and no frame is a sealed room. So searching and finding nothing proves nothing.
- 45  Describing the residual is the expensive part. Leaving, looking up and recognising are one step each, and cheap only in that order.
- 46  The residual selects at three ranges.
- 47  the question it is a residual of
- 48  1.
- 49  the frame whose closure predicts its shape
- 50  2.
- 51  what the verifier may see: evidence bearing on the residual is admissible; evidence bearing only on its maker is a stake-inducing channel, and the verifier is denied it
- 52  3.
- 53  Nobody chooses. The gap does, and the gap is only as good as its description.
- 54  And when the split lands on a union rather than a partition, unbundle before you search again.
- 55  A bundled problem is usually a union of overlapping conditions, not a list of separate ones. A single lever clears the region where only one condition holds and leaves the
- 56  intersections standing, because the second condition still binds.
- 57  What remains is smaller and it is also categorically different: a case in two conditions is not a harder case of either. It stops being a mixture and becomes a specific
- 58  compound.
- 59  Which is the second-order value of a big lever, and usually the larger one: not that the pile is smaller, but that the residue is finally describable.
- 60  Use filters for the budget and witnesses for the verdict. Never let a filter hand you a verdict.
- 61  Figure 8 says where the new atom comes from. Figure 9 says how you know to leave, where to go, and what it costs to arrive. Figure 11 says where the actors come from once you are there.
+  4  1 · VERDICT
+  5  Is φ* in here at all?
+  6  a witness frame whose
+  7  closure differs says so
+  8  2 · LOOKUP
+  9  Which frame holds it?
+ 10  describe R: arity, symmetry,
+ 11  scale: one-pass matching
+ 12  3 · NARROWING
+ 13  Which candidate is it?
+ 14  ground eliminates; keep
+ 15  every cut reversible
+ 16  The verdict tells you to leave. The lookup tells you where to go. Elimination is what you do after you arrive.
+ 17  Narrowing gets you close; the ground decides. A wrong cut removes the answer and speeds up.
+ 18  Describe the residual before looking, or any frame will seem to fit; describe effects, not causes (words are borrowed too).
+ 19  Only a sealed room can be searched to the end, and no frame is sealed: searching and finding nothing proves nothing.
+ 20  Use filters for the budget and witnesses for the verdict. Never let a filter hand you a verdict.
+ 21  Unbundle unions before re-searching: a case in two conditions is not a harder case of either; after the split the residue becomes describable.
+ 22  TETHER FIGURES | V4
+ 23  9 / 14
 ```
 
 ## Fig 10 -- Figure_10_The_Ground_Maintainer.svg
 
-original 8e5e6e60aaee4e94a29449b0a745cba2b92e12ce635b2195069b1fd3aa8ffc3d  
-stripped 8e5e6e60aaee4e94a29449b0a745cba2b92e12ce635b2195069b1fd3aa8ffc3d
+original 79662477a2dae9d6b1af171f7fa35130a1a1e62516404c715e0c7d5d3a849002  
+stripped 79662477a2dae9d6b1af171f7fa35130a1a1e62516404c715e0c7d5d3a849002
 
 ```
-  1  FIGURE 10
-  2  The Ground Maintainer
-  3  The seat that keeps the ground reachable, and what it may never author.
-  4  1 · the seam
-  5  2 · the channel
-  6  3 · the crossing
-  7  writes
-  8  level
-  9  reads
- 10  level
- 11  convention
- 12  both locally correct
- 13  two frames, one field, no shared reading
- 14  a disagreement nothing can state
- 15  is not yet a defect
- 16  the convention does not fix the bug
- 17  it makes the bug statable
- 18  a declared meaning is not a grounded one
- 19  → install what can be violated
- 20  closure(Γ)
- 21  the ground
- 22  does not update
- 23  R never arrives
- 24  the ground does not decay, the channel does
- 25  stale percepts, dropped transients,
- 26  saturated metrics, pooled readings
- 27  the output is not a verdict, it is
- 28  you have lost touch
- 29  → keep the anchor reachable
- 30  another frame
- 31  closure differs
- 32  closure(Γ)
- 33  φ*
- 34  provenance
- 35  shadow test
- 36  the only seat standing in a second frame
- 37  it carries only what it did not author,
- 38  and as little as it can
- 39  every atom carried is a discovery
- 40  the frame did not have to make
- 41  → carry, never author
- 42  A verifier that can reconstruct the claim cannot verify it.
- 43  Soundness requires the checker to be unable to produce what it is checking. Never a player, never a proxy, never the author of a verdict or an atom. It transmits verdicts and issues
- 44  none.
- 45  It does author conventions, because nothing else can see across a seam.
- 46  A convention makes no claim about the world; a verdict and an atom both do. The seat may author what has no truth value and nothing that does.
- 47  a convention that decides an outcome has stopped being one
- 48  a convention nothing can check is a constant the seat authored, carrying the seat’s authority
- 49  Declaring a meaning does not ground it.
- 50  Looking inside the frame it grades is how the seat stops being outside.
- 51  A seat that reads that interior acquires the frame’s model, and thereafter grades reports against its own picture rather than against the ground.
- 52  Bring a characterised residual, never the source.
- 53  And a prohibition nothing can satisfy is a prohibition stated wrong.
- 54  A rule no real occupant could meet describes an idealisation, not a position. Before enforcing an absolute, ask what would have to be true for a real occupant to meet it.
- 55  The cost is not only that the rule describes nobody. An idealisation licenses inferences no real position would support, and those inferences will be drawn by whoever
- 56  finds them useful.
- 57  Below is the one this figure had.
- 58  A seat with no stake at all does not exist.
- 59  The condition is that nothing about which value the ground returns today serves the occupant: an interest in the outcome is unavoidable, an interest in the reading is disqualifying.
- 60  Where a stake cannot be removed, declare it. An undeclared interest is modelled anyway and an unnamed model runs unchallenged.
- 61  And standing is a stake that survives the outcome it was earned on.
- 62  A ruling carries provenance like an atom.
- 63  The residual it answered, the reasoning, the date, in a record the seats below can read. Not so the ruling can be appealed, but so a later reader can locate the error rather than
- 64  only feel it.
- 65  Provenance shows a ruling was reached legitimately. It never shows it was right: the ground does that, and a wrong ruling stays wrong however clean its record. A
- 66  perfectly provenanced wrong ruling is an unimpeachable record of nothing, and it is still to be corrected.
- 67  The seat above is not a larger copy of this one.
- 68  Different actors, a different currency, a different ground, and a lossy transform between. That is why there is no top rung and no regress: a generator crosses, an instance does
- 69  not, and the level it lands on remakes it.
- 70  If levels were copies there would be one lineage drifting and no branches. The tree of life is what a non-invertible transform looks like from outside.
- 71  The room composition is a function of the question.
- 72  When the question changes, the room should change. A room that stays fixed while the question moves is the failure; the correlation is only its symptom.
- 73  The residual selects the members, but only from what is available. A candidate set chosen by a participant is an authored room however well the selection is reasoned, so the pool
- 74  must be unauthored first and examined second. Reverse the order and the stacking is the selection.
- 75  A conscientious selection is still a selection, so unauthored needs a mechanism:
- 76  a lottery
- 77  everyone who qualifies
- 78  a set assembled before the question existed
- 79  or the habitat itself, enumerated rather than composed. See Figure 11.
- 80  And divergence regenerates unevenly. Frames whose independence is renewed by separate experience can be maintained; frames whose correlation is fixed at origin can only be rotated,
- 81  because no amount of use makes them less alike and replacement is the only refresh.
- 82  Three panels, one move: arrange for refusal. Nothing on the list is judgment, which is why the seat survives being held by someone who cannot see inside.
- 83  How to read the claims here. The three offices and the three prohibitions are rules this framework imposes on itself. The selection test is derived from Figure 2 and has not been tested forward, so it can still come back wrong.
- 84  see also. Zero-knowledge proof systems, where the verifier’s non-access to the witness is what makes the verification sound rather than a limitation it tolerates.
- 85  Who holds the seat is not chosen. The position selects the occupant.
- 86  Outside the slice being graded. Whoever is measured by a reading cannot own it.
- 87  1.
- 88  No gain from any particular reading. A seat with no stake at all does not exist, so declare what cannot be removed, and remember that standing is a stake that
- 89  survives the outcome it was earned on.
- 90  2.
- 91  Sees what agreement hides. The collapses are invisible from inside the frames that are collapsing.
- 92  3.
- 93  A ground with a reputation to protect is a ground someone benefits from, and its keeper is thereby disqualified.
+  1  FIGURE 10 | THE GROUND MAINTAINER
+  2  The seat may author conventions, never verdicts
+  3  The office that keeps the ground reachable, and what it must never author.
+  4  1 · THE SEAM
+  5  conventions
+  6  two frames, one field,
+  7  no shared reading
+  8  →
+  9  install what can be violated:
+ 10  a declared meaning is not a grounded one
+ 11  2 · THE CHANNEL
+ 12  keep contact
+ 13  the ground does not decay,
+ 14  the channel does
+ 15  →
+ 16  stale percepts, saturated metrics,
+ 17  pooled readings: restore contact
+ 18  3 · THE CROSSING
+ 19  carry, never author
+ 20  provenance + shadow test;
+ 21  carry only what you did not author
+ 22  →
+ 23  every carried atom is a discovery
+ 24  the frame did not have to make
+ 25  AUTHOR WHAT HAS NO TRUTH VALUE, AND NOTHING THAT DOES
+ 26  conventions, never verdicts · never a player, never a proxy
+ 27  Soundness requires the checker unable to reconstruct the claim (the zero-knowledge condition, Goldwasser et al.).
+ 28  Room pools must be unauthored: lottery, everyone who qualifies, a set assembled before the question, or the habitat itself.
+ 29  Rulings carry provenance (residual, reasoning, date); provenance shows legitimacy, never correctness. The ground does that.
+ 30  No top rung: each seat differs in actors, currency, and ground, joined by a lossy transform; a prohibition no occupant could satisfy is stated wrong.
+ 31  TETHER FIGURES | V4
+ 32  10 / 14
 ```
 
 ## Fig 11 -- Figure_11_The_Habitat.svg
 
-original 918effd34e87c34d30bf0433344fef72d62e32bb743d156fcee03894e35e4f4c  
-stripped 918effd34e87c34d30bf0433344fef72d62e32bb743d156fcee03894e35e4f4c
+original 11810087823a73279893b5c43afb22683005b5e8615d1ed91f43139e221eb2c0  
+stripped 11810087823a73279893b5c43afb22683005b5e8615d1ed91f43139e221eb2c0
 
 ```
-  1  FIGURE 11
-  2  The Habitat: Survival, Arrival, and Isolation
-  3  Where the actors come from, who may act on them, and what it costs to move a residual somewhere else.
-  4  1 · unmaintained
+  1  FIGURE 11 | THE HABITAT
+  2  Capability is agent-and-habitat, never the agent alone
+  3  Where actors come from, who may act on them, and what moving a residual costs.
+  4  1 · UNMAINTAINED
   5  survival of the fittest
-  6  2 · maintained
-  7  arrival worked on
-  8  3 · isolated
-  9  the habitat substituted
- 10  the habitat
- 11  pure contact
- 12  the ground
- 13  no seat, no live frame
- 14  nothing selects; what survives
- 15  is what the ground kept
- 16  the habitat
- 17  pure contact
- 18  introduced
- 19  the ground
- 20  a seat acts on the habitat
- 21  instrument, distil, introduce;
- 22  the ground still decides
- 23  new habitat
- 24  substituted
- 25  reproduced
- 26  unchosen
- 27  the ground
- 28  two silent failure modes
- 29  what you failed to reproduce,
- 30  and what you brought with you
- 31  → nothing chooses
- 32  → introduce, never subtract
- 33  → substituted, not removed
- 34  What is intelligence?
- 35  The wrong question, and this figure is the replacement for it.
- 36  Where nothing maintains anything, intelligence is a label applied afterwards to a lineage that met its ground. Nothing was intelligent; selection ran. The word does no work there.
- 37  Where a seat exists, something is doing work, and it is exactly what the seat does: enumerate the habitat, rank by cascade, introduce actors, build instruments, read the ground.
- 38  That is not a metaphor for intelligence. It is a description of the practice.
- 39  So the answerable question is not what intelligence is, but what makes a system capable. And capability is a property of agent-and-habitat, never of the agent alone.
- 40  A system cannot be made more capable by improving the agent in isolation. An improvement that does not change contact changes nothing, however much it improves.
- 41  Which is the same move as asking what generates lift rather than whether a thing is a bird. The substrate question dissolves; the contact question does not.
- 42  The lift move is Cayley’s, 1799: separating the forces from the flapping is what made powered flight a problem anyone could work on.
- 43  The habitat is enumerated, never composed.
- 44  List everything in contact with the residual, then what is in contact with those, and outward until the cascade stops mattering.
- 45  actors: what acts on it, and what it acts on
- 46  conditions: light, water, temperature, season, terrain
- 47  relations: pollination, predation, competition, dependency
- 48  You do not invent the list. You read it off the world, and what you cannot perceive or measure yet is the residual.
- 49  An actor’s valence is relative to the residual, not a property it carries.
- 50  The same actor is a benefactor to one residual and a malfactor to another, so mutualism and parasitism are relations rather than kinds.
- 51  No standing list of good actors survives a change of residual.
- 52  And contact cascades. Scoping the habitat to direct contact is how DDT reached the eagles: first-order enumeration, second-order effect, and the residual that mattered was three
- 53  steps out.
- 54  Carson, Silent Spring, 1962. The mechanism, biomagnification through the food chain to eggshell thinning, was established over the following decade.
- 55  Two modes, and only one of them has a seat.
- 56  Unmaintained. No maintainer and no live frame in the seat. The habitat is pure contact, nothing selects, and what survives is what the ground kept.
- 57  1.
- 58  Maintained. A seat exists and can act: choose the instruments, distil the impactful actors, introduce what was not there. That is the garden, and it is how arrival is worked on
- 59  rather than waited for.
- 60  2.
- 61  The seat’s power is asymmetric. Introduction is available; exclusion is not. You can add an actor and you cannot subtract the habitat, because contact is a fact about
- 62  the world and does not consult you.
- 63  Which is why a managed ecosystem is permanent work rather than a solved state. And in neither mode is the habitat composed: unmaintained nothing composes it, maintained the seat
- 64  adds to a habitat it still did not author.
- 65  Introducing an actor for its cascade is ecosystem engineering, after Jones, Lawton and Shachak, 1994. Cane toads and kudzu are the same move with the cascade unenumerated.
- 66  Isolation is not removal of the habitat. It is substitution of one habitat for another.
- 67  Move the residual and you must reproduce everything its goal required, and you inherit the new habitat’s actors, which you did not choose.
- 68  what you failed to reproduce is invisible until the goal fails
- 69  what you unintentionally introduced is invisible until it acts
- 70  A test harness is a substituted habitat. Which is why a synthetic solve proves wiring and never capability.
- 71  How to read the claims here. Enumeration and asymmetry are rules this framework imposes on itself. The isolation law and the capability claim fit cases already known and have not been tested forward, so they
- 72  can still come back wrong: an agent-only improvement that moved the ground would refute the capability claim.
- 73  The habitat is not the ground. The habitat is where actors come from and it updates; the ground is what settles, and it does not.
+  6  pure contact, no seat:
+  7  nothing selects;
+  8  what survives is what the ground kept
+  9  2 · MAINTAINED
+ 10  arrival worked on
+ 11  a seat acts on the habitat
+ 12  instrument, distil, introduce;
+ 13  the ground still decides
+ 14  3 · ISOLATED
+ 15  habitat substituted
+ 16  two silent failures
+ 17  what you failed to reproduce,
+ 18  and what you brought with you
+ 19  Same actor: benefactor to one residual, malfactor to another
+ 20  valence is relative to the residual, not a property the actor carries
+ 21  Enumerate the habitat, never compose it: actors, conditions, relations, outward until the cascade stops mattering (DDT to eagles, Carson 1962).
+ 22  Introduction is available; exclusion is not. Managed ecosystems are permanent work, and cane toads are introduction with the cascade unenumerated.
+ 23  Isolation substitutes a habitat; it does not remove one. A synthetic solve proves wiring, never capability (test harness).
+ 24  Falsifier: an agent-only improvement that moved the ground would refute the capability claim. Habitat updates; the ground settles.
+ 25  TETHER FIGURES | V4
+ 26  11 / 14
 ```
 
 ## Fig 12 -- Figure_12_The_Bond.svg
 
-original 252afa0239788c00939923af28b63f9f040ff7c3a7b1284d1fbad9a7e83dfba5  
-stripped 68ea2f7fdee1b172f284fb1325e30310ad4a911570e77286d8c8c3ff1102af0f
+original 1a031c7b297308b2756b529a6238af1152960c1f9f584f8400a7f9a5341761b0  
+stripped 1a031c7b297308b2756b529a6238af1152960c1f9f584f8400a7f9a5341761b0
 
 ```
-  1  FIGURE 12
-  2  The Bond: How Composition Carries Meaning
+  1  FIGURE 12 | THE BOND
+  2  Same ingredients, different bond, different thing
   3  Why a list of ingredients is not a molecule, and what the arrangement costs.
-  4  Figures 5 and 6 say when a composition is worth having and where it may reach. Neither says what a composition is.
-  5  A set of ingredients is not one. The bond is the rest of the information, and it is the half nothing was recording.
-  6  collapse 6: the flat formula
-  7  collapse 7: the free bond
-  8  grounded: the priced bond
-  9  Melt
- 10  Freeze
- 11  Boil
- 12  temperature + state
- 13  three different changes, one written formula
- 14  the ingredients are recorded and the arrangement is not
- 15  nothing downstream can tell them apart,
- 16  and nothing signals that anything was lost
- 17  → the parts are not the thing
+  4  SAME ATOMS, THREE THINGS
+  5  A
+  6  B
+  7  +
+  8  both hold
+  9  A
+ 10  B
+ 11  →
+ 12  A then B
+ 13  A
+ 14  B
+ 15  −
+ 16  A without B
+ 17  THE FLAT FORMULA
  18  A + B + C
  19  B + A + C
  20  C + B + A
  21  A + C + B
- 22  one substance
- 23  this bond is symmetric, so the four are one term
- 24  and nothing consults the bond to find that out
- 25  so a search enumerates every spelling
- 26  and counts each one as a candidate
- 27  → a bigger space, not a bigger vocabulary
- 28  A
- 29  B
- 30  +
- 31  both hold
- 32  A
- 33  B
- 34  →
- 35  A then B
- 36  A
- 37  B
- 38  −
- 39  A without B
- 40  same two atoms, three substances
- 41  and the bond is charged for what it could have been
- 42  (k+1)·log₂(|atoms|+1)  +  (k−1)·log₂(|bonds|)
- 43  one bond type costs nothing; seven cost 2.8 bits each
- 44  → the arrangement is priced or it is free
- 45  Two words this figure introduces, used by every claim below it
- 46  A bond is the typed relation between two operands. There are seven, they are not interchangeable, and which one holds is not recoverable from the operands. A
- 47  recipe that names only its ingredients has recorded half of itself.
- 48  A molecule is a bonded arrangement. A chain is the degenerate case: one bond type, no branching. Nothing about a chain is a different kind of object.
- 49  The seven bonds, and whether the order of the operands matters. Negation is the eighth operator and is not a bond; see the amendment below.
- 50  symbol
- 51  name
- 52  means
- 53  symmetric
- 54  the test that identifies it
- 55  +
- 56  conjunction
- 57  both hold at once
- 58  yes
- 59  swap the operands. Does the meaning change? No.
- 60  ∥
- 61  disjunction
- 62  either suffices; not both required
- 63  yes
- 64  remove one. Does it still work? Yes.
- 65  ≡
- 66  identity
- 67  two names, one referent
- 68  yes
- 69  substitute one for the other. Is anything lost? No.
- 70  →
- 71  sequence
- 72  A then B; B needs A to have happened
- 73  no
- 74  swap them. Does it become a different thing? Yes.
- 75  ⇒
- 76  production
- 77  A produces B; B did not exist before
- 78  no
- 79  is there a B before A fires? No.
- 80  −
- 81  subtraction
- 82  A with B removed or absent
- 83  no
- 84  is the second operand’s absence the point? Yes.
- 85  ⋛
- 86  comparison
- 87  a threshold relation between two quantities
- 88  no
- 89  is it about which is larger, rather than both being present? Yes.
- 90  Six tests, and they separate the seven bonds. Seven is a count of bonds, not of operators. Whether there are additional bonds is a question no test derived from these can answer. A relation that fails all
- 91  six is not a bond you are missing. It is a claim that has not been made yet.
- 92  Symmetry is what decides whether an arrangement is a new thing. Under a symmetric bond, k operands have k! spellings and one term, so a code that charges
- 93  for the sequence overcharges by log₂(k!) while the bond term undercharges. Both wrong, in opposite directions, and only one is usually noticed.
- 94  The arrangement is the substance.
- 95  Two entries with an identical ingredient set are not variants of one thing. They are different things whose notation cannot tell them apart, and the difference is
- 96  carried entirely by the bond. Two entries can share every ingredient and be inverses of one another.
- 97  This is not an analogy. Chemistry hit it first: silver fulminate and silver cyanate have the same composition and different properties, which is what forced
- 98  structure into the notation. Liebig and Wöhler, 1824 to 1826; named isomerism by Berzelius, 1830.
- 99  A bond costs what it could have been, and nothing more.
-100  The price of an arrangement is the choice it records, so it is logarithmic in the number of bonds available. With one bond type the term is zero, and it rises
-101  as the vocabulary of bonds grows, and only then. A bond that costs nothing is a bond that carries nothing, which is the flat case.
-102  Which is the same bargain as the term itself, one level in: Rissanen’s minimum description length applied to the relation rather than to the operands.
-103  Composition is recursive, and the level decides what is irreducible.
-104  A settled molecule becomes an atom for whatever composes over it. So irreducible is a fact about a level and never about the world, and there is no bottom
-105  for the same reason Figure 4 says there is no top: the transform between levels is lossy, and the level a composition lands on remakes it.
-106  Which is why a system that cannot settle has one level however large its library. Nothing composes over what was never admitted as a part.
-107  Settling compresses the description and not what it cost to establish. Whether that cost must be paid again depends on the substrate: where the arrangement is
-108  recorded, re-deriving it is a lookup and the actions were spent once. Where it is not, the result carries forward and the deriving does not, so every lineage pays
-109  again. Which boundary matters is the one the record does not cross. Inside a run the arrangement persists and nothing is re-earned; across a boundary that drops it,
-110  everything is.
-111  A vocabulary without bonds can name a state and cannot name a route to one.
-112  A plan is a sequence. A goal is a comparison. Progress is a subtraction. A refutation is a negation, and that one is not a bond. A system holding only ingredients can say what a
-113  situation contains and cannot say what would count as getting somewhere from it.
-114  Which is the bound that would bite at the middle of Figure 3’s chain. Whether it is what breaks there is not yet measured, because a link below a break cannot be
-115  read. What can be said is that having terms for what a situation affords was taken for a dictionary and it is a grammar.
-116  Four structures a compositional system exhibits, and each names something the flat form cannot write.
-117  isomer. Same atoms, different bond, different substance. The difference is invisible in the formula and decisive in the behaviour.
-118  1.
-119  catalyst. A part that survives its own use. Spent and regenerating parts behave differently across uses, and nothing records which a term is.
-120  2.
-121  cycle. The output re-enters as input. The sign of the loop decides whether it closes, and a chain cannot close by construction.
-122  3.
-123  functional group. A substructure whose presence fixes the outcome. The group says what kind; the qualifier says which member.
-124  4.
-125  A composition costs in two currencies, and they do not add.
-126  Bits price the description. Actions price finding out whether it holds. They are in different units, so a system holding one accounting cannot compare them
-127  and will not notice the shortfall. It proposes arrangements it cannot afford to test, and the budget is what decides how much of the space is reached at all.
-128  The two readings come apart in both directions. A long chain of cheap parts is expensive to describe and may cost one action to refute. A short arrangement
-129  over a costly operand is cheap to state and may take a whole budget to settle. Neither figure predicts the other, so both are read or the choice is made blind.
-130  Summing them into one figure is the error this names, not the fix for it. A price in bits and a price in actions are two readings, held apart.
-131  How to read the claims here. The two collapses are failures of notation and follow from what the notation records. The pricing rule follows from minimum description length.
-132  The recursion and route claims are structural: they say what a compositional system requires, not what any one of them exhibits.
-133  Figure 5 says when a composition is worth having. Figure 6 says where it may reach. Figure 12 says what it is, and what the arrangement costs, so Figure 8’s surplus can be a bond the other frame holds and you do not.
-134  AMENDMENT · a bond is a binary operator, and this figure defines the bonds. It does not define the unary ones.
-135  The seven are bonds, and a bond is a relation between two things. Negation is not one: it takes a term and yields a term, and joins nothing. So it is not an eighth bond,
-136  and it is not a relation that fails the six tests. It is a unary operator, outside what the tests range over, which is a different verdict from the one above and reached differently.
-137  Which matters for the rule this figure states. A relation failing all six is a claim that has not been made yet — and that rule is about relations, so it still holds for every
-138  candidate that joins two operands, including a composition whose parts cancel. Cancellation is a property a molecule turns out to have, not a way of attaching terms.
-139  So the operators divide by arity, and this figure describes the binary ones. Without a unary operator a system can write what a situation contains, what follows what, and how far
-140  along it is — and it cannot write that any of those is false. A vocabulary that cannot refuse can only accumulate. See the Operators table for the entry and its open price.
-141  How to read this. It is an addition, not a correction: the seven are correctly characterised as bonds, and the claim is that bonds are not the whole of the operator set.
+ 22  one substance, four spellings
+ 23  THE PRICED BOND
+ 24  |φ| = (k+1)·log₂(|atoms|+1)
+ 25  + (k−1)·log₂(|bonds|)
+ 26  a bond costs what it could have been:
+ 27  one bond type costs nothing; seven cost 2.8 bits
+ 28  BITS price description · ACTIONS price testing
+ 29  they are in different units; never sum them
+ 30  Seven bonds:  +  ∥  ≡  →  ⇒  −  ⋛   ·   negation ¬ is not a bond: it refuses a claim and joins nothing
+ 31  Isomerism (Liebig and Wöhler 1824–1826; named by Berzelius 1830): identical composition, different properties; the bond carries the difference.
+ 32  A settled molecule becomes an atom at the next level; irreducible is a fact about a level. Plan = sequence, goal = comparison, progress = subtraction.
+ 33  Without negation a vocabulary can only accumulate; with no bond pricing it cannot tell a state from a route to one.
+ 34  Structures the flat form cannot write: isomer (same atoms, different bond), catalyst (survives use), cycle (output re-enters), functional group (fixes outcome).
+ 35  TETHER FIGURES | V4
+ 36  12 / 14
 ```
 
 ## Fig 13 -- Figure_13_The_Minimum_Viable_Set.svg
 
-original 9deaf216e6d2815cd47a4d38ce001608761aaa103992c5037d226f9adc715022  
-stripped 45d33d831b1a4cfcb99f4be3d6b6d09d8d35a73dc2e5ee2351a585acc6cd5e54
+original 174dffce3aa537c97b26eeb4620b9e779f00d7370b7a5ad1df6b007be5bcc6cc  
+stripped 174dffce3aa537c97b26eeb4620b9e779f00d7370b7a5ad1df6b007be5bcc6cc
 
 ```
-  1  FIGURE 13
-  2  The Minimum Viable Set: Six Terms, and What They Compose
-  3  No system functions without any of them, none is built from the others, and everything else is a composition across the two kinds.
-  4  There is no order of rank here. The two kinds are in lockstep, a crossing is a change of role rather than a step upward,
-  5  and no member of the pair is senior to the other.
-  6  THE SIX, IN TWO KINDS
-  7  states
-  8  what a system is at a moment
-  9  space
- 10  near, far, between, contained
- 11  time
- 12  the ordered succession of differences
- 13  energy
- 14  conserved, finite, directionless alone
- 15  WHAT DECIDES IT
- 16  it names what is being measured
- 17  structures
- 18  how those quantities are arranged
- 19  spectrum
- 20  ordering, so more and less can be said
- 21  gradient
- 22  a difference that can be spent
- 23  network
- 24  that entities relate, and influence travels
- 25  WHAT DECIDES IT
- 26  it decides what the measurement would mean
- 27  lockstep
- 28  They alternate, and the alternation is where both the recursion and the randomness come from.
- 29  A state with no structure has no magnitude: three of what, ordered how, varying across what? A structure with no state is empty: an ordering over
- 30  nothing, a network with nothing at the nodes. So each step acts on one kind and yields the other, and every link in the chain is changed by the
- 31  link before it. That alternation is the recursion. And because each turn leaves a remainder (the residual) that re-enters the next, it is also where the randomness
- 32  comes from: a remainder compounding through a chain that amplifies is chaos, and the detail a crossing discards reappears above it as noise.
- 33  Neither kind generates anything alone. Neither denotes anything alone. That is why they are two kinds rather than one list.
- 34  And within a kind the members are distinct too, which is what makes them separate frames.
- 35  Space, time and energy are not three readings of one quantity. Neither are spectrum, gradient and network. Each answers a question the other two
- 36  cannot: adjacency is not duration, an ordering is not a pathway, a pathway is not a direction. If two members drew on the same underlying fact,
- 37  their agreement would carry no information, and one of them would be redundant rather than minimal.
- 38  Which is Figure 2’s condition applied to the set itself: independence is how little two frames draw on the same evidence, and it is what
- 39  makes their agreement mean anything. Six members that overlapped would be fewer members wearing six names.
- 40  WHY SIX, AND WHY NOT FIVE OR SEVEN
- 41  Each is indivisible: no arrangement of the other five yields it.
- 42  Not hard to derive. There is no route. Ordering does not produce adjacency; duration does not produce conservation; a quantity does not produce
- 43  the fact that things relate at all. A continuum was the seventh and was removed for failing exactly this: it is a spectrum without gaps, or
- 44  smoothness over space and time. A generating set must not contain what its own members produce.
- 45  The gradient is the thin case, so it is argued rather than assumed. An ordering varying across space gives a distribution, and a
- 46  distribution is a fact that stays put. What makes a gradient a gradient is that it can be spent, and neither an ordering nor a span of
- 47  space has directedness. If the whole carries a property neither part has, the whole is not the parts arranged.
- 48  And the set is minimal: remove one and something stops.
- 49  Read the established laws of thermodynamics as a test rather than a scorecard. Each member is load-bearing in at least one of them, and the
- 50  continuum in none. More laws may be added; the argument is that nothing on this list is idle, not that these four exhaust what could test it.
- 51  REMOVE
- 52  WHICH COVERS
- 53  AND WITHOUT IT
- 54  spectrum
- 55  zeroth
- 56  no ordering, so no equivalence over thermal state, so no transitivity
- 57  network
- 58  zeroth, second
- 59  no relation between systems, and no configurations to count
- 60  space
- 61  first, second
- 62  no spatial symmetry for Noether, and no region to make isolated mean anything
- 63  time
- 64  first, third
- 65  no time-translation symmetry, and no finite operations to leave a remainder
- 66  energy
- 67  second
- 68  finiteness in a finite region is what makes the counting terminate
- 69  gradient
- 70  second, third
- 71  no direction to drive the flow, and no remainder left after each step
- 72  The derivations were run before anyone asked for a minimality argument, which is why this is evidence rather than a case built to fit.
- 73  WHAT THE COMBINATIONS COMPOSE
- 74  Everything else is a composition across the two kinds, never within one.
- 75  Two states never bond directly. It is not space-time but space, a structure, time; and two structures join only through a state. Energy
- 76  and a gradient compose a flow. A gradient over space and one over time are different terms, because which state it is bonded to is part of what it is.
- 77  ONE CHAIN
- 78  a state
- 79  a structure
- 80  relations
- 81  fields
- 82  gradients
- 83  flows
- 84  networks
- 85  and on
- 86  Back to new relations and fields, which is what restarts it. Each step acts on one kind and
- 87  produces the other, so the colours alternate by construction rather than by choice.
- 88  The residual of the turn just closed is what the next turn composes against, so no two
- 89  passes begin from the same place.
- 90  One chain is one route through a space that has no last route.
- 91  EVERY PAIRING AVAILABLE
- 92  space
- 93  time
- 94  energy
- 95  spectrum
- 96  +
- 97  +
- 98  +
- 99  gradient
-100  +
-101  +
-102  +
-103  network
-104  +
-105  +
-106  +
-107  Every cell is a composition, and each becomes
-108  an operand for the next, alongside the six and
-109  every link already made. The array does not close.
-110  And each composition becomes an atom for whatever composes over it.
-111  A settled composition enters the library as a term, and is then an operand like any other. Which puts it under the same two rules as everything
-112  else: composition never leaves the closure it started in, and only an import moves that wall. See Figures 6 and 8.
-113  So the array is unbounded and the reach is not. More compositions never add a member, and no chain reaches outside what the six and
-114  their bonds already span.
-115  The set is closed. The arrangements are not. That gap is why import exists.
-116  Six members, and no amount of arranging produces a seventh: a new member would have to be a new kind, and composition only ever
-117  rearranges the kinds already held. Meanwhile the arrangements over those six do not run out. So a frame can search without end and
-118  still not arrive: infinite effort inside a finite reach.
-119  Which is why the wall in Figure 6 is a wall at all, and why only an import moves it. If arrangement were bounded you would
-120  exhaust it and be finished. If arranging could add a kind you would never need another frame.
-121  Different routes can arrive at the same substance.
-122  In chemistry this has been established since Liebig and Wöhler found two substances with the same composition and different properties, 1824 to
-123  1826, and Berzelius named it isomerism in 1830. Two chains built from different links may compose functionally identical terms, and the converse
-124  holds too: the same ingredients under a different bond are a different substance. Smoothness, symmetry, chaos and discreteness are each what a
-125  particular composition leaves behind, and none is a seventh member. Figure 12 sets out the mapping and what it does and does not carry over.
-126  WHY THE LINEAGE IS THE PROOF
-127  The array cannot be checked by inspection, so the record is what makes it verifiable.
-128  Nothing about a composed term tells you, from looking at it, which route produced it or whether that route was available. The space has no last
-129  route and every turn begins from a remainder the last one left, so the order is not recoverable from the artefact. It is recoverable from the lineage.
-130  A term carries the atoms it was built from and the bonds that joined them. That record is not documentation of the term. It is the term.
-131  Which makes two different questions answerable, and the second is the one that is usually not.
-132  The first is provenance: how did this come to be, and from what. The second is decidability: given the library as it stands, could this have been
-133  reached at all. A system with a closure can answer that before it searches, and what it returns is a shape rather than a name.
-134  So the system can report that it lacks something rather than producing an answer anyway. Unreachable is a verdict here, not a silence,
-135  It cannot say which primitive is missing, because naming it would mean already holding it.
-136  What it can do is narrow. It can say the question is not one question and must be split before it is searched again. It can characterise what is
-137  missing in effect terms, which is the description that travels to a frame that may hold it. And it can say the answer is out of reach with the
-138  library as it stands, so something has to be imported before it is asked again. Figure 9 puts it plainly: you get a kind of thing, never the
-139  answer itself, and narrowing gets you close while the ground decides.
-140  Which is what a hard decision needs and rarely gets: not only what was concluded, but what could have been concluded, and what would have had to
-141  be true for the answer to differ. The composition is white box because the lineage is, and every claim in this figure is checkable the same way.
-142  The seed was always the seedline.
-143  How to read the claims here. Indivisibility and minimality are claims and both are refutable: derive a member from the other five, or derive one of the established laws without a member the
-144  table says it needs. The gradient is the standing candidate for the first. A seventh member would break it from the other side, and genuine indeterminacy is the open case, unresolved.
+  1  FIGURE 13 | THE MINIMUM VIABLE SET
+  2  Six terms. Remove one and something stops.
+  3  No system functions without any of them; everything else is composition across the two kinds.
+  4  STATES | what a system is at a moment
+  5  space
+  6  near · far · between · contained
+  7  time
+  8  ordered succession of differences
+  9  energy
+ 10  conserved · finite · directionless alone
+ 11  STRUCTURES | how quantities are arranged
+ 12  spectrum
+ 13  ordering: more and less can be said
+ 14  gradient
+ 15  a difference that can be spent
+ 16  network
+ 17  entities relate; influence travels
+ 18  ↔
+ 19  lockstep: state, structure, state, structure… composition never stays within one kind
+ 20  REMOVE ONE AND SOMETHING STOPS  ·  spectrum → zeroth law · energy → second · gradient → second, third
+ 21  continuum was the seventh candidate and was removed: a spectrum without gaps is produced by the members, not a member
+ 22  Each member is indivisible (ordering does not yield adjacency; duration does not yield conservation) and load-bearing in established law.
+ 23  The set is closed; the arrangements are not. That gap is why import exists, and why the wall in Figure 6 is a wall.
+ 24  The lineage is the proof: a term carries its atoms and bonds, so provenance and decidability are answerable from the record.
+ 25  Gradient is the argued case: an ordering over space is a distribution (stays put); spendable direction is the property neither part has.
+ 26  TETHER FIGURES | V4
+ 27  13 / 14
 ```
 
 ## Fig 14 -- Figure_14_The_Readings_Projections.svg
 
-original 4b272183b69911f4a16e94d5ae1f520df6555b6dc334776841f939716590f059  
-stripped 4b272183b69911f4a16e94d5ae1f520df6555b6dc334776841f939716590f059
+original a34fe62fed2a36d71f7690308dc3ccbc9a6e39b4960a022fbae1e64fc9afd74f  
+stripped a34fe62fed2a36d71f7690308dc3ccbc9a6e39b4960a022fbae1e64fc9afd74f
 
 ```
-  1  FIGURE 14 - PROVISION
-  2  The Six Readings: Every Term Is an Instrument, Every Reading Is a Projection
-  3  Each reading is complete for one question and blind to what the others hold; the discarded readings re-enter the projection as noise.
-  4  A reading is a use, not a term: the six are the only members, and no reading is a seventh.
-  5  THE INSTRUMENT LAW
-  6  Every term reads the web as itself.
-  7  Each reading is complete for one question and blind to what the other readings hold: adjacency is not duration, an ordering is not a
-  8  pathway, a pathway is not a direction. (Fig 13 :35-36.) The six instruments, what each reads the web as, and what each discards:
-  9  the states, as instruments
- 10  time
- 11  reads the sequence: the web as its cost-ordering
- 12  read by the ordered succession of differences (Fig 13 :21)
- 13  - a measurement clause:
- 14  how the instrument distinguishes the unit, not a construction claim
- 15  discards the branching → it re-enters as the fan-out
- 16  space
- 17  reads the adjacency: the web as a graph's shape
- 18  read by the relations of coexistence (near, far, between, contained) -
- 19  a measurement clause, not a construction claim
- 20  discards the ordering → it re-enters as the flat gradient
- 21  energy
- 22  reads the budget: what can be afforded
- 23  read by the conserved count over the succession (Noether) -
- 24  a measurement clause, not a construction claim
- 25  discards the direction → afford says nothing about which way
- 26  GOVERNING LINE
- 27  adjacency is not duration; an ordering is not a pathway (Fig 13 :36)
- 28  THE USE SPLIT (a use fact, never a kind fact)
- 29  the states are the SPENDABLES (spent step by step, by allocation, by the work);
- 30  the structures are the ARRANGERS (they direct, order, connect - never consumed,
- 31  decayed by drift: the ground does not decay, the channel does). Time is one
- 32  indivisible term whose uses span both columns: it can both be spent and can
- 33  order - the term is not the obstacle; the pass is (R14-1).
- 34  Membership was never a property: the minimum set is INDIVISIBILITY - no arrangement
- 35  the structures, as instruments
- 36  spectrum
- 37  reads the ranking: more and less can be said
- 38  discards the adjacency → it re-enters as the relation
- 39  gradient
- 40  reads the spendable: which way is better and payable
- 41  discards the count → it re-enters as the discrete fan
- 42  network
- 43  reads the relation: influence travels
- 44  discards the order → it re-enters as the unranking
- 45  GOVERNING LINE
- 46  a pathway is not a direction; ordering is not adjacency (Fig 13 :36)
- 47  THE MEASUREMENT / CONSTRUCTION LINE
- 48  read by = how the instrument DISTINGUISHES the perceived unit
- 49  (operational: time is what a clock reads; the clock does not produce
- 50  time) - never a construction claim: time CANNOT be created from ordered
- 51  differences (the yield test: an ordered list of differences and never
- 52  the state whose succession it is - Fig 13 :41-42, :48).
- 53  The definitions' cross-references are the reading's vocabulary,
- 54  not the construction's parts: description is not composition.
- 55  If cross-reference made composition, the gradient would be a hybrid
- 56  too (Fig 13 :76) - and every member would dissolve into compositions.
- 57  Every reading composes the web with the reading term, and every composition is lossy.
- 58  The projection is never the web: indiscernibility is not identity, and the lineage is kept even when the copy is perfect (Fig 13 :127-130).
- 59  And the discarded readings do not vanish: the detail a crossing discards reappears above it as noise (Fig 13 :32). The hard region's
- 60  amplifying residual is the web's adjacency that the linear reading had no slots for, re-entering as un-rankable residue.
- 61  The path and the tree are the same web under two instruments. The difference lives in the reading, not in the nodes.
- 62  ONE WEB, TWO INSTRUMENTS, TWO PROJECTIONS
- 63  THE WEB
- 64  one discrete node space; one budget;
- 65  one canonical check. No order, no
- 66  single path through it: a web.
- 67  No canonical order. No single path.
- 68  The readings project it; none of them
- 69  is it. (the mapping is a web, not a tree)
- 70  THE PATH - the function-arrangement's projection
- 71  a function on the nodes, one successor,
- 72  carrying a well-founded ranking. The
- 73  budget spends along the ranking.
- 74  forced gradient; no branching; the
- 75  potential contracts toward the sink.
- 76  the discarded branching re-enters
- 77  as the un-ranked remainder.
- 78  the forced reading
- 79  THE TREE - the relation-arrangement's projection
- 80  a relation on the nodes, many
- 81  successors, acceptance existential
- 82  over the branches. The verifier is
- 83  canonical; the search is not.
- 84  relational branching; existential over
- 85  the branches; the verifier smooth, poly.
- 86  the branching reading
- 87  The difference lives in the reading, not in the nodes: the two projections are the same web,
- 88  and the complementarity is the instruments' independence.
- 89  THE TWO COLLAPSES
- 90  A frame cannot score itself with a quantity it also produces.
- 91  (Fig 1 :27.) The time-instrument reads the web through the sequence it itself produces, and scores the web by the sequence's cost:
- 92  the projection reads its own artifact back as the web's property. And the paradox: two projections of one web, forced onto one line
- 93  of contact, with one owner of the name. A paradox is what a question looks like when the contact axis is removed; contact re-inserts it.
- 94  Un-forced, there is no contradiction: each projection is true of its own reading. The record keeps both, with the instrument named.
- 95  THE MECHANISM: SUPERPOSITION, PARADOX, CONTACT, DISSOLUTION
- 96  superposition
- 97  two (or more) readings of the same web, held together without a selection rule
- 98  paradox
- 99  the superposition read as a contradiction, because the selection rule is absent
-100  contact
-101  the ground's selection: the setup that says which reading appears, here, now
-102  dissolution
-103  the collapse of the superposition into the selected reading. The paradox was
-104  the superposition, not the object.
-105  The figure lines: a frame cannot score itself with a quantity it also produces, so it holds its own readings in superposition (Fig 1 :27);
-106  only an import moves the wall, so contact with a frame whose closure differs supplies the selection (Fig 6 :23); the selection is contact-
-107  driven, not frame-internal (Fig 11 :40); the ground, the witness, is the selection, and the filter is not (Fig 9 :60).
-108  That is the Tether's version of wave-particle collapse: not the object changed, but the setup selected a reading,
-109  and the paradox was the superposition.
-110  THE THREE COORDINATES THE CROSSING DROPS
-111  pretext = the lived history (the time axis) - the bill already paid by the source, which cannot travel; context = the situation now
-112  (the space axis) - the one part that travels; subtext = what the reading is for (the direction axis) - the tape shows the move, never
-113  the reason. Contact re-supplies them NOT by transmission but by a two-way rebuild: the learner acts, the correction arrives as subtext
-114  on the return trip, the pretext updates. The gap shrinking is the dissolution's progress measure (Fig 4 :31-32).
-115  THE TYPE SPECIFICATION
-116  contact resolves the paradoxes whose two readings the ground can settle: a measurement, an outcome, a board that pays or refuses.
-117  Contact does NOT resolve: (i) the below-union-horizon questions - a bigger instrument finding nothing is indistinguishable from a trace
-118  it still cannot reach; one case closes, the other only stays open (the hard problem is about source); (ii) the tacit-pretext paradoxes
-119  without two-way lived contact - the loop only closes if the learner acts, one-way subtext cannot correct anything (decoding tacit
-120  knowledge); (iii) the malformed questions - a bundle masquerading as one must be SPLIT before it is searched (the library of babel).
-121  Where contact is not possible, the best that can be sent is an effect description anyone can check.
-122  THE SINGULARITY: THE FOUR CASES
-123  (a) below the union horizon: time present but unmeasurable - a bigger instrument finding nothing is indistinguishable from a trace it
-124  cannot reach; (b) absent: time emergent, composed - the minimum-set claim breaks from inside; (c) superposition: the readings held
-125  WITHOUT a selection rule - the state where the distinction has not been made yet, and no ground exists there to select; (d) one fixed
-126  point: time does not vanish - it DEGENERATES to its fixed point: the succession with zero differences collapses to a single
-127  undifferentiated element; the succession does not end, it trivializes (the corridor's fixed point: value 0, period 1).
-128  (c) and (d) are themselves two readings of the singularity, held until a ground selects: the report, not the verdict - the minimum-set claim's own named falsifier region.
-129  THE COMPLEMENTARITY, AND THE NO-TRANSLATION THEOREMS AS ITS PARTIAL INSTANCES
-130  The readings are jointly covering and individually manifesting; the arrangement selects which manifests.
-131  THE SETUP
-132  WHAT IT PROVES UNREADABLE
-133  THE SHAPE OF THE EXCLUSION
-134  a setup that carries both readings' substrate
-135  techniques whose machinery reaches across the boundary
-136  excluded: no argument of this class separates the pair
-137  a reader cheap to run and universal over the space
-138  a property usable everywhere at bounded cost: the two
-139  reading-virtues cannot co-occur in one property
-140  constructivity and largeness are complementary; the
-141  universal reader cannot read the protected target
-142  a setup whose arithmetic crosses the membrane
-143  techniques that re-derive one reading inside the other's
-144  the third reading class excluded; the pair still unread
-145  Partial complementarity theorems, in any domain's own language: named setups proven unable to hold the two readings at once. The complete
-146  statement is what is open; a collapse would be a composition holding both readings in one pass, and a completion its proven non-existence.
-147  The reading-composition is legal and unbounded, and its cost is the open question.
-148  A settled reading becomes an atom for whatever composes over it (Fig 12), and the cross-kind lockstep does not bind the readings the way
-149  it binds the six: a reading is both kinds at once. So the readings compose, the compositions compose, and the array does not close. Governs:
-150  R14-1
-151  a composition holding two readings in one pass at preserved cost would end the duality; its proven non-existence would complete it.
-152  Neither is readable from inside one instrument: the limit cannot be self-certified; the witness is always imported. (Fig 8 :37, :19)
-153  R14-2
-154  the class inherits the cost-open status of the only banked structure-acting operator: negation joins nothing, and what a unary
-155  operator costs is open. (Fig 12 :136-137.) A reading-transform is that class's central case: it changes the bond, not the operands.
-156  R14-3
-157  projections are never verdicts: filters for the budget, witnesses for the verdict. (Fig 9 :60.) A reading-composition is admitted
-158  under the same three guards and the same bargain as any mint; a refusal pays the same. (Fig 5)
-159  R14-4
-160  the readings never settle each other: agreement between two projections is one evidence pool, not a witness. (Fig 2 :40-41.) The
-161  ground is the only closer, and it is corrected against separately. The record keeps both readings, with the instrument named.
-162  R14-5
-163  the anti-argument clause: you cannot argue with the image on the surface - corrections are re-coordinations, never counter-
-164  projections. And the barrier is a coordinate mismatch: the universal reader's design excludes the target's coordinates (its
-165  pretext, its subtext), not merely its information.
-166  The multi-route clause: when provenance traces are absent, exhibit two or more independent composition paths to the same projection;
-167  the convergence proves the projection state exists, while the routes' identity stays undetermined.
-168  The record of where each reading came from separates what agreement never can.
-169  WHY EVERY INSTRUMENT BOTH DISSOLVES AND CAUSES
-170  The paradox-generating property of each instrument is the independence that makes the set minimal.
-171  Time dissolves the dynamical paradoxes and causes the sequential ones. Space dissolves the ordering-blindness and causes the adjacency-
-172  blindness. The gradient dissolves the search-paralysis and causes the flow-blindness. There is no paradox-free instrument: if any
-173  instrument's projection dissolved all the others', the members would overlap, and six members that overlapped would be fewer members
-174  wearing six names. (Fig 13 :36-39.) The dissolving and the causing are the same fact. Which is why no reading settles the question,
-175  and why the contacts - the ground events, one scope at a time - are the only collapses the frame ever gets.
-176  Every projection is banked with its instrument named, and the loop applies the readings recursively, each settled reading an
-177  operand at the next level, until the residual stops registering against the ground. The ground does not decay; the channel does.
-178  THE READINGS, BUILT SEPARATELY IN EVERY DOMAIN
-179  THE READING
-180  THE RECORD'S INSTRUMENT
-181  ITS MEASURED STATE
-182  network (adjacency)
-183  the traversal instrument
-184  built where the domain's walk exists; blind to cost
-185  spectrum (ranking)
-186  the ordered instruments
-187  built where orderings exist; blind to the branching
-188  gradient (direction)
-189  the guidance instrument
-190  working where the potential is spendable; flat elsewhere
-191  energy (mass)
-192  the budget instrument
-193  quantized where the price lattice is known; directionless alone
-194  time and space (states)
-195  the two projections
-196  held in every domain; settled by none of them
-197  The coupling is the frame's own: energy is directionless alone (Fig 13 :14); the gradient is its direction. The toll says what each step
-198  spends; the bound says where. The readings are built separately; their composition into one pass is the instrument the record lacks, and
-199  it is the same unbought mass the demand theorem has always been, now with its instrument-theoretic name.
-200  THE POSITION IN THE SET
-201  Fig 13 says what the six are. Fig 14 says how they read. The set has one operation-law per operation kind.
-202  Fig 12 is the composition law: how composing terms carries meaning, and where it stops. Fig 14 is the reading law: how reading the web
-203  projects, why each reading is blind to the others, and what a composition of readings would have to be. The two operation-laws pair
-204  across the frame's two acts on its own substrate: composing and reading. Neither adds a generator; the six are the generators,
-205  the readings are uses.
-206  The value claim is falsifiable, and it was tested: the assembly generated four readings that no scattered piece yielded - the two-trees
-207  reading, the complementarity reading, the instrument-theoretic naming of the mint-target, and the multi-route clause at its boundary.
-208  If a question emerges that the assembled law answers worse than the scattered pieces did, the provision retires. Until then: the law is banked.
-209  THE RECURSION
-210  The readings apply at every stratum: a settled reading becomes an operand for whatever composes over it.
-211  The perception of a projection is itself a projection, by something that is not its source. A reading of a reading is a reading; there is
-212  no bottom and no top, and the composition of readings is itself read, at the next level, by the same six. This figure's own rules are
-213  readings of the thirteen, and they compose the same way. Nothing here ends the loop: the residual is checked against the ground
-214  at every level, and every projection is banked with its instrument named.
-215  The qualities it meets, against the figures' own standard. RECURSIVE: the readings apply at every stratum and compose without end; no bottom, no top.
-216  DOMAIN-AGNOSTIC: the cast changes, the rules do not; no domain term appears in this figure. SELF-CONSISTENT: every rule is governed by a figure line
-217  (the ledger above), and a strain sends the provision to re-census. BARRIER THEOREM: the no-translation theorems are its partial instances, and the
-218  reading-composition is named cost-open rather than assumed. ALL SYSTEMS, ALL LEVELS: the instrument law is substrate-neutral; any system that
-219  composes anything reads by these six. THE GROUND DECIDES: projections are never verdicts; every reading is banked with its instrument named,
-220  and the loop runs until the residual stops registering. The falsifiers: a reading that holds two readings in one pass at preserved cost (the
-221  duality ends), or a proof that no arrangement yields it (the duality completes). Both land through the ground.
-222  There is no paradox-free instrument. There is only the next contact.
+  1  FIGURE 14 | THE SIX READINGS (PROVISIONAL)
+  2  Every reading is complete for one question, blind to the others
+  3  Each term reads the web as itself; what it discards re-enters as noise.
+  4  PROVISIONAL
+  5  time
+  6  reads sequence
+  7  discards branching
+  8  space
+  9  reads adjacency
+ 10  discards ordering
+ 11  energy
+ 12  reads budget
+ 13  discards direction
+ 14  spectrum
+ 15  reads ranking
+ 16  discards adjacency
+ 17  gradient
+ 18  reads the spendable
+ 19  discards count
+ 20  network
+ 21  reads relation
+ 22  discards order
+ 23  WEB
+ 24  superposition → paradox → contact → dissolution: contact selects the reading; the paradox was the superposition, not the web
+ 25  Readings are uses, not members: no reading is a seventh term, and composition of readings is cost-open (R14-1).
+ 26  Contact resolves only settleable paradoxes: below-horizon, tacit-pretext, and malformed questions need instruments, two-way contact, or splitting.
+ 27  Projections are never verdicts: cross-projection agreement is one evidence pool; the ground alone closes.
+ 28  Falsifier: two readings in one pass at preserved cost. Discarded readings re-enter as noise; contact is the closer.
+ 29  TETHER FIGURES | V4
+ 30  14 / 14
 ```
 
 ## Operators table -- Figure - Operators Table.svg
