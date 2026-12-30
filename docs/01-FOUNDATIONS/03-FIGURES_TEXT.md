@@ -8,8 +8,8 @@ with the C2PA provenance block removed (the reviewer's upload).
 
 ## Fig 1 -- Figure_1_The_Agent_REV3.svg
 
-original dc445d03a3f88ff783ff712db57b9d4b727e5f9b42aad769bdb02f87f5e17b7d  
-stripped dc445d03a3f88ff783ff712db57b9d4b727e5f9b42aad769bdb02f87f5e17b7d
+original 0adfdf8f2397e9dff59822e281e565f804e3c38c9a7e016cbcfd254c0f7cb1dd  
+stripped 0adfdf8f2397e9dff59822e281e565f804e3c38c9a7e016cbcfd254c0f7cb1dd
 
 ```
   1  FIGURE 1 | THE AGENT LOOP
