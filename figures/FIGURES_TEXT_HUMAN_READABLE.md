@@ -111,8 +111,9 @@ the room's informed baseline, what a good player at that table
 already knows, is the minimum bar for calling agreement evidence.
 In established vocabulary: an anchor is exogenous ground truth, an
 oracle not subject to Goodharting, and drifting together without one
-is collapse inside an echo chamber. The scope is any frame, not
-only models: a single person reasoning in a circle, a body of work
+is collapse inside an echo chamber. Collapse is this loop
+regardless of who or what is in the loop: people, agents/models,
+or books/documents. The scope is any frame, not only models: a single person reasoning in a circle, a body of work
 citing only itself, or agents training on their own output all
 collapse the same way, the last being the automated case the posts
 call model collapse.

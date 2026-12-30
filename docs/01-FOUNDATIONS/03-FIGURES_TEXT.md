@@ -42,8 +42,8 @@ stripped 9e4dffd11b33423512b8a83d5b1276bf8a39490838d703b1f1bba38500a62b19
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original b9ed02571df640986fb1d1b46bdf7c6fc4e7fc5d2236ffd748efd3fc600abf2b  
-stripped b9ed02571df640986fb1d1b46bdf7c6fc4e7fc5d2236ffd748efd3fc600abf2b
+original a8457172b0b041b79e4e5b3fc7e425efdd8fbdae56e736b5f9fb6429c32cb7c0  
+stripped a8457172b0b041b79e4e5b3fc7e425efdd8fbdae56e736b5f9fb6429c32cb7c0
 
 ```
   1  FIGURE 2 | THE GROUND
@@ -58,33 +58,34 @@ stripped b9ed02571df640986fb1d1b46bdf7c6fc4e7fc5d2236ffd748efd3fc600abf2b
  10  person, computer, or book: any of them can be a frame
  11  No outside measurement.
  12  They converge on whoever influenced them most.
- 13  Collapse is this loop: person, work, or model.
- 14  Separate, fed by
- 15  one shared source
- 16  common cause: correlated errors
- 17  ONE EVIDENCE POOL
- 18  A
- 19  B
- 20  one shared source
- 21  They never talk, and still agree.
- 22  Agreement measures the source, not the world.
- 23  N_eff is closer to 1 than to 2.
- 24  Checked against
- 25  a fixed outside fact
- 26  exogenous ground truth
- 27  A
- 28  B
- 29  fixed outside measurement
- 30  (the anchor: does not update on A or B)
- 31  Each is measured against it separately.
- 32  Agreement now means something.
- 33  No arrow back: neither side can persuade it.
- 34  PLAIN TERMS   People, a group, a person with a chatbot, or agents checking only each other can drift together and all be wrong. Markets move when pushed, so they do not count.
- 35  PLAIN TERMS   The same reading can come from different sources, so the test must tell them apart and beat what the room already knows.
- 36  TECHNICAL   Anchor Y exogenous and frame-invariant; e_A independent of e_B given theta; shared source S gives N_eff ~ 1 (Kish design effect).
- 37  TECHNICAL   Valence: correlation serves conventions, not verdicts; shared-history drift (Bartlett); beat the informed baseline. Groundless drift is collapse (person, work, agents alike).
- 38  2 / 14
- 39  tether v4
+ 13  Collapse is this loop, regardless of who or what
+ 14  is in it: people, agents/models, books/documents.
+ 15  Separate, fed by
+ 16  one shared source
+ 17  common cause: correlated errors
+ 18  ONE EVIDENCE POOL
+ 19  A
+ 20  B
+ 21  one shared source
+ 22  They never talk, and still agree.
+ 23  Agreement measures the source, not the world.
+ 24  N_eff is closer to 1 than to 2.
+ 25  Checked against
+ 26  a fixed outside fact
+ 27  exogenous ground truth
+ 28  A
+ 29  B
+ 30  fixed outside measurement
+ 31  (the anchor: does not update on A or B)
+ 32  Each is measured against it separately.
+ 33  Agreement now means something.
+ 34  No arrow back: neither side can persuade it.
+ 35  PLAIN TERMS   People, a group, a person with a chatbot, or agents checking only each other can drift together and all be wrong. Markets move when pushed, so they do not count.
+ 36  PLAIN TERMS   The same reading can come from different sources, so the test must tell them apart and beat what the room already knows.
+ 37  TECHNICAL   Anchor Y exogenous and frame-invariant; e_A independent of e_B given theta; shared source S gives N_eff ~ 1 (Kish design effect).
+ 38  TECHNICAL   Valence: correlation serves conventions, not verdicts; shared-history drift (Bartlett); beat the informed baseline. Collapse is this loop, whoever is in it.
+ 39  2 / 14
+ 40  tether v4
 ```
 
 ## Fig 3 -- Figure_3_Dependency_Chain_REV.svg

@@ -48,7 +48,7 @@
   <text x="350" y="658" font-size="18" fill="#6b5a4a" text-anchor="middle">person, computer, or book: any of them can be a frame</text>
   <text x="350" y="694" font-size="22" fill="#333333" text-anchor="middle">No outside measurement.</text>
   <text x="350" y="728" font-size="22" fill="#333333" text-anchor="middle">They converge on whoever influenced them most.</text>
-  <text x="350" y="768" font-size="21" fill="#a33327" text-anchor="middle">Collapse is this loop: person, work, or model.</text>
+  <text x="350" y="756" font-size="21" fill="#a33327" text-anchor="middle">Collapse is this loop, regardless of who or what</text><text x="350" y="782" font-size="21" fill="#a33327" text-anchor="middle">is in it: people, agents/models, books/documents.</text>
 
   <!-- Card 2 -->
   <rect x="690" y="240" width="540" height="570" rx="24" fill="#ffffff" stroke="#4A3728" stroke-width="4"/>
@@ -102,7 +102,7 @@
   <text x="110" y="882" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>People, a group, a person with a chatbot, or agents checking only each other can drift together and all be wrong. Markets move when pushed, so they do not count.</tspan></text>
   <text x="110" y="920" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>The same reading can come from different sources, so the test must tell them apart and beat what the room already knows.</tspan></text>
   <text x="110" y="958" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>Anchor Y exogenous and frame-invariant; e_A independent of e_B given theta; shared source S gives N_eff ~ 1 (Kish design effect).</tspan></text>
-  <text x="110" y="996" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>Valence: correlation serves conventions, not verdicts; shared-history drift (Bartlett); beat the informed baseline. Groundless drift is collapse (person, work, agents alike).</tspan></text>
+  <text x="110" y="996" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>Valence: correlation serves conventions, not verdicts; shared-history drift (Bartlett); beat the informed baseline. Collapse is this loop, whoever is in it.</tspan></text>
   <text x="1840" y="1060" font-size="19" fill="#7e93ad" text-anchor="end">2 / 14</text>
   <text x="1840" y="52" font-size="16" fill="#4A3728" text-anchor="end" letter-spacing="2">tether v4</text>
 </svg>
