@@ -42,13 +42,13 @@ stripped 9e4dffd11b33423512b8a83d5b1276bf8a39490838d703b1f1bba38500a62b19
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original 36735a661604c0951fd55e248db2c386240f91308e9e5bfde092d2ffa7884785  
-stripped 36735a661604c0951fd55e248db2c386240f91308e9e5bfde092d2ffa7884785
+original 5d94f4a33234f193df9ee7131d6255a84d2301672e949ed2b73cd3db6d9a8447  
+stripped 5d94f4a33234f193df9ee7131d6255a84d2301672e949ed2b73cd3db6d9a8447
 
 ```
   1  FIGURE 2 | THE GROUND
   2  Agreement needs a fact neither side can persuade
-  3  Several points of view: what decides what is true?
+  3  Several points of view: what decides what is true? Anchors do.
   4  Everyone updates
   5  on everyone
   6  self-referential drift
