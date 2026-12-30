@@ -1,6 +1,6 @@
 # Tether
 
-A recursive, domain agnostic, self consistent metatheory that functions as a barrier theorem, with a CPU only recursive self improvement agent as its instantiation.
+A small CPU-only agent that learns by composing reusable parts and keeping only what an external check pays for. This repository holds the agent, its independent checker, and the figures that describe the loop. Start with the problem: an agent trained only on text has no way to tell a real improvement from a fluent mistake, because everything it checks against is something it produced itself.
 
 [![Watch the video](https://img.youtube.com/vi/bL5R7PhVCbM/maxresdefault.jpg)](https://www.youtube.com/watch?v=bL5R7PhVCbM)
 
@@ -30,7 +30,7 @@ The agent is the instantiation, not the claim.
 <details>
 <summary>Figure by figure index</summary>
 
-The fourteen figures are the canonical statement of the theory, with Figure 14 carried as provisional. They live in the [`figures/`](https://github.com/IsaiahN/tether/tree/general-agent/figures) folder of this repository and in the Zenodo record.
+The fourteen figures illustrate the definitions in the code, with Figure 14 carried as provisional. Where a figure and the code disagree, the code wins and the figure is wrong. They live in the [`figures/`](https://github.com/IsaiahN/tether/tree/general-agent/figures) folder of this repository and in the Zenodo record.
 
 1. [The Agent: how structure grows](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_1_The_Agent_REV3.svg)
 2. [The Ground and the Alignment Problem](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_2_The_Ground_REV%20(1).svg)
@@ -62,7 +62,7 @@ The Tether starts from a different definition, closer to a seed. A seed keeps a 
 
 This distinction came out of a long study, not a guess. The work started with a simple question about whether an agent could learn from nothing, moved through a distributed society of agents that took hundreds of generations to solve anything, and then hit the harder question of where the first society came from. The answer was not a bigger network. It was a pattern that runs at every level: a frame predicts, the world refuses, the refusal is sorted into kinds, a new term is minted only when it pays for itself, and what survives is carried into the next round. Natural selection is one expression of that loop, the one you get when nobody is tending the ground. Cultivation, habitat building, and deciding which ideas to keep are the same loop with a maintainer in the seat. Once you see that, the frontier is not how to make a bigger model. It is how to keep the channel to the ground open.
 
-The metatheory was derived by refusing to specialise in any one field long enough for its jargon to become the explanation. Ideas that rhymed across biology, cybernetics, category theory, physics, and the study of how people actually know things were stripped of their local vocabulary and checked against each other. Hundreds of pages were compressed into a small set of rules that had to agree with one another. Where two fields disagreed, the disagreement located a defect rather than a choice. The result behaves like a barrier theorem: it says what any stable system must have, and what it cannot do without. A frame cannot move its own bound. Only contact with a frame whose closure differs moves it. The kernel and the vocabulary are not the same thing, and confusing them is where most systems go wrong.
+These rules were derived by refusing to specialise in any one field long enough for its jargon to become the explanation. Ideas that rhymed across biology, cybernetics, category theory, physics, and the study of how people actually know things were stripped of their local vocabulary and checked against each other. Hundreds of pages were compressed into a small set of rules that had to agree with one another. Where two fields disagreed, the disagreement located a defect rather than a choice. The result is a set of working rules for this agent: what it needs to keep learning without fooling itself, and what breaks when a rule is missing. A frame cannot move its own bound. Only contact with a frame whose closure differs moves it. The kernel and the vocabulary are not the same thing, and confusing them is where most systems go wrong.
 
 The agent is the instantiation of that study, not the claim itself. Every decision is legible: a residual with a slot, a bet before the action, a term minted with its cost and its origin, a ground that settles it, and a record a separate checker can fail. It runs on a CPU, needs no pretraining, and starts with a vocabulary of human priors that it can grow past. The priors are inheritance, not answers. The answer is always the composition over them.
 
@@ -115,7 +115,7 @@ flowchart LR
   PR --> P
 ```
 
-The kernel is the same whether one agent runs it or a thousand. Only the actors, the currency and the anchor change. One loop for every world, with no branch on problem type:
+The kernel is the same whether one agent runs it or a thousand. Only the actors, the currency and the anchor change. One loop in every run of this agent, with no branch on problem type:
 
     PERCEIVE -> ROUTE -> MINT -> ACCEPT -> SETTLE -> PROMOTE -> IMPORT -> REPEAT
 

@@ -8,131 +8,132 @@ with the C2PA provenance block removed (the reviewer's upload).
 
 ## Fig 1 -- Figure_1_The_Agent_REV3.svg
 
-original f9d27f535bff23724d7892b0caac15727e4f727130da947f937ecc696c2a1444  
-stripped f9d27f535bff23724d7892b0caac15727e4f727130da947f937ecc696c2a1444
+original 0cb14a2affc70d27fd660682f83283a82c8a88e6602a21c7d61493f0c09eadc5  
+stripped 0cb14a2affc70d27fd660682f83283a82c8a88e6602a21c7d61493f0c09eadc5
 
 ```
   1  FIGURE 1
-  2  The Agent: How Structure Grows
-  3  Everything here either produces a residual or consumes the library.
-  4  Γ: typed DSL + library
-  5  holds structure
-  6  ground: RLVR
-  7  the only metric
-  8  per-step loop (POMDP)
-  9  perceive · plan · act · predict
- 10  one bet per object slot, every action
- 11  residual R indexed by object slot
- 12  transition · reward · bracket
- 13  a global R near zero with one live slot residual is a legal state
- 14  boundary diff
- 15  where to look: broken vs novel
- 16  mint φ if the description length pays
- 17  guards: support · reach · novel
- 18  support evaluated per slot
- 19  The residual is indexed by object slot, not aggregated.
- 20  Support is satisfied when some slot carries positive mass, so a global residual near zero with one live slot is a legal state and not an inert
- 21  one.
- 22  Aggregating across slots is how a live signal disappears into an average.
- 23  The ground enters as the only metric.
- 24  Everything else either produces a residual or consumes the library. These do not count:
- 25  coverage, and compression achieved
- 26  predicates minted, and credibility accrued
- 27  They are frame-internal. A frame cannot score itself with a quantity it also produces.
- 28  The gap is measured per object, not per step. A system that averages across objects has thrown away the only signal that says where to look.
+  2  The agent: how new parts get added
+  3  Per-step loop with per-object residuals. A new program is admitted only
+  4  when it reduces the total description length of the library plus the data.
+  5  Library of reusable parts
+  6  small typed programs the agent composes (a DSL)
+  7  Act, observe, compare
+  8  perceive, plan, act, predict
+  9  (one POMDP step: act, then learn from what comes back)
+ 10  Prediction error, per object (the residual)
+ 11  expected against observed, kept separate per object
+ 12  one object can still be wrong while the average error is near zero
+ 13  Sort the error
+ 14  is an existing part broken, or is this situation genuinely new?
+ 15  Add a new part only if it pays
+ 16  checks: used somewhere already? reachable? not a duplicate?
+ 17  the total description gets shorter (minimum description length)
+ 18  Outside check
+ 19  measured outcome the
+ 20  agent cannot change
+ 21  added part joins
+ 22  the library
+ 23  (for example a checker
+ 24  reward, RLVR)
+ 25  The residual r_i = observed_i - predicted_i is recorded separately for each tracked
+ 26  object i and is not aggregated. Aggregation can conceal a nonzero residual when the
+ 27  mean error is near zero. A candidate program is admitted only if it is supported by
+ 28  at least one object, reachable from the current library, and not already represented,
+ 29  and only if the total description length decreases (minimum description length).
+ 30  Quantities produced internally (coverage, compression, accumulated score) do not enter
+ 31  the update; the sole external input is the measured outcome.
+ 32  The sought shape must itself be written as a term; held only as a preference, it accrues no residual and no check can reach it.
 ```
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original c7a8a0725fd0e3080e79a432094c93a489e415cf29d3f23c7398479dd191231c  
-stripped c7a8a0725fd0e3080e79a432094c93a489e415cf29d3f23c7398479dd191231c
+original 09e5aa6620f3bc560581233cf7b1864b61c43fea21725684394f275c727c13e3  
+stripped 09e5aa6620f3bc560581233cf7b1864b61c43fea21725684394f275c727c13e3
 
 ```
   1  FIGURE 2
-  2  The Ground and the Alignment Problem
-  3  What makes correction possible, and the two ways a design destroys it.
-  4  collapse 1: mutual update
-  5  (coherent drift)
-  6  collapse 2: common cause
-  7  (hidden shared source)
-  8  grounded: the guard
-  9  (what correction needs)
+  2  The ground: when agreement can be trusted
+  3  Agreement is informative only under conditional independence or against an exogenous anchor.
+  4  1. Everyone updates on everyone
+  5  (self-referential drift)
+  6  2. Separate, fed by one shared source
+  7  (common cause: correlated errors)
+  8  3. Checked against a fixed fact
+  9  (exogenous ground truth)
  10  A
  11  B
  12  C
- 13  no anchor; each updates on the others
- 14  they converge, and what they converge on
- 15  is whoever had the most influence
- 16  A
- 17  B
- 18  one evidence pool
- 19  they never talk, and still agree
- 20  so the agreement is the pool talking,
- 21  not two frames confirming each other
- 22  A
- 23  B
- 24  the anchor
- 25  pinned: it does not update on A or B
- 26  both range against it; it is not
- 27  a third party to the disagreement
- 28  Two words this figure introduces, used by every figure after it
- 29  An anchor is whatever settles the question and does not change its answer because of what any frame thinks. A measurement, an experiment, a counter, a market, a patient outcome. If it moves when
- 30  you push on it, it is not an anchor.
- 31  Independence, between two frames, is how little they draw on the same evidence. Two people reading the same report are not two frames; two instruments pointed at the same thing are. Independence
- 32  is what makes agreement mean something.
- 33  The anchor must not update.
- 34  If it does, panel 3 turns into panel 1: the anchor becomes another frame, everything drifts together, and the drift is coherent, which is why nobody notices.
- 35  Alignment is triangulation, not negotiation. A mirror cannot correct you.
- 36  An anchor is legitimate when the question is constitutively about it.
- 37  Human judgment is the right anchor for is this a good answer for a person, because the question is about people. It is only an instrument for is this code correct, and instruments can be wrong on axes they
- 38  do not measure.
- 39  Correlation has valence.
- 40  disqualifying for a verdict: agreement about the world is worthless when the agreeing frames share an evidence pool
- 41  efficient for a convention: agreement about a shared meaning is the product, not a corruption of it
- 42  Buy independence in proportion to the cost of being wrong.
- 43  Guard, from Figure 10: a convention that decides an outcome has stopped being one.
- 44  The effective-sample-size correction for correlated observations is standard in survey statistics and meta-analysis; the collapse is the same arithmetic read as a warning.
- 45  Frames range against the ground. They do not negotiate with it.
- 46  The anchor is not a third party to the disagreement and it is not the tie-breaker in a vote. Each frame is corrected by it separately, and what makes the correction sound is that neither frame can move it.
- 47  A ground listed as one of the parties has already become a frame. Which is panel 1, arrived at by a different route.
+ 13  No outside measurement.
+ 14  They converge on whoever influenced them most.
+ 15  as in model collapse (training on model output)
+ 16  ONE EVIDENCE POOL
+ 17  A
+ 18  B
+ 19  one shared source
+ 20  (same data, report, or sensor)
+ 21  They never talk, and still agree.
+ 22  Agreement tells you about the source, not the world.
+ 23  Effective sample size (Neff) is closer to 1 than to 2.
+ 24  A
+ 25  B
+ 26  fixed outside measurement
+ 27  (the anchor: it does not update on A or B)
+ 28  Each is measured against it separately.
+ 29  Agreement now means something: two separate
+ 30  checks against the same fixed outside fact.
+ 31  Definitions
+ 32  Anchor (exogenous ground truth): a variable Y external to the compared frames whose
+ 33  value is not altered by their outputs. Examples: a sealed test set, a timed experiment,
+ 34  a physical measurement, a pre-registered patient outcome. Market prices are excluded:
+ 35  they are functions of participant actions (reflexive).
+ 36  Independence: errors e_A and e_B are independent conditional on the true state theta,
+ 37  written e_A independent of e_B given theta. A shared source S (same data, report, or
+ 38  sensor) induces S -> A and S -> B; agreement then estimates S, and the effective
+ 39  sample size N_eff remains close to 1 rather than 2.
+ 40  Valence: correlation serves conventions (shared meaning) but disqualifies verdicts about the world.
+ 41  Design rule: purchase independence in proportion to the cost of error. In survey statistics the
+ 42  same correction appears as the design effect for correlated observations; panel 2 is that
+ 43  correction read as a design constraint. If the anchor updates on the frames, panel 3
+ 44  reduces to panel 1 and the resulting drift is coherent, hence undetected.
+ 45  Legitimacy: an anchor is admissible when the queried quantity is defined by it (human judgment,
+ 46  for perceived quality). For quantities it does not measure (code correctness), it is an instrument.
+ 47  Under panels 1 and 2, drift is directional: errors compound toward the frames' shared history (Bartlett, 1932).
 ```
 
 ## Fig 3 -- Figure_3_Dependency_Chain_REV.svg
 
-original 5c09f0d6ae86eb718b3e5c1b427f6b3be4727d612675ddb93013b77279605b44  
-stripped dd55d247ecd356a2f6fb3727c33b672d7d52099b94be2ccf10d08affc4a2b98a
+original 01fd31145d8f4b67e0936c8ca0cfd2b1885febadb133a680c25c304c1a3b7c6c  
+stripped 01fd31145d8f4b67e0936c8ca0cfd2b1885febadb133a680c25c304c1a3b7c6c
 
 ```
   1  FIGURE 3
-  2  The Dependency Chain: Status Per Link
-  3  Why a chain that is strong at the top and broken in the middle produces nothing at all.
-  4  1 · perception
-  5  the system can tell what is in front of it, and tell it apart from what was there before
-  6  2 · vocabulary
-  7  it has terms for what things afford: what can be moved, opened, joined, blocked
-  8  what the search can reach
-  9  3 · the objective
- 10  it can say what would count as progress here, in its own terms
- 11  what the search is for
- 12  4 · planning
- 13  a route to that objective, chosen under incomplete information
- 14  5 · learn and carry
- 15  name what worked, verify it, and carry it to the next problem
- 16  reached, so its state can be read
- 17  not reached, so not assessable
- 18  The break is drawn between three and four as an illustration. Where a given chain stops is a reading, never a property of the chain.
- 19  Optimising a link that already works cannot rescue one that does not.
- 20  The chain is ordered by dependency, not by importance. Each link consumes what the one above produces, so effort spent above the break arrives at a step
- 21  that cannot use it.
- 22  A step whose input never arrives cannot be diagnosed, only its predecessor can. Which is why a reading taken below the break is not a weak
- 23  reading. It is a reading of nothing.
- 24  Why the middle link is where chains usually break.
- 25  Perception has obvious failures and obvious tests. Planning has obvious failures and obvious tests. The link between them, having terms for what a
- 26  situation offers and being able to say what would count as progress, has neither, so it attracts the least attention and the fewest instruments.
- 27  A link with no instrument is not a link that works. It is a link nobody has looked at.
- 28  What this figure is for.
- 29  Before asking whether a system is good, ask which link it currently stops at, and whether the answer was measured or assumed. Most improvement effort in
- 30  practice lands above the break, because that is where the measurements already exist.
+  2  The dependency chain: find the break first
+  3  Each step consumes what the step above produces. Work above a break
+  4  cannot rescue the break.
+  5  1. Perception
+  6  can tell what is in front of it, and tell it apart from what was there before
+  7  2. Vocabulary (what the search can reach)
+  8  has terms for what things afford: what can be moved, opened, joined, blocked
+  9  3. The objective (what the search is for)
+ 10  can say what would count as progress here, in its own terms
+ 11  4. Planning
+ 12  a route to that objective, chosen with incomplete information
+ 13  5. Learn and carry
+ 14  name what worked, verify it, and carry it to the next problem
+ 15  input never arrives below here
+ 16  (where a given chain breaks is a reading, not a property of the chain)
+ 17  reached: its state can be measured
+ 18  not reached: cannot be assessed yet
+ 19  Formal statement
+ 20  Let a_i denote the output of link i. If link k is not reached, links k+1 through 5
+ 21  receive no defined input. Their behaviour is therefore not assessable from measurements
+ 22  taken at or below the break; only link k-1, the last reached link, admits a test.
+ 23  Why the middle links fail first
+ 24  Perception and planning have direct tests. Vocabulary and objective ordinarily lack
+ 25  instruments, so failures there persist undetected and attract the least effort.
+ 26  Diagnostic rule: identify the first unreached link, and whether its status was measured or assumed, before evaluating the system.
+ 27  Vocabulary link: affordances (Gibson, 1979); prior core knowledge (Spelke and Kinzler, 2007).
 ```
 
 ## Fig 4 -- Figure_4_The_Membrane.svg
