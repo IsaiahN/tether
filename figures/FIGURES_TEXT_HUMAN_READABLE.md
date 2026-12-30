@@ -16,7 +16,8 @@ Fig 13. Everything else is depth behind those.
 
 Caption promotions from the posts (2026-12-30, in the V4 slides and
 the technical text): Fig 1 seed-in-room (Last Mile), Fig 2 informed
-baseline and model collapse (Last Mile, How Intelligence), Fig 3
+baseline, and collapse scoped to person, body of work, or agents
+alike (Last Mile, How Intelligence), Fig 3
 missing middle (Last Mile, Tacit Knowledge), Fig 5 compression is
 not neutral (Scanning Books), Fig 6 inverse problem (How
 Intelligence), Fig 8 a frame cannot certify itself (Arrival),
@@ -102,7 +103,11 @@ the room's informed baseline, what a good player at that table
 already knows, is the minimum bar for calling agreement evidence.
 In established vocabulary: an anchor is exogenous ground truth, an
 oracle not subject to Goodharting, and drifting together without one
-is model collapse inside an echo chamber.
+is collapse inside an echo chamber. The scope is any frame, not
+only models: a single person reasoning in a circle, a body of work
+citing only itself, or agents training on their own output all
+collapse the same way, the last being the automated case the posts
+call model collapse.
 
 ## Fig 3: The Dependency Chain
 

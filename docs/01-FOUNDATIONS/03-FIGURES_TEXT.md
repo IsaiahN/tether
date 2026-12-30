@@ -42,8 +42,8 @@ stripped 9e4dffd11b33423512b8a83d5b1276bf8a39490838d703b1f1bba38500a62b19
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original 12a80aa9ecc5082a3f94552004402a4453a8ed215c34c35896158a73eb610e07  
-stripped 12a80aa9ecc5082a3f94552004402a4453a8ed215c34c35896158a73eb610e07
+original 6e6b6b0edf664300874122b01f177f8420611760e533d398db9c8b6e82044ebe  
+stripped 6e6b6b0edf664300874122b01f177f8420611760e533d398db9c8b6e82044ebe
 
 ```
   1  FIGURE 2 | THE GROUND
@@ -81,7 +81,7 @@ stripped 12a80aa9ecc5082a3f94552004402a4453a8ed215c34c35896158a73eb610e07
  33  PLAIN TERMS   Two people checking only each other can drift together and both be wrong. Markets move when pushed, so they do not count.
  34  PLAIN TERMS   The same reading can come from different sources, so the test must tell them apart and beat what the room already knows.
  35  TECHNICAL   Anchor Y exogenous and frame-invariant; e_A independent of e_B given theta; shared source S gives N_eff ~ 1 (Kish design effect).
- 36  TECHNICAL   Valence: correlation serves conventions, disqualifies verdicts; drift toward shared history (Bartlett 1932); instruments must discriminate and beat the informed baseline; drift without a ground is model collapse.
+ 36  TECHNICAL   Valence: correlation serves conventions, not verdicts; shared-history drift (Bartlett); beat the informed baseline. Groundless drift is collapse (person, work, agents alike).
  37  2 / 14
  38  tether v4
 ```
