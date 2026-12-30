@@ -8,31 +8,31 @@ with the C2PA provenance block removed (the reviewer's upload).
 
 ## Fig 1 -- Figure_1_The_Agent_REV3.svg
 
-original 0adfdf8f2397e9dff59822e281e565f804e3c38c9a7e016cbcfd254c0f7cb1dd  
-stripped 0adfdf8f2397e9dff59822e281e565f804e3c38c9a7e016cbcfd254c0f7cb1dd
+original 43958569f74b48d1244025c3bc07d363194979493a8363b255ce393888d86d3f  
+stripped 43958569f74b48d1244025c3bc07d363194979493a8363b255ce393888d86d3f
 
 ```
   1  FIGURE 1 | THE AGENT LOOP
   2  New parts are added only when they pay
   3  Per-object prediction errors drive the loop; the library grows only when total description length falls.
-  4  OUTSIDE CHECK
-  5  measured outcome
-  6  Library
-  7  reusable typed programs (DSL)
-  8  Act and observe
-  9  perceive · plan · act · predict
- 10  Prediction error
- 11  expected vs observed, per object
- 12  Sort the error
- 13  broken, new, or refuted?
- 14  Add a new part
- 15  only if description length falls
- 16  residual r_i, never aggregated
- 17  The sought shape must itself be a term;
- 18  as a preference it accrues no residual.
- 19  joins the library: building gets
- 20  cheaper, finding does not
- 21  Residual r_i = observed_i − predicted_i, recorded per tracked object and never aggregated; a nonzero residual can hide inside a near-zero mean.
+  4  joins the library: building gets
+  5  cheaper, finding does not
+  6  residual r_i, never aggregated
+  7  The sought shape must itself be a term;
+  8  as a preference it accrues no residual.
+  9  OUTSIDE CHECK
+ 10  measured outcome
+ 11  Library
+ 12  typed programs (DSL)
+ 13  Act and observe
+ 14  perceive · plan · act · predict
+ 15  Prediction error
+ 16  expected vs observed
+ 17  Sort the error
+ 18  broken, new, or refuted?
+ 19  Add a new part
+ 20  only if description length falls
+ 21  Residual r_i = observed_i − predicted_i, per tracked object, never aggregated; a nonzero residual can hide inside a near-zero mean.
  22  Errors are sorted before action: transferred, novel, broken (rebinding or mechanism), or refuted. A refutation owes a refusal, not an explanation.
  23  Admission requires support, reachability, and novelty per object, plus a shorter total description (minimum description length).
  24  TETHER FIGURES | INFOGRAPHIC REDESIGN
