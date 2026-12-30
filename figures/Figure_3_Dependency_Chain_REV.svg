@@ -9,32 +9,32 @@
   <rect y="1068" width="1920" height="12" fill="url(#bar)"/>
 
   <text x="80" y="78" font-size="24" font-weight="bold" letter-spacing="6" fill="#0e7c86">FIGURE 3 | THE DEPENDENCY CHAIN</text>
-  <text x="80" y="160" font-size="72" font-weight="bold" fill="#10243e">Find the break first</text>
+  <text x="80" y="160" font-size="72" font-weight="bold" fill="#4A3728">Find the break first</text>
   <text x="80" y="210" font-size="29" fill="#44566e">A chain is only as strong as its first missing link. Each step consumes what the step above produces.</text>
 
   <g text-anchor="middle">
-    <rect x="90" y="320" width="308" height="240" rx="20" fill="#ffffff" stroke="#10243e" stroke-width="4"/>
+    <rect x="90" y="320" width="308" height="240" rx="20" fill="#ffffff" stroke="#4A3728" stroke-width="4"/>
     <rect x="90" y="320" width="308" height="18" rx="9" fill="#ff6b6b"/>
     <circle cx="244" cy="392" r="32" fill="#ff6b6b"/>
     <text x="244" y="406" font-size="36" font-weight="bold" fill="#ffffff">1</text>
-    <text x="244" y="470" font-size="29" font-weight="bold" fill="#10243e">Perception</text>
+    <text x="244" y="470" font-size="29" font-weight="bold" fill="#4A3728">Perception</text>
     <text x="244" y="508" font-size="20" fill="#44566e">tells what is in front of it</text>
     <text x="244" y="536" font-size="20" fill="#44566e">from what was there before</text>
 
-    <rect x="414" y="320" width="308" height="240" rx="20" fill="#ffffff" stroke="#10243e" stroke-width="4"/>
+    <rect x="414" y="320" width="308" height="240" rx="20" fill="#ffffff" stroke="#4A3728" stroke-width="4"/>
     <rect x="414" y="320" width="308" height="18" rx="9" fill="#ff6b6b"/>
     <circle cx="568" cy="380" r="32" fill="#ff6b6b"/>
     <text x="568" y="394" font-size="36" font-weight="bold" fill="#ffffff">2</text>
-    <text x="568" y="458" font-size="29" font-weight="bold" fill="#10243e">Vocabulary</text>
+    <text x="568" y="458" font-size="29" font-weight="bold" fill="#4A3728">Vocabulary</text>
     <text x="568" y="494" font-size="20" fill="#44566e">terms for what things afford:</text>
     <text x="568" y="520" font-size="20" fill="#44566e">movable, openable,</text>
     <text x="568" y="546" font-size="20" fill="#44566e">joinable, blocked</text>
 
-    <rect x="738" y="320" width="308" height="240" rx="20" fill="#ffffff" stroke="#10243e" stroke-width="4"/>
+    <rect x="738" y="320" width="308" height="240" rx="20" fill="#ffffff" stroke="#4A3728" stroke-width="4"/>
     <rect x="738" y="320" width="308" height="18" rx="9" fill="#ff6b6b"/>
     <circle cx="892" cy="392" r="32" fill="#ff6b6b"/>
     <text x="892" y="406" font-size="36" font-weight="bold" fill="#ffffff">3</text>
-    <text x="892" y="470" font-size="29" font-weight="bold" fill="#10243e">Objective</text>
+    <text x="892" y="470" font-size="29" font-weight="bold" fill="#4A3728">Objective</text>
     <text x="892" y="508" font-size="20" fill="#44566e">states what counts as progress,</text>
     <text x="892" y="536" font-size="20" fill="#44566e">in its own terms</text>
 
@@ -61,17 +61,16 @@
   <text x="1102" y="612" font-size="26" font-weight="bold" fill="#a33327" text-anchor="middle">input never arrives below here</text>
   <text x="1102" y="648" font-size="21" fill="#44566e" text-anchor="middle">(break position is a reading, not a property of the chain)</text>
 
-  <rect x="90" y="612" width="30" height="22" rx="4" fill="#ffffff" stroke="#10243e" stroke-width="3"/>
-  <text x="132" y="631" font-size="21" fill="#10243e">reached: measurable</text>
+  <rect x="90" y="612" width="30" height="22" rx="4" fill="#ffffff" stroke="#4A3728" stroke-width="3"/>
+  <text x="132" y="631" font-size="21" fill="#4A3728">reached: measurable</text>
   <rect x="90" y="648" width="30" height="22" rx="4" fill="#f1e8d8" stroke="#8895a5" stroke-width="3" stroke-dasharray="7 5"/>
-  <text x="132" y="667" font-size="21" fill="#10243e">not reached: unassessable</text>
+  <text x="132" y="667" font-size="21" fill="#4A3728">not reached: unassessable</text>
 
-  <rect x="80" y="712" width="1760" height="268" rx="16" fill="#10243e"/>
-  <text x="110" y="762" font-size="24" fill="#d7e3f2">Formal statement: if link k is not reached, links k+1 to 5 receive no defined input; only link k−1 admits a test.</text>
-  <text x="110" y="806" font-size="24" fill="#d7e3f2">Middle links fail first: perception and planning have direct tests; vocabulary and objective ordinarily do not.</text>
-  <text x="110" y="850" font-size="24" fill="#d7e3f2">Diagnostic rule: locate the first unreached link, and whether it was measured or assumed, before evaluating the system.</text>
-  <text x="110" y="900" font-size="22" fill="#7e93ad">Vocabulary: affordances (Gibson, 1979); core knowledge (Spelke &amp; Kinzler, 2007). A measurement below the break is uninterpretable, not merely noisy.</text>
-
-  <text x="80" y="1052" font-size="19" fill="#7e93ad">TETHER FIGURES | V4</text>
+  <rect x="80" y="712" width="1760" height="268" rx="16" fill="#4A3728"/>
+  <text x="110" y="762" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>Fix the first missing step before improving the later ones. Work above a break cannot rescue the break.</tspan></text>
+  <text x="110" y="806" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#ffb347">PLAIN TERMS   </tspan><tspan>A step that never receives its input cannot be tested. Find where the chain stops: measured or assumed, not guessed.</tspan></text>
+  <text x="110" y="850" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>If link k unreached, inputs to k+1..5 undefined; only a_{k-1} testable. Break locus is interpretive, not chain-intrinsic.</tspan></text>
+  <text x="110" y="894" font-size="20" fill="#d7e3f2"><tspan font-weight="bold" fill="#2dd4bf">TECHNICAL   </tspan><tspan>Vocabulary: affordances (Gibson 1979); core knowledge (Spelke and Kinzler 2007). Middle links lack instruments, so failures persist undetected.</tspan></text>
   <text x="1840" y="1052" font-size="19" fill="#7e93ad" text-anchor="end">3 / 14</text>
+  <text x="1840" y="52" font-size="16" fill="#4A3728" text-anchor="end" letter-spacing="2">tether v4</text>
 </svg>

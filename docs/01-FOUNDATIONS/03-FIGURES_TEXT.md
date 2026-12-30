@@ -8,8 +8,8 @@ with the C2PA provenance block removed (the reviewer's upload).
 
 ## Fig 1 -- Figure_1_The_Agent_REV3.svg
 
-original 305b4424c7e3c61f7d6281c8bbe28aff49addfee6242fe06ad9acee27a419b6a  
-stripped 305b4424c7e3c61f7d6281c8bbe28aff49addfee6242fe06ad9acee27a419b6a
+original 3661e8da1ddbd3bd6f24068db6ac25cefbc213c2e74f326e4c792cf28ae2519f  
+stripped 3661e8da1ddbd3bd6f24068db6ac25cefbc213c2e74f326e4c792cf28ae2519f
 
 ```
   1  FIGURE 1 | THE AGENT LOOP
@@ -32,17 +32,18 @@ stripped 305b4424c7e3c61f7d6281c8bbe28aff49addfee6242fe06ad9acee27a419b6a
  18  broken, new, or refuted?
  19  Add a new part
  20  only if description length falls
- 21  Residual r_i = observed_i − predicted_i, per tracked object, never aggregated; a nonzero residual can hide inside a near-zero mean.
- 22  Errors are sorted before action: transferred, novel, broken (rebinding or mechanism), or refuted. A refutation owes a refusal, not an explanation.
- 23  Admission requires support, reachability, and novelty per object, plus a shorter total description (minimum description length).
- 24  TETHER FIGURES | V4
+ 21  PLAIN TERMS   Keep each thing's error separate, or one bad thing hides in the average.
+ 22  PLAIN TERMS   Only add a new part if it is useful, reachable, new, and makes the whole story shorter.
+ 23  TECHNICAL   r_i per slot s, unaggregated; ROUTE sorts transferred/novel/broken/refuted. Internal quantities (coverage, compression) are not evidence.
+ 24  TECHNICAL   Admission iff support × reachability × novelty, and |f| + left(R,f) below |R| (MDL); sought shape bound as term, not preference.
  25  1 / 14
+ 26  tether v4
 ```
 
 ## Fig 2 -- Figure_2_The_Ground_REV (1).svg
 
-original 300b63fac07a8d952fc2bc49bc7d87e30b0b21a6c541d6efc5f392cc33c7a942  
-stripped 300b63fac07a8d952fc2bc49bc7d87e30b0b21a6c541d6efc5f392cc33c7a942
+original d5c7da33052b1199cf3869633400e307a29447d25d865a2e5eafd6477f7fb2a5  
+stripped d5c7da33052b1199cf3869633400e307a29447d25d865a2e5eafd6477f7fb2a5
 
 ```
   1  FIGURE 2 | THE GROUND
@@ -77,18 +78,18 @@ stripped 300b63fac07a8d952fc2bc49bc7d87e30b0b21a6c541d6efc5f392cc33c7a942
  30  Each is measured against it separately.
  31  Agreement now means something.
  32  No arrow back: neither side can persuade it.
- 33  Anchor (exogenous ground truth): a sealed test set, timed experiment, physical measurement, or pre-registered outcome. Markets excluded: reflexive.
- 34  Independence: errors independent given the true state; a shared source makes N_eff ≈ 1, not 2 (design effect).
- 35  Correlation serves conventions (shared meaning) but disqualifies verdicts about the world. Drift runs toward shared history.
- 36  Metamerism: distinct sources can yield identical readings; an instrument must discriminate sources and beat the informed baseline.
- 37  TETHER FIGURES | V4
- 38  2 / 14
+ 33  PLAIN TERMS   Two people checking only each other can drift together and both be wrong. Markets move when pushed, so they do not count.
+ 34  PLAIN TERMS   The same reading can come from different sources, so the test must tell them apart and beat what the room already knows.
+ 35  TECHNICAL   Anchor Y exogenous and frame-invariant; e_A independent of e_B given theta; shared source S gives N_eff ~ 1 (Kish design effect).
+ 36  TECHNICAL   Valence: correlation serves conventions, disqualifies verdicts; drift toward shared history (Bartlett 1932); instruments must discriminate, beat baseline.
+ 37  2 / 14
+ 38  tether v4
 ```
 
 ## Fig 3 -- Figure_3_Dependency_Chain_REV.svg
 
-original eaa865514065285a3b2039cc6d0dc9b903eb7822baf0d6e19b25793d955201ed  
-stripped eaa865514065285a3b2039cc6d0dc9b903eb7822baf0d6e19b25793d955201ed
+original 037d737b2f14a29ed85cff562bc11fb37ce32c82057babd6ee4efb11b8ee08a1  
+stripped 037d737b2f14a29ed85cff562bc11fb37ce32c82057babd6ee4efb11b8ee08a1
 
 ```
   1  FIGURE 3 | THE DEPENDENCY CHAIN
@@ -119,389 +120,411 @@ stripped eaa865514065285a3b2039cc6d0dc9b903eb7822baf0d6e19b25793d955201ed
  26  (break position is a reading, not a property of the chain)
  27  reached: measurable
  28  not reached: unassessable
- 29  Formal statement: if link k is not reached, links k+1 to 5 receive no defined input; only link k−1 admits a test.
- 30  Middle links fail first: perception and planning have direct tests; vocabulary and objective ordinarily do not.
- 31  Diagnostic rule: locate the first unreached link, and whether it was measured or assumed, before evaluating the system.
- 32  Vocabulary: affordances (Gibson, 1979); core knowledge (Spelke & Kinzler, 2007). A measurement below the break is uninterpretable, not merely noisy.
- 33  TETHER FIGURES | V4
- 34  3 / 14
+ 29  PLAIN TERMS   Fix the first missing step before improving the later ones. Work above a break cannot rescue the break.
+ 30  PLAIN TERMS   A step that never receives its input cannot be tested. Find where the chain stops: measured or assumed, not guessed.
+ 31  TECHNICAL   If link k unreached, inputs to k+1..5 undefined; only a_{k-1} testable. Break locus is interpretive, not chain-intrinsic.
+ 32  TECHNICAL   Vocabulary: affordances (Gibson 1979); core knowledge (Spelke and Kinzler 2007). Middle links lack instruments, so failures persist undetected.
+ 33  3 / 14
+ 34  tether v4
 ```
 
 ## Fig 4 -- Figure_4_The_Membrane.svg
 
-original f60af0c360e1df5a72a7f2e4dd405978d403f7470fb6053f6426d2596acdccda  
-stripped f60af0c360e1df5a72a7f2e4dd405978d403f7470fb6053f6426d2596acdccda
+original ecf250ba4139a9d82a2c0a34bd1a4c9752d94a723679c70122935227ef4ab30f  
+stripped ecf250ba4139a9d82a2c0a34bd1a4c9752d94a723679c70122935227ef4ab30f
 
 ```
-  1  FIGURE 4 | THE MEMBRANE
-  2  Only methods cross up. Only head starts come down.
-  3  The same loop at two sizes; the boundary decides what may pass between them.
-  4  THE POPULATION
-  5  many agents · one shared library · something ranks output
-  6  ONE AGENT
-  7  the step-by-step loop
-  8  MEMBRANE: a filter with a direction, not a wall
-  9  METHODS UP (verified)
- 10  HEAD STARTS DOWN
- 11  ROUND TRIP
- 12  carry up, bring back,
- 13  then compare
- 14  gap = what the coarser
- 15  description cannot hold
- 16  Kernel: the part that does not change with size (same loop, same naming rule). Only actors, currency, and anchor change.
- 17  Upward: a re-applicable method, detail discarded. Downward: a cheaper search, never a replay of one success.
- 18  The transform is lossy by design (abstraction and concretisation, Cousot and Cousot 1977); measure the round-trip gap R_T.
- 19  The level a method lands on remakes it: a seed carries no small tree, only what will grow one in the conditions it lands in.
- 20  TETHER FIGURES | V4
- 21  4 / 14
+  1  tether v4
+  2  FIGURE 4 | THE MEMBRANE
+  3  Only methods cross up. Only head starts come down.
+  4  The same loop at two sizes; the boundary decides what may pass between them.
+  5  THE POPULATION
+  6  many agents · one shared library · something ranks output
+  7  ONE AGENT
+  8  the step-by-step loop
+  9  MEMBRANE: a filter with a direction, not a wall
+ 10  METHODS UP (verified)
+ 11  HEAD STARTS DOWN
+ 12  ROUND TRIP
+ 13  carry up, bring back,
+ 14  then compare
+ 15  gap = what the coarser
+ 16  description cannot hold
+ 17  PLAIN TERMS   big groups send down shortcuts, not recordings of one success.
+ 18  Small agents send up reusable tricks that worked more than once. Test the trick back in a real case and measure what changed.
+ 19  TECHNICAL   Kernel kappa: size-invariant loop and naming rule; membrane = directed filter (alpha/gamma; Cousot and Cousot 1977 abstraction cycle).
+ 20  Upward: re-applicable methods only, detail discarded. Downward: head starts only, never recordings of one success.
+ 21  Round-trip gap R_T = gap(x, (gamma composed with alpha)(x)) quantifies loss; landing level remakes the method.
+ 22  No top, no regress: a seed carries no small tree, only what grows one in the conditions it lands in.
+ 23  4 / 14
 ```
 
 ## Fig 5 -- Figure_5_The_Mint_Pipeline_REV.svg
 
-original 761f738af209c186cb809f740647f55b8b5a5746ff1dd9a82763714d2e2bea74  
-stripped 761f738af209c186cb809f740647f55b8b5a5746ff1dd9a82763714d2e2bea74
+original fee47d3b62c068e40198d5232d463b44353db4483bf5e7e211d011456d078975  
+stripped fee47d3b62c068e40198d5232d463b44353db4483bf5e7e211d011456d078975
 
 ```
-  1  FIGURE 5 | THE MINT PIPELINE
-  2  A new term must pay for the confusion it removes
-  3  What licenses a new term, and what forces the system to make do with the ones it has.
-  4  GAP
-  5  prediction error fires
-  6  every action
-  7  SORT
-  8  into kinds:
-  9  held · new · mis-attached
- 10  mechanism broken: mint
- 11  GUARDS
- 12  support × reachability
- 13  × novelty (a product)
- 14  BARGAIN
- 15  cost(term) + leftover
- 16  below cost(gap)?
- 17  ADMIT / PARK
- 18  admit, then settle
- 19  or park and import
- 20  REFUTED (fifth kind)
- 21  a held term is false: mint a refusal
- 22  same guards, same bargain, opposite direction
- 23  CURIOSITY DRIVE
- 24  when nothing is scoring: seek the gap that
- 25  is large and compressible (Schmidhuber)
- 26  PARK IT
- 27  keep the gap, look for an import;
- 28  machinery firing is not the milestone
- 29  Guards are a product, not a checklist: any factor at zero makes the mint inert, whatever the others say.
- 30  Acceptance is a bargain (minimum description length, Rissanen 1978): statement plus leftover costs less than the gap did.
- 31  Settled is necessary for composing over a term, not sufficient: a growing library is not a growing reach.
- 32  Which term is wrong is enumerable: rank bound terms by residual that persists and does not trend down; the sought shape must be a term, not a preference.
- 33  TETHER FIGURES | V4
- 34  5 / 14
+  1  tether v4
+  2  FIGURE 5 | THE MINT PIPELINE
+  3  A new term must pay for the confusion it removes
+  4  What licenses a new term, and what forces the system to make do with the ones it has.
+  5  GAP
+  6  prediction error fires
+  7  every action
+  8  SORT
+  9  into kinds:
+ 10  held · new · mis-attached
+ 11  mechanism broken: mint
+ 12  GUARDS
+ 13  support × reachability
+ 14  × novelty (a product)
+ 15  BARGAIN
+ 16  cost(term) + leftover
+ 17  below cost(gap)?
+ 18  ADMIT / PARK
+ 19  admit, then settle
+ 20  or park and import
+ 21  REFUTED (fifth kind)
+ 22  a held term is false: mint a refusal
+ 23  same guards, same bargain, opposite direction
+ 24  CURIOSITY DRIVE
+ 25  when nothing is scoring: seek the gap that
+ 26  is large and compressible (Schmidhuber)
+ 27  PARK IT
+ 28  keep the gap, look for an import;
+ 29  machinery firing is not the milestone
+ 30  PLAIN TERMS   only add a new idea if it explains a lot for how short it is.
+ 31  If it cannot be built from what you have, or you already have it, do not add it. A wrong idea shows by errors that never improve.
+ 32  TECHNICAL   Guards are multiplicative: support (pre-search), reachability (in-search), novelty (post-search); any zero factor is inert.
+ 33  Admission iff cost(term) + leftover below cost(gap) (MDL, Rissanen 1978); refuted kind pays the same bargain in reverse.
+ 34  Settled is necessary for composing over a term, not sufficient: library growth is not reach growth.
+ 35  Wrong term is enumerable by persistent non-trending residual; sought shape must be a bound term, not a preference.
+ 36  5 / 14
 ```
 
 ## Fig 6 -- Figure_6_Closure_Reachability_REV.svg
 
-original 7903ce9a6ca9bc35fe60c0e04c72f2e95d5a7cec0da80a1bc2cce2b6845ecc3c  
-stripped 7903ce9a6ca9bc35fe60c0e04c72f2e95d5a7cec0da80a1bc2cce2b6845ecc3c
+original 4d037fd822c2d9c46cd3df8890a43fc2b1df831bd7939d2362fbe53acc76225a  
+stripped 4d037fd822c2d9c46cd3df8890a43fc2b1df831bd7939d2362fbe53acc76225a
 
 ```
-  1  FIGURE 6 | CLOSURE AND REACHABILITY
-  2  Composition cannot escape its own library. Imports can.
-  3  Minting rearranges atoms; only an import adds one and moves the wall.
-  4  closure(Γ)
-  5  everything composable
-  6  atoms(Γ)
-  7  mint moves only inside: φ* unreachable
-  8  EXTERNAL SOURCE
-  9  nature · corpus · peer frame
- 10  IMPORT: the only wall-mover
- 11  closure(Γ) expanded
- 12  atoms(Γ) + one primitive
- 13  INWARD: sharpen the instrument in our own terms
- 14  OUTWARD: cast the gap in effect terms, find the frame
- 15  Novel means novel relative to atoms, not to the world. No frame escapes its closure; the bound moves only on contact with a differing frame.
- 16  The record only grows; reach is derived and can fall on refutation. A wrong atom costs more than starting from primitives.
- 17  Reachability is two opposed questions (instrument adequacy vs. another frame holding it), plus search at fixed reach; never read one against the other.
- 18  More search at the same reach helps only if searchers are independent; otherwise it buys spelling, not coverage (N_eff decides).
- 19  TETHER FIGURES | V4
- 20  6 / 14
+  1  tether v4
+  2  FIGURE 6 | CLOSURE AND REACHABILITY
+  3  Composition cannot escape its own library. Imports can.
+  4  Minting rearranges atoms; only an import adds one and moves the wall.
+  5  closure(Γ)
+  6  everything composable
+  7  atoms(Γ)
+  8  mint moves only inside: φ* unreachable
+  9  EXTERNAL SOURCE
+ 10  nature · corpus · peer frame
+ 11  IMPORT: the only wall-mover
+ 12  closure(Γ) expanded
+ 13  atoms(Γ) + one primitive
+ 14  INWARD: sharpen the instrument in our own terms
+ 15  OUTWARD: cast the gap in effect terms, find the frame
+ 16  PLAIN TERMS   you cannot make a truly new building block by mixing old ones. You have to bring one in from outside.
+ 17  Sharpening your own tools and asking a neighbor are different jobs. Do not use one answer as the other.
+ 18  TECHNICAL   Mint composes within closure(Gamma), adds no atom; IMPORT (provenance gate + shadow test) alone expands atoms and reach.
+ 19  Novel = novel relative to atoms, not to the world. Record is monotone; reach is derived and falls on refutation.
+ 20  Inward: instrument adequacy (extend a worse instrument already returning signal). Outward: effect-term description to a differing frame.
+ 21  Fixed-reach search adds coverage only under independent searchers (N_eff decides); wrong atom priced above primitive derivation.
+ 22  6 / 14
 ```
 
 ## Fig 7 -- Figure_7_The_Room_Chain_REV.svg
 
-original 49bd0c8e9a68671fac3725619e84e979cbf080b072c8ab4c56207038fce76bac  
-stripped 49bd0c8e9a68671fac3725619e84e979cbf080b072c8ab4c56207038fce76bac
+original 71646f18edfd2856158ad30f3b8f6cda24dd4c93b965f265a29fc944f7d67a18  
+stripped 71646f18edfd2856158ad30f3b8f6cda24dd4c93b965f265a29fc944f7d67a18
 
 ```
-  1  FIGURE 7 | THE ROOM CHAIN
-  2  Progress per handoff is R = h² × S
-  3  Handing a question along: what makes the handoff progress rather than motion.
-  4  MIRROR CHAIN (ρ ≈ 1)
-  5  room t
-  6  ρ ≈ 1
-  7  room t+1
-  8  ρ ≈ 1
-  9  room t+2
- 10  ρ ≈ 1
- 11  same closure handed along: agreement compounds,
- 12  evidence does not. One long room: motion, no progress.
- 13  GROUNDED CHAIN (low ρ)
- 14  room t
- 15  R_t
- 16  ground: h² × S
- 17  room t+1
- 18  R_t
- 19  ground: h² × S
- 20  room t+2
- 21  R_t
- 22  ground: h² × S
- 23  R = h² × S
- 24  progress per handoff
- 25  variation inside, selection between: the next room is picked
- 26  against the residual the last one surfaced.
- 27  The chain approaches the truth only as the world runs out of ways to refuse it. Booking a room like the last one stops the travel.
- 28  REALITY: gap > 0 remains
- 29  each room closes some of the gap; no finite number of rooms arrives
- 30  Within a room, agreement is variation, not a verdict. Selection between rooms is where the ground votes.
- 31  Zero either factor (fidelity across the handoff, or ground pressure) and the chain runs in place.
- 32  The next room must differ from the last and match the residual it surfaced; reality (gap > 0) is the limit no finite chain arrives at.
- 33  TETHER FIGURES | V4
- 34  7 / 14
+  1  tether v4
+  2  FIGURE 7 | THE ROOM CHAIN
+  3  Progress per handoff is R = h² × S
+  4  Handing a question along: what makes the handoff progress rather than motion.
+  5  MIRROR CHAIN (ρ ≈ 1)
+  6  room t
+  7  ρ ≈ 1
+  8  room t+1
+  9  ρ ≈ 1
+ 10  room t+2
+ 11  ρ ≈ 1
+ 12  same closure handed along: agreement compounds,
+ 13  evidence does not. One long room: motion, no progress.
+ 14  GROUNDED CHAIN (low ρ)
+ 15  room t
+ 16  R_t
+ 17  ground: h² × S
+ 18  room t+1
+ 19  R_t
+ 20  ground: h² × S
+ 21  room t+2
+ 22  R_t
+ 23  ground: h² × S
+ 24  R = h² × S
+ 25  progress per handoff
+ 26  variation inside, selection between: the next room is picked
+ 27  against the residual the last one surfaced.
+ 28  The chain approaches the truth only as the world runs out of ways to refuse it. Booking a room like the last one stops the travel.
+ 29  REALITY: gap > 0 remains
+ 30  each room closes some of the gap; no finite number of rooms arrives
+ 31  PLAIN TERMS   if every new room is just the last room again, you are going in circles.
+ 32  Change the room, based on what the last room got wrong. Progress needs details kept and the world pushing back.
+ 33  TECHNICAL   Within-room agreement is variation, not verdict; selection between rooms is where ground votes. R = h2 x S per handoff.
+ 34  Zero handoff fidelity or zero ground pressure gives motion without progress (mirror chain: rho ~ 1).
+ 35  Next room must differ (low rho) and match the surfaced residual; rooms are summoned by residual from unauthored pools.
+ 36  Limit is reality: gap > 0 persists; each room closes part of the gap, no finite chain arrives.
+ 37  7 / 14
 ```
 
 ## Fig 8 -- Figure_8_The_Union_Surplus.svg
 
-original a993563760996deb447366774416a56a6e96fd8dac288ff6083a99d61dc7bd78  
-stripped a993563760996deb447366774416a56a6e96fd8dac288ff6083a99d61dc7bd78
+original 669c1aa625f93645803db3ae7d28be920cb100380dde187d13b293dabcc8c16f  
+stripped 669c1aa625f93645803db3ae7d28be920cb100380dde187d13b293dabcc8c16f
 
 ```
-  1  FIGURE 8 | THE UNION SURPLUS
-  2  Two frames together reach what neither reaches alone
-  3  Where imports live: composition across a boundary neither side can cross alone.
-  4  The blend
-  5  vocabulary, never an atom
-  6  The undirected union
-  7  interdisciplinarity, no mint
-  8  Triangulation
-  9  the wall moves
- 10  A
- 11  B
- 12  high overlap: same atoms,
- 13  different names; union adds nothing
- 14  one frame wearing two names
- 15  A
- 16  B
- 17  ?
- 18  closures differ, so a surplus exists,
- 19  but no residual is described
- 20  nothing was aimed; the union is mute
- 21  A
- 22  B
- 23  R
- 24  1. describe R, find the frame that predicts it
- 25  2. the atom crosses back
- 26  low overlap: B does not draw on A's evidence
- 27  Closure is idempotent: composing inside a closed set never leaves it (Gödel 1931; Tarski 1936; Chaitin 1974 bound self-certification).
- 28  Underivable-in-principle and unreachable-at-budget are different facts with different remedies; a failed search proves no absence.
- 29  Convergent derivation and adopted import look identical in contents; only provenance separates them. Residual first, frame second.
- 30  Scope: the theorems prove the metaframe underivable, not any particular atom distant; against a budget limit, import adds an unneeded atom.
- 31  TETHER FIGURES | V4
- 32  8 / 14
+  1  tether v4
+  2  FIGURE 8 | THE UNION SURPLUS
+  3  Two frames together reach what neither reaches alone
+  4  Where imports live: composition across a boundary neither side can cross alone.
+  5  The blend
+  6  vocabulary, never an atom
+  7  The undirected union
+  8  interdisciplinarity, no mint
+  9  Triangulation
+ 10  the wall moves
+ 11  A
+ 12  B
+ 13  high overlap: same atoms,
+ 14  different names; union adds nothing
+ 15  one frame wearing two names
+ 16  A
+ 17  B
+ 18  ?
+ 19  closures differ, so a surplus exists,
+ 20  but no residual is described
+ 21  nothing was aimed; the union is mute
+ 22  A
+ 23  B
+ 24  R
+ 25  1. describe R, find the frame that predicts it
+ 26  2. the atom crosses back
+ 27  low overlap: B does not draw on A's evidence
+ 28  PLAIN TERMS   two people with the same books add nothing by meeting.
+ 29  Two people with different books still need one specific problem to work on together. Not finding something may just mean hard to reach.
+ 30  TECHNICAL   Closure composition is idempotent; self-certification bounded (Godel 1931, Tarski 1936, Chaitin 1974). Failed search proves no absence.
+ 31  Underivable-in-principle (import) differs from unreachable-at-budget (more search); remedies differ, wrong imports priced highest.
+ 32  Surplus requires differing closures plus described residual R: describe R in effect terms, locate predicting frame, import atom.
+ 33  Provenance separates convergent derivation from adopted import; contents alone are identical. Residual first, frame second.
+ 34  8 / 14
 ```
 
 ## Fig 9 -- Figure_9_Leave_Arrive_Search.svg
 
-original f59770a04be01baa2709253b140c04f616a476934eea6393d31f27e797c3bea1  
-stripped f59770a04be01baa2709253b140c04f616a476934eea6393d31f27e797c3bea1
+original c1e6b685dbb1565e2d9ff7e265c5a6a79405e696a96830d723221f5af0af4c59  
+stripped c1e6b685dbb1565e2d9ff7e265c5a6a79405e696a96830d723221f5af0af4c59
 
 ```
-  1  FIGURE 9 | WHEN COMPOSITION STOPS WORKING
-  2  Leave, look up, then narrow: in that order
-  3  How you know to leave, where to go, and what it costs to arrive.
-  4  1 · VERDICT
-  5  Is φ* in here at all?
-  6  a witness frame whose
-  7  closure differs says so
-  8  2 · LOOKUP
-  9  Which frame holds it?
- 10  describe R: arity, symmetry,
- 11  scale: one-pass matching
- 12  3 · NARROWING
- 13  Which candidate is it?
- 14  ground eliminates; keep
- 15  every cut reversible
- 16  The verdict tells you to leave. The lookup tells you where to go. Elimination is what you do after you arrive.
- 17  Narrowing gets you close; the ground decides. A wrong cut removes the answer and speeds up.
- 18  Describe the residual before looking, or any frame will seem to fit; describe effects, not causes (words are borrowed too).
- 19  Only a sealed room can be searched to the end, and no frame is sealed: searching and finding nothing proves nothing.
- 20  Use filters for the budget and witnesses for the verdict. Never let a filter hand you a verdict.
- 21  Unbundle unions before re-searching: a case in two conditions is not a harder case of either; after the split the residue becomes describable.
- 22  TETHER FIGURES | V4
- 23  9 / 14
+  1  tether v4
+  2  FIGURE 9 | WHEN COMPOSITION STOPS WORKING
+  3  Leave, look up, then narrow: in that order
+  4  How you know to leave, where to go, and what it costs to arrive.
+  5  1 · VERDICT
+  6  Is φ* in here at all?
+  7  a witness frame whose
+  8  closure differs says so
+  9  2 · LOOKUP
+ 10  Which frame holds it?
+ 11  describe R: arity, symmetry,
+ 12  scale: one-pass matching
+ 13  3 · NARROWING
+ 14  Which candidate is it?
+ 15  ground eliminates; keep
+ 16  every cut reversible
+ 17  The verdict tells you to leave. The lookup tells you where to go. Elimination is what you do after you arrive.
+ 18  Narrowing gets you close; the ground decides. A wrong cut removes the answer and speeds up.
+ 19  PLAIN TERMS   first check the answer is not already in the room. Then look up who might hold it.
+ 20  Only then narrow down the candidates. Describe what you need before looking, or every answer looks like a match.
+ 21  TECHNICAL   Protocol: verdict (phi-star in closure? witness required), lookup (R by arity, symmetry, scale; one-pass effect matching).
+ 22  Narrowing: ground elimination, cuts reversible. Filters for the budget; witnesses for the verdict.
+ 23  No frame is a sealed room: exhaustive internal search cannot prove absence. Describe before looking, or any frame seems to fit.
+ 24  Unbundle unions first: intersection residue is categorically distinct, describable only after the split.
+ 25  9 / 14
 ```
 
 ## Fig 10 -- Figure_10_The_Ground_Maintainer.svg
 
-original 79662477a2dae9d6b1af171f7fa35130a1a1e62516404c715e0c7d5d3a849002  
-stripped 79662477a2dae9d6b1af171f7fa35130a1a1e62516404c715e0c7d5d3a849002
+original b52ef6826f7e2a4a161a55ca889ef76f3e2f2c1417b94c6c72b4764c715956b2  
+stripped b52ef6826f7e2a4a161a55ca889ef76f3e2f2c1417b94c6c72b4764c715956b2
 
 ```
-  1  FIGURE 10 | THE GROUND MAINTAINER
-  2  The seat may author conventions, never verdicts
-  3  The office that keeps the ground reachable, and what it must never author.
-  4  1 · THE SEAM
-  5  conventions
-  6  two frames, one field,
-  7  no shared reading
-  8  →
-  9  install what can be violated:
- 10  a declared meaning is not a grounded one
- 11  2 · THE CHANNEL
- 12  keep contact
- 13  the ground does not decay,
- 14  the channel does
- 15  →
- 16  stale percepts, saturated metrics,
- 17  pooled readings: restore contact
- 18  3 · THE CROSSING
- 19  carry, never author
- 20  provenance + shadow test;
- 21  carry only what you did not author
- 22  →
- 23  every carried atom is a discovery
- 24  the frame did not have to make
- 25  AUTHOR WHAT HAS NO TRUTH VALUE, AND NOTHING THAT DOES
- 26  conventions, never verdicts · never a player, never a proxy
- 27  Soundness requires the checker unable to reconstruct the claim (the zero-knowledge condition, Goldwasser et al.).
- 28  Room pools must be unauthored: lottery, everyone who qualifies, a set assembled before the question, or the habitat itself.
- 29  Rulings carry provenance (residual, reasoning, date); provenance shows legitimacy, never correctness. The ground does that.
- 30  No top rung: each seat differs in actors, currency, and ground, joined by a lossy transform; a prohibition no occupant could satisfy is stated wrong.
- 31  TETHER FIGURES | V4
- 32  10 / 14
+  1  tether v4
+  2  FIGURE 10 | THE GROUND MAINTAINER
+  3  The seat may author conventions, never verdicts
+  4  The office that keeps the ground reachable, and what it must never author.
+  5  1 · THE SEAM
+  6  conventions
+  7  two frames, one field,
+  8  no shared reading
+  9  →
+ 10  install what can be violated:
+ 11  a declared meaning is not a grounded one
+ 12  2 · THE CHANNEL
+ 13  keep contact
+ 14  the ground does not decay,
+ 15  the channel does
+ 16  →
+ 17  stale percepts, saturated metrics,
+ 18  pooled readings: restore contact
+ 19  3 · THE CROSSING
+ 20  carry, never author
+ 21  provenance + shadow test;
+ 22  carry only what you did not author
+ 23  →
+ 24  every carried atom is a discovery
+ 25  the frame did not have to make
+ 26  AUTHOR WHAT HAS NO TRUTH VALUE, AND NOTHING THAT DOES
+ 27  conventions, never verdicts · never a player, never a proxy
+ 28  PLAIN TERMS   the keeper can set the labels and keep the test honest, but must never decide who is right.
+ 29  Pick the group by lot or open rules, and write down why each ruling was made, so mistakes can be found later.
+ 30  TECHNICAL   Offices: seam (conventions make defects statable, never grounded); channel (ground invariant, channel decays).
+ 31  Crossing: carry unauthored atoms (provenance + shadow test). Verifier cannot reconstruct the claim (zero-knowledge).
+ 32  Seat authors truth-valueless conventions only; pools unauthored ex ante (lottery, qualification, prior set, habitat).
+ 33  Rulings: legitimacy is not correctness; declare irremovable stakes. No top rung (lossy transform); prohibitions must be satisfiable.
+ 34  10 / 14
 ```
 
 ## Fig 11 -- Figure_11_The_Habitat.svg
 
-original 11810087823a73279893b5c43afb22683005b5e8615d1ed91f43139e221eb2c0  
-stripped 11810087823a73279893b5c43afb22683005b5e8615d1ed91f43139e221eb2c0
+original ef33c4111fdff472b5f9814cd2f00cacc03f662c375b3a992c1c70854d21c133  
+stripped ef33c4111fdff472b5f9814cd2f00cacc03f662c375b3a992c1c70854d21c133
 
 ```
-  1  FIGURE 11 | THE HABITAT
-  2  Capability is agent-and-habitat, never the agent alone
-  3  Where actors come from, who may act on them, and what moving a residual costs.
-  4  1 · UNMAINTAINED
-  5  survival of the fittest
-  6  pure contact, no seat:
-  7  nothing selects;
-  8  what survives is what the ground kept
-  9  2 · MAINTAINED
- 10  arrival worked on
- 11  a seat acts on the habitat
- 12  instrument, distil, introduce;
- 13  the ground still decides
- 14  3 · ISOLATED
- 15  habitat substituted
- 16  two silent failures
- 17  what you failed to reproduce,
- 18  and what you brought with you
- 19  Same actor: benefactor to one residual, malfactor to another
- 20  valence is relative to the residual, not a property the actor carries
- 21  Enumerate the habitat, never compose it: actors, conditions, relations, outward until the cascade stops mattering (DDT to eagles, Carson 1962).
- 22  Introduction is available; exclusion is not. Managed ecosystems are permanent work, and cane toads are introduction with the cascade unenumerated.
- 23  Isolation substitutes a habitat; it does not remove one. A synthetic solve proves wiring, never capability (test harness).
- 24  Falsifier: an agent-only improvement that moved the ground would refute the capability claim. Habitat updates; the ground settles.
- 25  TETHER FIGURES | V4
- 26  11 / 14
+  1  tether v4
+  2  FIGURE 11 | THE HABITAT
+  3  Capability is agent-and-habitat, never the agent alone
+  4  Where actors come from, who may act on them, and what moving a residual costs.
+  5  1 · UNMAINTAINED
+  6  survival of the fittest
+  7  pure contact, no seat:
+  8  nothing selects;
+  9  what survives is what the ground kept
+ 10  2 · MAINTAINED
+ 11  arrival worked on
+ 12  a seat acts on the habitat
+ 13  instrument, distil, introduce;
+ 14  the ground still decides
+ 15  3 · ISOLATED
+ 16  habitat substituted
+ 17  two silent failures
+ 18  what you failed to reproduce,
+ 19  and what you brought with you
+ 20  Same actor: benefactor to one residual, malfactor to another
+ 21  valence is relative to the residual, not a property the actor carries
+ 22  PLAIN TERMS   what a helper can do depends on the place it lands, not just on the helper.
+ 23  A lab test proves the wires work, not that it can cope in the wild. You can add things to a place, but not take the place away.
+ 24  TECHNICAL   Modes: unmaintained (ground-keeping only), maintained (seat introduces, ground decides), isolated (habitat substituted, never removed).
+ 25  Enumerate by contact cascade (actors, conditions, relations); valence is residual-relative (Carson 1962 biomagnification).
+ 26  Introduction available, exclusion not (Jones et al. 1994). Cane toads: unenumerated cascade. Synthetic = wiring, not capability.
+ 27  Capability is agent-and-habitat; falsifier is an agent-only gain moving the ground. Habitat updates; the ground settles.
+ 28  11 / 14
 ```
 
 ## Fig 12 -- Figure_12_The_Bond.svg
 
-original 1a031c7b297308b2756b529a6238af1152960c1f9f584f8400a7f9a5341761b0  
-stripped 1a031c7b297308b2756b529a6238af1152960c1f9f584f8400a7f9a5341761b0
+original b6a1ad79e06f1f354bf3bdff57e1a753527fee22f34eff7701186dbfb81c3207  
+stripped b6a1ad79e06f1f354bf3bdff57e1a753527fee22f34eff7701186dbfb81c3207
 
 ```
-  1  FIGURE 12 | THE BOND
-  2  Same ingredients, different bond, different thing
-  3  Why a list of ingredients is not a molecule, and what the arrangement costs.
-  4  SAME ATOMS, THREE THINGS
-  5  A
-  6  B
-  7  +
-  8  both hold
-  9  A
- 10  B
- 11  →
- 12  A then B
- 13  A
- 14  B
- 15  −
- 16  A without B
- 17  THE FLAT FORMULA
- 18  A + B + C
- 19  B + A + C
- 20  C + B + A
- 21  A + C + B
- 22  one substance, four spellings
- 23  THE PRICED BOND
- 24  |φ| = (k+1)·log₂(|atoms|+1)
- 25  + (k−1)·log₂(|bonds|)
- 26  a bond costs what it could have been:
- 27  one bond type costs nothing; seven cost 2.8 bits
- 28  BITS price description · ACTIONS price testing
- 29  they are in different units; never sum them
- 30  Seven bonds:  +  ∥  ≡  →  ⇒  −  ⋛   ·   negation ¬ is not a bond: it refuses a claim and joins nothing
- 31  Isomerism (Liebig and Wöhler 1824–1826; named by Berzelius 1830): identical composition, different properties; the bond carries the difference.
- 32  A settled molecule becomes an atom at the next level; irreducible is a fact about a level. Plan = sequence, goal = comparison, progress = subtraction.
- 33  Without negation a vocabulary can only accumulate; with no bond pricing it cannot tell a state from a route to one.
- 34  Structures the flat form cannot write: isomer (same atoms, different bond), catalyst (survives use), cycle (output re-enters), functional group (fixes outcome).
- 35  TETHER FIGURES | V4
- 36  12 / 14
+  1  tether v4
+  2  FIGURE 12 | THE BOND
+  3  Same ingredients, different bond, different thing
+  4  Why a list of ingredients is not a molecule, and what the arrangement costs.
+  5  SAME ATOMS, THREE THINGS
+  6  A
+  7  B
+  8  +
+  9  both hold
+ 10  A
+ 11  B
+ 12  →
+ 13  A then B
+ 14  A
+ 15  B
+ 16  −
+ 17  A without B
+ 18  THE FLAT FORMULA
+ 19  A + B + C
+ 20  B + A + C
+ 21  C + B + A
+ 22  A + C + B
+ 23  one substance, four spellings
+ 24  THE PRICED BOND
+ 25  |φ| = (k+1)·log₂(|atoms|+1)
+ 26  + (k−1)·log₂(|bonds|)
+ 27  a bond costs what it could have been:
+ 28  one bond type costs nothing; seven cost 2.8 bits
+ 29  BITS price description · ACTIONS price testing
+ 30  they are in different units; never sum them
+ 31  Seven bonds:  +  ∥  ≡  →  ⇒  −  ⋛   ·   negation ¬ is not a bond: it refuses a claim and joins nothing
+ 32  a plan is a sequence · a goal is a comparison · progress is a subtraction
+ 33  PLAIN TERMS   the same parts put together in a different order can be a different thing.
+ 34  A recipe that only lists ingredients is only half recorded. Short to state is not the same as cheap to test.
+ 35  TECHNICAL   Bond = typed binary relation (7); negation is unary, joins nothing. Symmetric bonds collapse k! spellings to one term.
+ 36  Price |f| = (k+1)log2(|atoms|+1) + (k-1)log2(|bonds|): arrangement charged for choice recorded (MDL on relation).
+ 37  Isomerism (Liebig/Wohler 1824-26; Berzelius 1830): same composition, different substance. Settled molecules become atoms.
+ 38  Bits price description, actions price testing (never summed). Flat form cannot write isomer, catalyst, cycle, functional group.
+ 39  12 / 14
 ```
 
 ## Fig 13 -- Figure_13_The_Minimum_Viable_Set.svg
 
-original 174dffce3aa537c97b26eeb4620b9e779f00d7370b7a5ad1df6b007be5bcc6cc  
-stripped 174dffce3aa537c97b26eeb4620b9e779f00d7370b7a5ad1df6b007be5bcc6cc
+original 16dc025baec303d161cfb2dcbf6a81c640785e9db64f20548cfb21e35e018135  
+stripped 16dc025baec303d161cfb2dcbf6a81c640785e9db64f20548cfb21e35e018135
 
 ```
-  1  FIGURE 13 | THE MINIMUM VIABLE SET
-  2  Six terms. Remove one and something stops.
-  3  No system functions without any of them; everything else is composition across the two kinds.
-  4  STATES | what a system is at a moment
-  5  space
-  6  near · far · between · contained
-  7  time
-  8  ordered succession of differences
-  9  energy
- 10  conserved · finite · directionless alone
- 11  STRUCTURES | how quantities are arranged
- 12  spectrum
- 13  ordering: more and less can be said
- 14  gradient
- 15  a difference that can be spent
- 16  network
- 17  entities relate; influence travels
- 18  ↔
- 19  lockstep: state, structure, state, structure… composition never stays within one kind
- 20  REMOVE ONE AND SOMETHING STOPS  ·  spectrum → zeroth law · energy → second · gradient → second, third
- 21  continuum was the seventh candidate and was removed: a spectrum without gaps is produced by the members, not a member
- 22  Each member is indivisible (ordering does not yield adjacency; duration does not yield conservation) and load-bearing in established law.
- 23  The set is closed; the arrangements are not. That gap is why import exists, and why the wall in Figure 6 is a wall.
- 24  The lineage is the proof: a term carries its atoms and bonds, so provenance and decidability are answerable from the record.
- 25  Gradient is the argued case: an ordering over space is a distribution (stays put); spendable direction is the property neither part has.
- 26  TETHER FIGURES | V4
- 27  13 / 14
+  1  tether v4
+  2  FIGURE 13 | THE MINIMUM VIABLE SET
+  3  Six terms. Remove one and something stops.
+  4  No system functions without any of them; everything else is composition across the two kinds.
+  5  STATES | what a system is at a moment
+  6  space
+  7  near · far · between · contained
+  8  time
+  9  ordered succession of differences
+ 10  energy
+ 11  conserved · finite · directionless alone
+ 12  STRUCTURES | how quantities are arranged
+ 13  spectrum
+ 14  ordering: more and less can be said
+ 15  gradient
+ 16  a difference that can be spent
+ 17  network
+ 18  entities relate; influence travels
+ 19  ↔
+ 20  lockstep: state, structure, state, structure… composition never stays within one kind
+ 21  REMOVE ONE AND SOMETHING STOPS  ·  spectrum → zeroth law · energy → second · gradient → second, third
+ 22  continuum was the seventh candidate and was removed: a spectrum without gaps is produced by the members, not a member
+ 23  PLAIN TERMS   six basic ingredients, in two teams that only work when paired across teams.
+ 24  Take any one away and some basic law stops working. You can mix them endlessly, but mixing never invents a seventh ingredient.
+ 25  TECHNICAL   States {space, time, energy} cross structures {spectrum, gradient, network} only; each member indivisible and load-bearing.
+ 26  Minimality: thermodynamics remove-one table; continuum is member-produced, excluded. Gradient adds spendable direction.
+ 27  Set closed, arrangements unbounded: only import expands reach; settled compositions become operands for further composition.
+ 28  Lineage answers provenance and decidability; unreachable is a verdict (isomer routes, Fig 12).
+ 29  13 / 14
 ```
 
 ## Fig 14 -- Figure_14_The_Readings_Projections.svg
 
-original a34fe62fed2a36d71f7690308dc3ccbc9a6e39b4960a022fbae1e64fc9afd74f  
-stripped a34fe62fed2a36d71f7690308dc3ccbc9a6e39b4960a022fbae1e64fc9afd74f
+original 12f83d7c1a778d39586532339c8d06d78e2b86cbcb272ba2c5110a2b3fdd0012  
+stripped 12f83d7c1a778d39586532339c8d06d78e2b86cbcb272ba2c5110a2b3fdd0012
 
 ```
-  1  FIGURE 14 | THE SIX READINGS (PROVISIONAL)
-  2  Every reading is complete for one question, blind to the others
-  3  Each term reads the web as itself; what it discards re-enters as noise.
-  4  PROVISIONAL
+  1  tether v4
+  2  FIGURE 14 | THE SIX READINGS (PROVISIONAL)
+  3  Every reading is complete for one question, blind to the others
+  4  Each term reads the web as itself; what it discards re-enters as noise.
   5  time
   6  reads sequence
   7  discards branching
@@ -522,12 +545,13 @@ stripped a34fe62fed2a36d71f7690308dc3ccbc9a6e39b4960a022fbae1e64fc9afd74f
  22  discards order
  23  WEB
  24  superposition → paradox → contact → dissolution: contact selects the reading; the paradox was the superposition, not the web
- 25  Readings are uses, not members: no reading is a seventh term, and composition of readings is cost-open (R14-1).
- 26  Contact resolves only settleable paradoxes: below-horizon, tacit-pretext, and malformed questions need instruments, two-way contact, or splitting.
- 27  Projections are never verdicts: cross-projection agreement is one evidence pool; the ground alone closes.
- 28  Falsifier: two readings in one pass at preserved cost. Discarded readings re-enter as noise; contact is the closer.
- 29  TETHER FIGURES | V4
- 30  14 / 14
+ 25  PLAIN TERMS   every way of looking shows some things clearly and hides others.
+ 26  The hidden parts do not disappear; they come back as noise. Opening the box settles only what looking can settle.
+ 27  TECHNICAL   Readings are uses, not members (R14-1..5): each instrument complete for one query class, blind to others; discards re-enter as noise.
+ 28  Superposition, paradox, contact, dissolution: contact selects among co-held readings; the paradox was the superposition, not the web.
+ 29  Contact settles only ground-settleable paradoxes; below-horizon, tacit-pretext, malformed cases need instruments, contact, or splitting.
+ 30  Falsifier: two readings in one pass at preserved cost. Projections never verdicts; bank each with instrument named.
+ 31  14 / 14
 ```
 
 ## Operators table -- Figure - Operators Table.svg
