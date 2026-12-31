@@ -8,8 +8,8 @@ with the C2PA provenance block removed (the reviewer's upload).
 
 ## Fig 1 -- Figure_01_The_Agent_Loop.svg
 
-original 319e4d098bfa48d8d2cbd75d6b0b5943285c4f7e95589c4ced2c333b6f5f9614  
-stripped 319e4d098bfa48d8d2cbd75d6b0b5943285c4f7e95589c4ced2c333b6f5f9614
+original c9a3605774b8aa171d9c663c278643401c8546fecdd89b72386ac6384a2cae78  
+stripped c9a3605774b8aa171d9c663c278643401c8546fecdd89b72386ac6384a2cae78
 
 ```
   1  FIGURE 1 | THE AGENT LOOP
@@ -19,7 +19,7 @@ stripped 319e4d098bfa48d8d2cbd75d6b0b5943285c4f7e95589c4ced2c333b6f5f9614
   5  cheaper, finding does not
   6  residual r_i, never aggregated
   7  The sought shape must itself be a term;
-  8  as a preference it accrues no residual.
+  8  as a preference it is never scored or shown wrong.
   9  OUTSIDE CHECK
  10  measured outcome
  11  Library
@@ -42,12 +42,12 @@ stripped 319e4d098bfa48d8d2cbd75d6b0b5943285c4f7e95589c4ced2c333b6f5f9614
 
 ## Fig 2 -- Figure_02_The_Ground.svg
 
-original 3712b787bc529ba3da4cad7c1d36ae00c7f9e3ee1ccf42fa6233421e1e6c135f  
-stripped 3712b787bc529ba3da4cad7c1d36ae00c7f9e3ee1ccf42fa6233421e1e6c135f
+original 4c8830480da298277b17a5fcfb8f264e9a13e4781a52565852d5e5c334693c2e  
+stripped 4c8830480da298277b17a5fcfb8f264e9a13e4781a52565852d5e5c334693c2e
 
 ```
   1  FIGURE 2 | THE GROUND
-  2  Agreement needs an anchor neither side can persuade
+  2  Agreement needs a trusted anchor neither side can persuade
   3  Several points of view: who decides what is true? Anchors do.
   4  Everyone updates
   5  on everyone
@@ -79,8 +79,8 @@ stripped 3712b787bc529ba3da4cad7c1d36ae00c7f9e3ee1ccf42fa6233421e1e6c135f
  31  fixed outside measurement
  32  (the anchor: does not update on A or B)
  33  Each is measured against it separately.
- 34  Agreement now means something.
- 35  No arrow back: neither side can persuade it.
+ 34  A trusted outside arbiter settles the dispute.
+ 35  No stake in who wins: neither side can move it.
  36  1
  37  2
  38  3
@@ -141,14 +141,14 @@ stripped 40197c24710e6754839feab1c878c05036dee6f5ef85951b3e7908de0e2d040b
 
 ## Fig 4 -- Figure_04_The_Membrane.svg
 
-original 2483873e886162cbee342a3788ca53dd84e0027e0e08ebf71290feca4ba46fad  
-stripped 2483873e886162cbee342a3788ca53dd84e0027e0e08ebf71290feca4ba46fad
+original a414c63a0a951fabc7150e1275d96ea5db59f0ab0dde4ce2e04616db23fce922  
+stripped a414c63a0a951fabc7150e1275d96ea5db59f0ab0dde4ce2e04616db23fce922
 
 ```
   1  tether v4
   2  FIGURE 4 | THE MEMBRANE
   3  Only methods cross up. Only head starts come down.
-  4  The same loop at two sizes; the boundary decides what may pass between them.
+  4  The same loop at two sizes; the boundary decides what may pass: methods up, head starts (named advantages) down.
   5  THE POPULATION
   6  many agents · one shared library · something ranks output
   7  ONE AGENT
@@ -172,8 +172,8 @@ stripped 2483873e886162cbee342a3788ca53dd84e0027e0e08ebf71290feca4ba46fad
 
 ## Fig 5 -- Figure_05_The_Mint_Pipeline.svg
 
-original be061c96e28bb304eba6abdbd3d229fbf108c27ec08b19e1725df84311315955  
-stripped be061c96e28bb304eba6abdbd3d229fbf108c27ec08b19e1725df84311315955
+original 96de82f2fc0c3c39f013a0ccd0ab448dd66a9d170800fdf1f717dae483ac3355  
+stripped 96de82f2fc0c3c39f013a0ccd0ab448dd66a9d170800fdf1f717dae483ac3355
 
 ```
   1  tether v4
@@ -186,7 +186,7 @@ stripped be061c96e28bb304eba6abdbd3d229fbf108c27ec08b19e1725df84311315955
   8  SORT
   9  into kinds:
  10  held · new · mis-attached
- 11  mechanism broken: mint
+ 11  broken mechanism: coin a term
  12  GUARDS
  13  support × reachability
  14  × novelty (a product)
@@ -197,7 +197,7 @@ stripped be061c96e28bb304eba6abdbd3d229fbf108c27ec08b19e1725df84311315955
  19  admit, then settle
  20  or park and import
  21  REFUTED (fifth kind)
- 22  a held term is false: mint a refusal
+ 22  a held term is false: coin a refusal
  23  same guards, same bargain, opposite direction
  24  CURIOSITY DRIVE
  25  when nothing is scoring: seek the gap that
@@ -210,7 +210,7 @@ stripped be061c96e28bb304eba6abdbd3d229fbf108c27ec08b19e1725df84311315955
  32  3
  33  4
  34  5
- 35  PLAIN TERMS   only add a new idea if it explains a lot for how short it is.
+ 35  PLAIN TERMS   only coin a new idea (mint it) if it explains a lot for how short it is.
  36  If it cannot be built from what you have, or you already have it, do not add it. A wrong idea shows by errors that never improve.
  37  TECHNICAL   Guards multiply: support (pre-search), reachability (in-search), novelty (post-search); any zero is inert. Compression is not neutral: codes charge atoms plus bonds.
  38  Admission iff cost(term) + leftover below cost(gap) (MDL, Rissanen 1978); refuted kind pays the same bargain in reverse.
@@ -221,19 +221,19 @@ stripped be061c96e28bb304eba6abdbd3d229fbf108c27ec08b19e1725df84311315955
 
 ## Fig 6 -- Figure_06_Closure_and_Reachability.svg
 
-original 1bff156aaa110b48796f0b8237f4b9556ecadc67e76e1fe776b53627d0976ced  
-stripped 1bff156aaa110b48796f0b8237f4b9556ecadc67e76e1fe776b53627d0976ced
+original 99ac0065b20ed3c1f0fc849e3b57e4ad5ed54db49ad00cf875e73ddde2fd3d13  
+stripped 99ac0065b20ed3c1f0fc849e3b57e4ad5ed54db49ad00cf875e73ddde2fd3d13
 
 ```
   1  tether v4
   2  FIGURE 6 | CLOSURE AND REACHABILITY
   3  Composition cannot escape its own library. Imports can.
-  4  Minting rearranges atoms; only an import adds one and moves the wall.
+  4  Minting rearranges atoms; only an import adds one and moves the boundary of what can be composed.
   5  closure(Γ)
   6  everything composable
   7  atoms(Γ)
   8  the smallest parts of what you know
-  9  mint moves only inside: φ* unreachable
+  9  minting moves only inside: the solution is unreachable there
  10  EXTERNAL SOURCE
  11  nature · corpus · peer frame
  12  IMPORT: the only wall-mover
@@ -306,8 +306,8 @@ stripped b22f2e21831e27dfe0308afb310aa59d6da56a8862bca578574a4064a0d442de
 
 ## Fig 8 -- Figure_08_The_Union_Surplus.svg
 
-original e8abb982f8319e28680c24488766e94073a3f0c0fa0f9b7febdcf70c5227f8c6  
-stripped e8abb982f8319e28680c24488766e94073a3f0c0fa0f9b7febdcf70c5227f8c6
+original b69a611b6407a47e297855e69fde963788800a6261ae1c8e4c4c5a8aa19c5874  
+stripped b69a611b6407a47e297855e69fde963788800a6261ae1c8e4c4c5a8aa19c5874
 
 ```
   1  tether v4
@@ -319,7 +319,7 @@ stripped e8abb982f8319e28680c24488766e94073a3f0c0fa0f9b7febdcf70c5227f8c6
   7  The undirected union
   8  different fields, nothing new added
   9  Triangulation
- 10  the wall moves
+ 10  the boundary moves
  11  A
  12  B
  13  high overlap: same atoms, different names;
@@ -330,32 +330,33 @@ stripped e8abb982f8319e28680c24488766e94073a3f0c0fa0f9b7febdcf70c5227f8c6
  18  ?
  19  closures differ, so a surplus exists,
  20  but no residual is described
- 21  nothing was aimed; the union is mute
- 22  A
- 23  B
- 24  R in the overlap:
- 25  R
- 26  copy of B’s predicting atom imported into A
- 27  R = the described residual: what A cannot yet explain
- 28  1. describe R, find the frame that predicts it
- 29  2. A imports a copy of B’s atom
- 30  low overlap: B does not draw on A’s evidence
- 31  1
- 32  2
- 33  3
- 34  PLAIN TERMS   two frames with the same sources add nothing by meeting.
- 35  Two frames with different sources still need one specific problem to work on together. A frame cannot certify itself from inside its own books.
- 36  TECHNICAL   Closure composition is idempotent; self-certification bounded (Godel 1931, Tarski 1936, Chaitin 1974). Failed search proves no absence.
- 37  Underivable-in-principle (import) differs from unreachable-at-budget (more search); remedies differ, wrong imports priced highest.
- 38  Surplus requires differing closures plus described residual R: describe R in effect terms, locate predicting frame, import atom.
- 39  Provenance separates convergent derivation from adopted import; contents alone are identical. Residual first, frame second.
- 40  8 / 14
+ 21  nobody aimed at a specific problem,
+ 22  so nothing new was made.
+ 23  A
+ 24  B
+ 25  R in the overlap:
+ 26  R
+ 27  copy of B’s predicting atom imported into A
+ 28  R = the described residual: what A cannot yet explain
+ 29  1. describe R, find the frame that predicts it
+ 30  2. A imports a copy of B’s atom
+ 31  low overlap: B does not draw on A’s evidence
+ 32  1
+ 33  2
+ 34  3
+ 35  PLAIN TERMS   two frames with the same sources add nothing by meeting.
+ 36  Two frames with different sources still need one specific problem to work on together. A frame cannot certify itself from inside its own books.
+ 37  TECHNICAL   Closure composition is idempotent; self-certification bounded (Godel 1931, Tarski 1936, Chaitin 1974). Failed search proves no absence.
+ 38  Underivable-in-principle (import) differs from unreachable-at-budget (more search); remedies differ, wrong imports priced highest.
+ 39  Surplus requires differing closures plus described residual R: describe R in effect terms, locate predicting frame, import atom.
+ 40  Provenance separates convergent derivation from adopted import; contents alone are identical. Residual first, frame second.
+ 41  8 / 14
 ```
 
 ## Fig 9 -- Figure_09_When_Composition_Stops_Working.svg
 
-original c61e28533740303fea5f1c7250421bd2d33fcc0fad556b2b381884bedf833096  
-stripped c61e28533740303fea5f1c7250421bd2d33fcc0fad556b2b381884bedf833096
+original eccaaee9f230a371ea525ea159cc9635f09f1cc150d46e531d929287971f2c2f  
+stripped eccaaee9f230a371ea525ea159cc9635f09f1cc150d46e531d929287971f2c2f
 
 ```
   1  tether v4
@@ -364,12 +365,12 @@ stripped c61e28533740303fea5f1c7250421bd2d33fcc0fad556b2b381884bedf833096
   4  How you know to leave, where to go, and what it costs to arrive.
   5  1 · VERDICT
   6  Is the solution in here at all?
-  7  a witness frame whose
-  8  closure differs says so
+  7  a witness frame holding
+  8  different parts says so
   9  2 · LOOKUP
  10  Which frame holds it?
- 11  describe the problem (the residual):
- 12  arity, symmetry, scale: one-pass matching
+ 11  describe the problem (the residual), its parts:
+ 12  symmetry, scale: one-pass matching
  13  3 · NARROWING
  14  Which candidate is it?
  15  ground eliminates; keep
@@ -387,8 +388,8 @@ stripped c61e28533740303fea5f1c7250421bd2d33fcc0fad556b2b381884bedf833096
 
 ## Fig 10 -- Figure_10_The_Ground_Maintainer.svg
 
-original b16fb7230cf469d0df960c30e455f80aff2bc660d17fb546f5a01db1b9a74956  
-stripped b16fb7230cf469d0df960c30e455f80aff2bc660d17fb546f5a01db1b9a74956
+original 2b1866b86b3f0dd978315efffd972ff1795fd9f3e22e9fbac0be313de1e2decb  
+stripped 2b1866b86b3f0dd978315efffd972ff1795fd9f3e22e9fbac0be313de1e2decb
 
 ```
   1  tether v4
@@ -411,7 +412,7 @@ stripped b16fb7230cf469d0df960c30e455f80aff2bc660d17fb546f5a01db1b9a74956
  18  The maintainer(s) are in a different room, with a different problem and the same weaknesses.
  19  SET UP THE TEST, NEVER THE ANSWERS
  20  2 · THE SEAM
- 21  conventions
+ 21  setting conventions
  22  two frames, one field, no shared reading
  23  install what can be violated: a declared meaning is not a grounded one
  24  3 · THE CHANNEL
@@ -419,8 +420,8 @@ stripped b16fb7230cf469d0df960c30e455f80aff2bc660d17fb546f5a01db1b9a74956
  26  the ground does not decay, the channel does
  27  stale percepts, saturated metrics: refresh the channel before it goes stale
  28  4 · THE CROSSING
- 29  carry, never author
- 30  provenance + shadow test; carry only what you did not author
+ 29  carry across, never author
+ 30  provenance + shadow test (a checked copy); carry only what you did not author
  31  every carried atom is a discovery the frame did not have to make
  32  PLAIN TERMS   the groundskeeper sets labels, keeps the test honest, never decides. Mistaking prestige for action corrupts many systems, a persistent problem in social systems.
  33  Pick the group by lot or open rules, decide what evidence gets collected, and write down why each ruling was made, so mistakes can be found later.
@@ -433,8 +434,8 @@ stripped b16fb7230cf469d0df960c30e455f80aff2bc660d17fb546f5a01db1b9a74956
 
 ## Fig 11 -- Figure_11_The_Habitat.svg
 
-original 62668739bf55531bf30f3541b3871a1c991b5b4d4f5d7e52fddfc2885523bd3a  
-stripped 62668739bf55531bf30f3541b3871a1c991b5b4d4f5d7e52fddfc2885523bd3a
+original ade8fc663af6a0f0d6cc3ad9e506d0533186c9979227d398a4e1d3af64865bd6  
+stripped ade8fc663af6a0f0d6cc3ad9e506d0533186c9979227d398a4e1d3af64865bd6
 
 ```
   1  tether v4
@@ -443,12 +444,12 @@ stripped 62668739bf55531bf30f3541b3871a1c991b5b4d4f5d7e52fddfc2885523bd3a
   4  Where actors come from, who may act on them, and what moving a residual costs.
   5  1 · UNMAINTAINED
   6  survival of the fittest
-  7  pure contact, no seat:
+  7  pure contact, no seat (nobody tending it):
   8  nothing selects;
   9  what survives is what the ground kept
  10  2 · MAINTAINED
  11  arrival worked on
- 12  a seat acts on the habitat
+ 12  a seat (tender) acts on the habitat
  13  instrument, distil, introduce;
  14  the ground still decides
  15  3 · ISOLATED
@@ -530,8 +531,8 @@ stripped 8eb5d3a76555dfe47c953e85ce1e0fbb476b1c9c350b6fd736e45466ea27d49f
 
 ## Fig 13 -- Figure_13_The_Minimum_Viable_Set.svg
 
-original 74d93785b7006a98a2c7ad7b873a3150664e90af864ed1a2b6d3e5441309da55  
-stripped 74d93785b7006a98a2c7ad7b873a3150664e90af864ed1a2b6d3e5441309da55
+original 0d5d1783f6b803c288cdad11e74d3be726e5c4cff873d99eb263795968a64e39  
+stripped 0d5d1783f6b803c288cdad11e74d3be726e5c4cff873d99eb263795968a64e39
 
 ```
   1  tether v4
@@ -549,11 +550,11 @@ stripped 74d93785b7006a98a2c7ad7b873a3150664e90af864ed1a2b6d3e5441309da55
  13  spectrum
  14  ordering: more and less can be said
  15  gradient
- 16  a difference that can be spent
+ 16  a spendable difference (direction you can use)
  17  network
  18  entities relate; influence travels
  19  ↔
- 20  lockstep: state, structure, state, structure… composition never stays within one kind
+ 20  alternating: state, structure, state, structure… composition never stays within one kind
  21  no spectrum, no zeroth law (Fowler) · no energy, no second law (Clausius) · no gradient, no second (Clausius) or third law (Nernst)
  22  continuum was the seventh candidate and was removed: a spectrum without gaps is produced by the members, not a member
  23  PLAIN TERMS   six basic ingredients, in two teams that only work when paired across teams. Every measurement assumes these six first.
@@ -567,14 +568,14 @@ stripped 74d93785b7006a98a2c7ad7b873a3150664e90af864ed1a2b6d3e5441309da55
 
 ## Fig 14 -- Figure_14_The_Six_Readings.svg
 
-original 5a9b2726aab73ba6b706f176655859884c559f5bf25be059573da09058c4f580  
-stripped 5a9b2726aab73ba6b706f176655859884c559f5bf25be059573da09058c4f580
+original 467d4089f4b2650e6f377ee4b6d75f321cc327fbcb8a5c503ef03562c45b96a8  
+stripped 467d4089f4b2650e6f377ee4b6d75f321cc327fbcb8a5c503ef03562c45b96a8
 
 ```
   1  tether v4
   2  FIGURE 14 | THE SIX READINGS
   3  Every reading is complete for one question, blind to the others
-  4  Each term reads the web as itself; what it discards re-enters as noise.
+  4  Each term reads the web as itself, keeping one kind of pattern and discarding the rest; what it discards re-enters as noise.
   5  time
   6  reads sequence
   7  discards branching
