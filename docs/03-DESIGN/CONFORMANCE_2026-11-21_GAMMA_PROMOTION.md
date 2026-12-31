@@ -73,7 +73,7 @@ identity a term settles under and the identity it re-enters with.
 ## 3. HOW the figure backs the fix — verbatim from the source SVGs
 
 Extracted with the derive-first recipe (tspans joined, base64 metadata stripped) from
-`figures/Figure_12_The_Bond.svg`, `Figure_4_The_Membrane.svg`,
+`figures/svg/Figure_12_The_Bond.svg`, `Figure_4_The_Membrane.svg`,
 `Figure_5_The_Mint_Pipeline_REV.svg`, `Figure_13_The_Minimum_Viable_Set.svg`.
 
 **Fig 12 — The Bond** (the authorization, triangulated):

@@ -37,10 +37,14 @@ _TAG = re.compile(r"<[^>]+>")
 
 
 def name(path: Path) -> str:
+    if "Operators" in path.name:
+        return "Operators table"
+    if "Symbols" in path.name:
+        return "Symbols table"
     m = re.match(r"Figure_(\d+)_", path.name)
     if m:
         return f"Fig {int(m.group(1))}"
-    return "Operators table" if "Operators" in path.name else "Symbols table"
+    return "Symbols table"
 
 
 def _order(path: Path) -> tuple[int, str]:

@@ -6,7 +6,7 @@ One line per SVG text element, in document order; a sentence that wraps shows as
 adjacent lines. `original` hashes the file as Isaiah gave it, `stripped` hashes it
 with the C2PA provenance block removed (the reviewer's upload).
 
-## Fig 1 -- Figure_1_The_Agent_REV3.svg
+## Fig 1 -- Figure_01_The_Agent_Loop.svg
 
 original 319e4d098bfa48d8d2cbd75d6b0b5943285c4f7e95589c4ced2c333b6f5f9614  
 stripped 319e4d098bfa48d8d2cbd75d6b0b5943285c4f7e95589c4ced2c333b6f5f9614
@@ -40,7 +40,7 @@ stripped 319e4d098bfa48d8d2cbd75d6b0b5943285c4f7e95589c4ced2c333b6f5f9614
  26  tether v4
 ```
 
-## Fig 2 -- Figure_2_The_Ground_REV (1).svg
+## Fig 2 -- Figure_02_The_Ground.svg
 
 original 3712b787bc529ba3da4cad7c1d36ae00c7f9e3ee1ccf42fa6233421e1e6c135f  
 stripped 3712b787bc529ba3da4cad7c1d36ae00c7f9e3ee1ccf42fa6233421e1e6c135f
@@ -92,7 +92,7 @@ stripped 3712b787bc529ba3da4cad7c1d36ae00c7f9e3ee1ccf42fa6233421e1e6c135f
  44  tether v4
 ```
 
-## Fig 3 -- Figure_3_Dependency_Chain_REV.svg
+## Fig 3 -- Figure_03_The_Dependency_Chain.svg
 
 original 40197c24710e6754839feab1c878c05036dee6f5ef85951b3e7908de0e2d040b  
 stripped 40197c24710e6754839feab1c878c05036dee6f5ef85951b3e7908de0e2d040b
@@ -139,7 +139,7 @@ stripped 40197c24710e6754839feab1c878c05036dee6f5ef85951b3e7908de0e2d040b
  39  tether v4
 ```
 
-## Fig 4 -- Figure_4_The_Membrane.svg
+## Fig 4 -- Figure_04_The_Membrane.svg
 
 original 2483873e886162cbee342a3788ca53dd84e0027e0e08ebf71290feca4ba46fad  
 stripped 2483873e886162cbee342a3788ca53dd84e0027e0e08ebf71290feca4ba46fad
@@ -170,7 +170,7 @@ stripped 2483873e886162cbee342a3788ca53dd84e0027e0e08ebf71290feca4ba46fad
  23  4 / 14
 ```
 
-## Fig 5 -- Figure_5_The_Mint_Pipeline_REV.svg
+## Fig 5 -- Figure_05_The_Mint_Pipeline.svg
 
 original be061c96e28bb304eba6abdbd3d229fbf108c27ec08b19e1725df84311315955  
 stripped be061c96e28bb304eba6abdbd3d229fbf108c27ec08b19e1725df84311315955
@@ -219,7 +219,7 @@ stripped be061c96e28bb304eba6abdbd3d229fbf108c27ec08b19e1725df84311315955
  41  5 / 14
 ```
 
-## Fig 6 -- Figure_6_Closure_Reachability_REV.svg
+## Fig 6 -- Figure_06_Closure_and_Reachability.svg
 
 original 1bff156aaa110b48796f0b8237f4b9556ecadc67e76e1fe776b53627d0976ced  
 stripped 1bff156aaa110b48796f0b8237f4b9556ecadc67e76e1fe776b53627d0976ced
@@ -250,7 +250,7 @@ stripped 1bff156aaa110b48796f0b8237f4b9556ecadc67e76e1fe776b53627d0976ced
  23  6 / 14
 ```
 
-## Fig 7 -- Figure_7_The_Room_Chain_REV.svg
+## Fig 7 -- Figure_07_The_Room_Chain.svg
 
 original b22f2e21831e27dfe0308afb310aa59d6da56a8862bca578574a4064a0d442de  
 stripped b22f2e21831e27dfe0308afb310aa59d6da56a8862bca578574a4064a0d442de
@@ -304,7 +304,7 @@ stripped b22f2e21831e27dfe0308afb310aa59d6da56a8862bca578574a4064a0d442de
  46  7 / 14
 ```
 
-## Fig 8 -- Figure_8_The_Union_Surplus.svg
+## Fig 8 -- Figure_08_The_Union_Surplus.svg
 
 original e8abb982f8319e28680c24488766e94073a3f0c0fa0f9b7febdcf70c5227f8c6  
 stripped e8abb982f8319e28680c24488766e94073a3f0c0fa0f9b7febdcf70c5227f8c6
@@ -352,7 +352,7 @@ stripped e8abb982f8319e28680c24488766e94073a3f0c0fa0f9b7febdcf70c5227f8c6
  40  8 / 14
 ```
 
-## Fig 9 -- Figure_9_Leave_Arrive_Search.svg
+## Fig 9 -- Figure_09_When_Composition_Stops_Working.svg
 
 original c61e28533740303fea5f1c7250421bd2d33fcc0fad556b2b381884bedf833096  
 stripped c61e28533740303fea5f1c7250421bd2d33fcc0fad556b2b381884bedf833096
@@ -565,7 +565,7 @@ stripped 74d93785b7006a98a2c7ad7b873a3150664e90af864ed1a2b6d3e5441309da55
  29  13 / 14
 ```
 
-## Fig 14 -- Figure_14_The_Readings_Projections.svg
+## Fig 14 -- Figure_14_The_Six_Readings.svg
 
 original 5a9b2726aab73ba6b706f176655859884c559f5bf25be059573da09058c4f580  
 stripped 5a9b2726aab73ba6b706f176655859884c559f5bf25be059573da09058c4f580
@@ -604,7 +604,7 @@ stripped 5a9b2726aab73ba6b706f176655859884c559f5bf25be059573da09058c4f580
  31  14 / 14
 ```
 
-## Operators table -- Figure - Operators Table.svg
+## Operators table -- Figure_15_Operators_Table.svg
 
 original 68e688621da0e5fe8f64fb83297f931b0889b01eb7f95b300cc5ad5dc5e6a500  
 stripped 68e688621da0e5fe8f64fb83297f931b0889b01eb7f95b300cc5ad5dc5e6a500
@@ -748,7 +748,7 @@ stripped 68e688621da0e5fe8f64fb83297f931b0889b01eb7f95b300cc5ad5dc5e6a500
 136  TECHNICAL   Eight bonds plus negation; symmetric bonds are +, ∥₁, ∥₂, ≡₁, ≡₂. Price: |φ| = (k+1)·log₂(|atoms|+1) + (k−1)·log₂(|bonds|).
 ```
 
-## Symbols table -- Figure - Symbols Table.svg
+## Symbols table -- Figure_16_Symbols_Table.svg
 
 original 05f9d74d391de597262f1e116ace1b2b0f13031f35d02e4a2129587e92ffe0fd  
 stripped 05f9d74d391de597262f1e116ace1b2b0f13031f35d02e4a2129587e92ffe0fd

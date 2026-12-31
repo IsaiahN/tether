@@ -34,21 +34,21 @@ The fourteen figures illustrate the definitions in the code, with Figure 14 carr
 
 The figures come in two layers. The V4 slides are the presentation layer: a compressed, plain-first visual summary of the rules. The original long texts they were drawn from are the archival layer, kept verbatim in [`figures/FIGURES_TEXT_ARCHIVE_pre-V4.md`](https://github.com/IsaiahN/tether/blob/general-agent/figures/FIGURES_TEXT_ARCHIVE_pre-V4.md) (source commit `9d5e269d`), so nothing depends on git history alone. A coverage audit found all 132 named rules from the archive present in the slides; the compression is in examples, proofs-in-prose and citations, not in the rules. Where a slide and the archive disagree on a rule, the archive and the code outrank the slide. Under the slides sits a human-readable companion, [`figures/FIGURES_TEXT_HUMAN_READABLE.md`](https://github.com/IsaiahN/tether/blob/general-agent/figures/FIGURES_TEXT_HUMAN_READABLE.md): the same fourteen rules in plain words, with the concepts from the blog posts underscored at the figures they belong to. The technical text itself stays canonical at `docs/01-FOUNDATIONS/03-FIGURES_TEXT.md` (regenerated from the SVGs); the human-readable file adds no new rules and loses to it on disagreement.
 
-1. [The Agent: how structure grows](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_1_The_Agent_REV3.svg)
-2. [The Ground and the Alignment Problem](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_2_The_Ground_REV%20(1).svg)
-3. [The Dependency Chain: status per link](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_3_Dependency_Chain_REV.svg)
-4. [The Membrane Between Scales](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_4_The_Membrane.svg)
-5. [The Mint Pipeline](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_5_The_Mint_Pipeline_REV.svg)
-6. [Closure and Reachability](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_6_Closure_Reachability_REV.svg)
-7. [The Room Chain](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_7_The_Room_Chain_REV.svg)
-8. [The Union Surplus](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_8_The_Union_Surplus.svg)
-9. [When Composition Stops Working](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_9_Leave_Arrive_Search.svg)
-10. [The Ground Maintainer](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_10_The_Ground_Maintainer.svg)
-11. [The Habitat](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_11_The_Habitat.svg)
-12. [The Bond](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_12_The_Bond.svg)
-13. [The Minimum Viable Set](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure_13_The_Minimum_Viable_Set.svg)
-14. [Operators Table](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure%20-%20Operators%20Table.svg)
-15. [Symbols Table](https://github.com/IsaiahN/tether/blob/general-agent/figures/Figure%20-%20Symbols%20Table.svg)
+1. [The Agent: how structure grows](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_01_The_Agent_Loop.svg)
+2. [The Ground and the Alignment Problem](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_02_The_Ground.svg)
+3. [The Dependency Chain: status per link](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_03_The_Dependency_Chain.svg)
+4. [The Membrane Between Scales](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_04_The_Membrane.svg)
+5. [The Mint Pipeline](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_05_The_Mint_Pipeline.svg)
+6. [Closure and Reachability](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_06_Closure_and_Reachability.svg)
+7. [The Room Chain](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_07_The_Room_Chain.svg)
+8. [The Union Surplus](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_08_The_Union_Surplus.svg)
+9. [When Composition Stops Working](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_09_When_Composition_Stops_Working.svg)
+10. [The Ground Maintainer](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_10_The_Ground_Maintainer.svg)
+11. [The Habitat](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_11_The_Habitat.svg)
+12. [The Bond](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_12_The_Bond.svg)
+13. [The Minimum Viable Set](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_13_The_Minimum_Viable_Set.svg)
+14. [Operators Table](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_15_Operators_Table.svg)
+15. [Symbols Table](https://github.com/IsaiahN/tether/blob/general-agent/figures/svg/Figure_16_Symbols_Table.svg)
 
 The formula is in [`figures/THE_FORMULA.md`](https://github.com/IsaiahN/tether/blob/general-agent/figures/THE_FORMULA.md).
 
